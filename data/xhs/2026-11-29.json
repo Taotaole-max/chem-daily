@@ -1,0 +1,88 @@
+{
+ "title": "AI挖出8个新磁体，回收聚氨酯94.6%",
+ "cover_title": "AI从5万晶体里挖出8个磁体",
+ "cover_lines": [
+  "扩散模型生成51200个结构",
+  "聚氨酯回收率94.6%",
+  "锂离子上锁，电池更耐用"
+ ],
+ "body": "今天这几条看完，感觉化学圈不是在造新东西，就是在给旧东西续命。\n\n1️⃣ 计算化学那边用扩散模型生成了51200个晶体结构，再拿图神经网络分类加DFT+U验证，最后挑出八个新交变磁体候选，其中NiCO3和OHFe2F5表现突出（Advanced Materials）。这筛法比手动试错快太多了。\n\n2️⃣ 聚氨酯废料也有新解法，用负载型非晶硫化钼催化剂在无碱条件下氢解，芳香胺回收率94.6%，多元醇回收率99.9%，硫空位帮忙解聚还抑制再聚合，催化剂能再生（Angewandte Chemie）。回收率数字看着挺舒服。\n\n3️⃣ 钙钛矿电池那边给锂离子上锁了，Spiro-OMeTAD里乱跑的锂掺杂离子被分子锁定添加剂拴住，效率和稳定性一起提（Nature Energy）。终于不用老担心它跑路了。\n\n你们现在都在做什么方向，有没有被催化剂性能波动折磨过？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "钙钛矿",
+  "AI化学",
+  "电池回收",
+  "催化"
+ ],
+ "id": "2026-11-29",
+ "kind": "daily",
+ "date": "2026-11-29",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "11月29日 周日",
+   "title": "AI从5万晶体里挖出8个磁体",
+   "lines": [
+    "扩散模型生成51200个结构",
+    "聚氨酯回收率94.6%",
+    "锂离子上锁，电池更耐用"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/98fcec58-d653-4d9b-9706-63ba7b945bca/adma75804-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/5ee65e95-69b4-4d77-9e84-d8c7f32d2d76/anie75940-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 4,
+   "field": "计算化学与AI",
+   "title": "AI 生成+筛选，找出八个新交变磁体",
+   "text": "用扩散模型生成 51200 个晶体结构，再用图神经网络分类和 DFT+U 验证，最终从海量结构中挑出八个新交变磁体候选，其中 NiCO3 和 OHFe2F5 表现突出。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/98fcec58-d653-4d9b-9706-63ba7b945bca/adma75804-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 4,
+   "field": "环境与绿色化学",
+   "title": "无碱催化氢解，聚氨酯废料变单体",
+   "text": "用负载型非晶硫化钼催化剂（a-MoSx/Al2O3）在无碱条件下氢解聚氨酯，芳香胺回收率 94.6%，多元醇回收率 99.9%。硫空位促进解聚并抑制再聚合，催化剂可再生。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Sustainable Depolymerization of Polyurethane Waste via Base‐Free Catalytic Hydrogenolysis",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/5ee65e95-69b4-4d77-9e84-d8c7f32d2d76/anie75940-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 4,
+   "field": "材料化学",
+   "title": "给锂离子上把锁，钙钛矿电池更耐用",
+   "text": "钙钛矿太阳能电池常用的空穴传输材料 Spiro-OMeTAD 里，锂掺杂离子爱乱跑，导致器件不稳定。研究者加入一种分子锁定添加剂，把锂离子拴住，同时提升了效率和稳定性。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 4,
+   "field": "催化",
+   "title": "分子笼催化剂性能差万倍，新法找原因",
+   "text": "研究者开发新方法识别高效仿酶分子笼催化剂，这些中空结构能捕获分子加速反应。性能差异巨大，最好的催化剂活性比最差的高出 10000 倍以上。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Why molecular cage catalysts show enormous differences in performance",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-helps-chemists-desi-1.jpg"
+  }
+ ]
+}

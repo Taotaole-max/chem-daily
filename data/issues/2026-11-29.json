@@ -1,0 +1,195 @@
+{
+ "lead": "今日份化学：锁锂、造糖链、AI找磁体，还有废塑料变宝。",
+ "items": [
+  {
+   "title_zh": "给锂离子上把锁，钙钛矿电池更耐用",
+   "blurb": "钙钛矿太阳能电池常用的空穴传输材料 Spiro-OMeTAD 里，锂掺杂离子爱乱跑，导致器件不稳定。研究者加入一种分子锁定添加剂，把锂离子拴住，同时提升了效率和稳定性。",
+   "tags": [
+    "钙钛矿电池",
+    "空穴传输材料",
+    "稳定性"
+   ],
+   "field": "材料化学",
+   "title_en": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02173-9",
+   "doi": "10.1038/s41560-026-02173-9",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig1_HTML.png",
+   "authors": "Tengfei Pan, Biyun Ren, Wan Yang, Qing Yao, Kaiyu Wang, Shijing Qian, Xin Zhao, Yajing Li, Yingdong Xia, Lingfeng Chao, Yonghua Chen, Wei Huang",
+   "id": "10.1038/s41560-026-02173-9"
+  },
+  {
+   "title_zh": "酶法调控糖链长度，做“活”的糖",
+   "blurb": "把糖串起来的酶和引发反应的分子之间结合力可以调节，从而精确控制糖链长度，为生物学研究提供定制糖链。",
+   "tags": [
+    "酶催化",
+    "糖链",
+    "化学生物学"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Enzymatic reactions adapted to make ‘living’ chains of sugars",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03382-8",
+   "doi": "10.1038/d41586-026-03382-8",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03382-8/d41586-026-03382-8_54020062.jpg",
+   "authors": "Yang Ji, Peng George Wang",
+   "id": "10.1038/d41586-026-03382-8"
+  },
+  {
+   "title_zh": "AI 生成+筛选，找出八个新交变磁体",
+   "blurb": "用扩散模型生成 51200 个晶体结构，再用图神经网络分类和 DFT+U 验证，最终从海量结构中挑出八个新交变磁体候选，其中 NiCO3 和 OHFe2F5 表现突出。",
+   "tags": [
+    "AI 材料发现",
+    "交变磁体",
+    "自旋电子学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75804?af=R",
+   "doi": "10.1002/adma.75804",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/98fcec58-d653-4d9b-9706-63ba7b945bca/adma75804-gra-0001-m.png",
+   "authors": "Jiwon Choi, \nYuhyun Cha, \nYoon‐Gu Kang, \nZe‐Feng Gao, \nZhong‐Yi Lu, \nClaudio Zeni, \nMyung Joon Han",
+   "id": "10.1002/adma.75804"
+  },
+  {
+   "title_zh": "应力释放小分子，让柔性叠层电池更抗造",
+   "blurb": "基于光致异构化螺吡喃分子 SPMA 的动态应力释放策略，用于柔性钙钛矿/有机叠层太阳能电池，同时诱导晶面取向、降低晶格应变并耗散外部应力。器件效率达 25.87%（认证 25.29%），机械稳定性出色。",
+   "tags": [
+    "柔性太阳能电池",
+    "应力释放",
+    "螺吡喃"
+   ],
+   "field": "材料化学",
+   "title_en": "Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells",
+   "source": "Joule",
+   "kind": "paper",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00436-8?rss=yes",
+   "doi": "10.1016/j.joule.2026.102752",
+   "image": null,
+   "authors": "Chenli Zhao, Tianyi Zhu, Weijie Chen, Denghui Ma, Gaoyin Wang, Jialei Zheng, Zhao Qi, Pengpeng Dong, Ziyue Wang, Haiyang Chen, Yunxiu Shen, Jianlin Yao, Yaowen Li",
+   "id": "10.1016/j.joule.2026.102752"
+  },
+  {
+   "title_zh": "无碱催化氢解，聚氨酯废料变单体",
+   "blurb": "用负载型非晶硫化钼催化剂（a-MoSx/Al2O3）在无碱条件下氢解聚氨酯，芳香胺回收率 94.6%，多元醇回收率 99.9%。硫空位促进解聚并抑制再聚合，催化剂可再生。",
+   "tags": [
+    "聚氨酯回收",
+    "催化氢解",
+    "废物利用"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Sustainable Depolymerization of Polyurethane Waste via Base‐Free Catalytic Hydrogenolysis",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9359486?af=R",
+   "doi": "10.1002/anie.9359486",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/5ee65e95-69b4-4d77-9e84-d8c7f32d2d76/anie75940-gra-0001-m.png",
+   "authors": "Congxue Yuan, \nShuang Cao, \nRuitong Gao, \nXiaolong Yang, \nFulai Liu, \nYajing Duan, \nHui Du",
+   "id": "10.1002/anie.9359486"
+  },
+  {
+   "title_zh": "分子笼催化剂性能差万倍，新法找原因",
+   "blurb": "研究者开发新方法识别高效仿酶分子笼催化剂，这些中空结构能捕获分子加速反应。性能差异巨大，最好的催化剂活性比最差的高出 10000 倍以上。",
+   "tags": [
+    "分子笼",
+    "仿酶催化",
+    "催化剂设计"
+   ],
+   "field": "催化",
+   "title_en": "Why molecular cage catalysts show enormous differences in performance",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-helps-chemists-desi-1.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html"
+  },
+  {
+   "title_zh": "X 射线追踪铁分子光响应中间态",
+   "blurb": "团队用 X 射线追踪含铁分子受光激发后电子重排的短暂中间步骤，有助于理解化学键断裂和形成等基本过程，涉及 HZB、PSI 和欧洲 XFEL。",
+   "tags": [
+    "X 射线光谱",
+    "光化学",
+    "反应中间体"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "X-rays reveal fleeting intermediate step as iron-containing molecule responds to light",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-11-rays-reveal-fleeting-intermediate-iron.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-hrixs-spectrometer.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-11-rays-reveal-fleeting-intermediate-iron.html"
+  },
+  {
+   "title_zh": "普通金属里藏着新型磁性",
+   "blurb": "科学家在一种看似普通的金属中发现奇怪磁性：整体无磁化，却深刻改变电子行为，为理解奇异量子材料和未来电子技术提供新线索。",
+   "tags": [
+    "磁性",
+    "量子材料",
+    "电子行为"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "A simple metal is hiding a strange new form of magnetism",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/arpes-probing-the-p-wave-spin-texture-in-eusi.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm"
+  },
+  {
+   "title_zh": "配体场重构让钴酸锂扛住 4.7 V",
+   "blurb": "通过体相氟掺入重构配体场，稳定 LiCoO2 的氧亚晶格，在 4.7 V 高截止电压下抑制表面重构和化学机械降解，实现优异循环稳定性。",
+   "tags": [
+    "锂离子电池",
+    "钴酸锂",
+    "高电压"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Ligand-field reconstruction enables 4.7 V LiCoO 2 with suppressed chemomechanical degradation for high-energy batteries",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee05635k",
+   "doi": "10.1039/d6ee05635k",
+   "image": null,
+   "authors": "Haochen Gong, Yue Mao, Shaowei Wang, Siyu Fang, Shuai Hao, Jie Sun",
+   "id": "10.1039/d6ee05635k"
+  },
+  {
+   "title_zh": "欧洲企业投资电池回收",
+   "blurb": "尽管欧洲电池行业过往记录不佳，相关回收项目仍获得资金支持。",
+   "tags": [
+    "电池回收",
+    "欧洲",
+    "投资"
+   ],
+   "field": "化学工程",
+   "title_en": "European firms invest in battery recycling",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/business/investment/European-firms-invest-battery-recycling/104/web/2026/11?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/European-investment-in-battery-recycling---691845:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Ana Castelain",
+   "id": "https://cen.acs.org/business/investment/European-firms-invest-battery-recycling/104/web/2026/11?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "惰性气体不惰",
+  "text": "氙气能与氟气在特定条件下反应生成二氟化氙，打破了惰性气体“不反应”的旧观念。"
+ },
+ "stats": {
+  "fetched": 2222,
+  "candidates": 90
+ },
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T14:08:27+08:00"
+}
