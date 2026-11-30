@@ -1,0 +1,195 @@
+{
+ "lead": "今天主打一个“调控”：调形貌、调反应路径、调孔道，化学人就是爱插手。",
+ "items": [
+  {
+   "title_zh": "星形八爪分子给太阳能电池上保险",
+   "blurb": "把Y系列受体接到POSS笼子上，做出星形八聚物POSS-8Y。它玻璃化转变温度179°C，掺进D18:BTP-eC9体系后，三元有机太阳能电池效率达20.08%，80°C下T80约1128小时，热稳定性提升近四倍。",
+   "tags": [
+    "有机光伏",
+    "非富勒烯受体",
+    "稳定性"
+   ],
+   "field": "材料化学",
+   "title_en": "Silsesquioxane‐Cored Star‐Shaped Octameric Acceptors as Kinetic Regulators for Efficient and Thermally Robust Organic Photovoltaics",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9925270?af=R",
+   "doi": "10.1002/anie.9925270",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/e64c251b-9b16-4756-ab6b-9094a0d4d432/anie75942-gra-0001-m.png",
+   "authors": "Yang Cheng, \nBo Wang, \nGongqiang Li, \nWenbin Lai, \nChaowei Zhao, \nDongdong Xia, \nWeiwei Li",
+   "id": "10.1002/anie.9925270"
+  },
+  {
+   "title_zh": "甲烷加水低温产氢，一锅端",
+   "blurb": "在La掺杂CeO2上放Pt团簇，用晶格氧把水分解和甲烷氧化拆开，500°C以下一步完成甲烷水蒸气重整。产氢速率3714 mmol gcat⁻¹ h⁻¹，每摩尔甲烷产3.87摩尔氢，接近理论值4。",
+   "tags": [
+    "甲烷重整",
+    "产氢",
+    "晶格氧"
+   ],
+   "field": "催化",
+   "title_en": "One‐Step Near‐Theoretical H2 Production From CH4/H2O at Low Temperature via La‐Promoted Lattice‐Oxygen‐Decoupled Catalysis",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6055480?af=R",
+   "doi": "10.1002/anie.6055480",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/20f92142-28fe-42c1-805d-69ed6678b584/anie75970-gra-0001-m.png",
+   "authors": "Wenbin Li, \nYunxia Liu, \nYongquan Qu, \nSai Zhang",
+   "id": "10.1002/anie.6055480"
+  },
+  {
+   "title_zh": "一个试剂打两份工，钴催化排班",
+   "blurb": "钴(III)-salen催化剂让磺酰肼先当自由基前体、再当亲核试剂，通过质子耦合电子转移控制节奏，实现单试剂对烯烃和双环丁烷的1,2-双官能化。试剂不用提前分身，催化剂说了算。",
+   "tags": [
+    "双官能化",
+    "钴催化",
+    "试剂分化"
+   ],
+   "field": "有机合成",
+   "title_en": "Catalyst‐Controlled Differentiation of a Single Reagent Enables Alkene Difunctionalization",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9496977?af=R",
+   "doi": "10.1002/anie.9496977",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/faa464e4-9a76-43c7-b843-6d673893fc36/anie75989-gra-0001-m.png",
+   "authors": "Seunghoon Han, \nEunseon Yang, \nJinwook Jeong, \nMyeongho Lee, \nDongwook Kim, \nSungwoo Hong",
+   "id": "10.1002/anie.9496977"
+  },
+  {
+   "title_zh": "三模块COF光催化全解水",
+   "blurb": "在TpBpy-COF里塞进第三个电子给体模块，构建三模块分子结。TpBpyBT-COF电荷分离最好，配上气液固三相界面和Pt负载，可见光下全解水稳定产氢产氧。",
+   "tags": [
+    "共价有机框架",
+    "光催化",
+    "全解水"
+   ],
+   "field": "材料化学",
+   "title_en": "Three‐Motif Molecular Junction Covalent Organic Frameworks for Efficient Photocatalytic Overall Water Splitting",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1606276?af=R",
+   "doi": "10.1002/anie.1606276",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/b70fe2cb-7321-40ff-b7b8-037973dffb4f/anie75978-gra-0001-m.png",
+   "authors": "Li‐Wen Bai, \nHong Dong, \nZhi‐Hao Zhao, \nYang Liu, \nYing‐Xue Ma, \nXin Wang, \nYa Wang, \nFeng‐Ming Zhang, \nYa‐Qian Lan",
+   "id": "10.1002/anie.1606276"
+  },
+  {
+   "title_zh": "碳自由基也能触发铁死亡",
+   "blurb": "用碳中心自由基驱动脂质过氧化，绕开铁依赖，建立铁非依赖的铁死亡策略。热响应纳米平台M-AI-A在43°C以上释放烷基自由基，在缺铁的非小细胞肺癌细胞里也能诱导铁死亡。",
+   "tags": [
+    "铁死亡",
+    "自由基",
+    "肿瘤治疗"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Carbon Radical Cascades Enable Iron‐Independent Ferroptosis for Overcoming Tumor Adaptive Resistance",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1183209?af=R",
+   "doi": "10.1002/anie.1183209",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/15901d0a-c75a-49e3-8d7d-99945f8c4bbd/anie75949-gra-0001-m.png",
+   "authors": "Leilei Ying, \nYuting Lu, \nChao Chen, \nKening Li, \nYixin He, \nFan Wu, \nHuiyan Li, \nZhe Liu, \nAo Wang, \nYi Feng, \nWentao Li, \nPeiran Zhao, \nWenbo Bu, \nXinhong He",
+   "id": "10.1002/anie.1183209"
+  },
+  {
+   "title_zh": "扩散忆阻器阵列玩时间计算",
+   "blurb": "把扩散型忆阻器从单个器件做到28×14阵列，靠限域金属离子迁移控制弛豫动力学，用于神经形态计算。随机离子运动这个老难题，被阵列化往前推了一步。",
+   "tags": [
+    "忆阻器",
+    "神经形态计算",
+    "离子迁移"
+   ],
+   "field": "材料化学",
+   "title_en": "Tunable diffusive memristor arrays for neuromorphic temporal computing",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02815-z",
+   "doi": "10.1038/s41563-026-02815-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02815-z/MediaObjects/41563_2026_2815_Fig1_HTML.png",
+   "authors": "Yunzhi Ling, Zheshun Xiong, Yi Huang, Alireza Jaberi Rad, Jiacheng Wang, Wuyu Zhao, Koushik Kumar, Zhizheng Wang, Jieun Park, Stephen S. Nonnenmann, Peng Bai, Lichun Zhang, Haiyan Tan, Qiangfei Xia",
+   "id": "10.1038/s41563-026-02815-z"
+  },
+  {
+   "title_zh": "气相蛋白离子二级结构，CD照出来",
+   "blurb": "在低温离子阱里测气相肌红蛋白和β-乳球蛋白离子的远紫外圆二色谱，首次直接看到α-螺旋和β-折叠特征。β-折叠含量随电荷态升高而下降，说明电荷诱导去折叠。",
+   "tags": [
+    "圆二色谱",
+    "蛋白离子",
+    "二级结构"
+   ],
+   "field": "分析化学",
+   "title_en": "Secondary Structures of Mass-Selected Protein Ions Revealed by Far-UV Circular Dichroism Spectroscopy",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21098",
+   "doi": "10.1021/jacs.6c21098",
+   "image": null,
+   "authors": "Il Tae Yoo, Jinho Jeong, Jiyeon Yun, Jiyoung Heo, Nam Joon Kim",
+   "id": "10.1021/jacs.6c21098"
+  },
+  {
+   "title_zh": "纳米限域做出埃级孔分离膜",
+   "blurb": "用咪唑/胺功能化多孔有机聚合物当动态调节剂，限域界面聚合长出均匀连通的埃级孔聚酰胺薄膜。盐/抗生素选择性约80，水渗透率约15 L m⁻² h⁻¹ bar⁻¹，抗生素脱盐纯度97.6%。",
+   "tags": [
+    "分离膜",
+    "界面聚合",
+    "埃级孔"
+   ],
+   "field": "化学工程",
+   "title_en": "Nanoconfined interfacial polymerization engineers thin films with interconnected angstrom pores for ion/molecule separation",
+   "source": "Science Advances",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8931?af=R",
+   "doi": "10.1126/sciadv.aef8931",
+   "image": null,
+   "authors": "Kai Zhang, Bingxin Gu, Fan Zheng, Zhaobin Sun, Shijie Xie, Mingjie Yin, Yan-Li Ji, Quan-Fu An, Congjie Gao",
+   "id": "10.1126/sciadv.aef8931"
+  },
+  {
+   "title_zh": "高熵催化剂里氢和CO2各就各位",
+   "blurb": "Li和Al双原子掺杂的高熵氧化物，构建合金-氧化物界面，让氢溢流和CO2活化位点耦合，逆水煤气变换反应中快速、选择性地产CO，还能在苛刻条件下保持稳定。",
+   "tags": [
+    "高熵氧化物",
+    "CO2还原",
+    "氢溢流"
+   ],
+   "field": "催化",
+   "title_en": "Coupled hydrogen spillover and CO2 activation sites in high-entropy catalysts for CO2 reduction",
+   "source": "Chem",
+   "kind": "paper",
+   "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00412-2?rss=yes",
+   "doi": "10.1016/j.chempr.2026.103346",
+   "image": null,
+   "authors": "Hailing Yu, Caiqi Wang, Xin Wang, Young-Hoon Kim, Yonghee Lee, Jinghua Guo, J. Anibal Boscoboinik, Alexander S. Ivanov, Yuanpeng Zhang, Leighanne C. Gallington, Victoria Cooley, Shuai Yuan, Murillo Lo",
+   "id": "10.1016/j.chempr.2026.103346"
+  },
+  {
+   "title_zh": "材料里缺陷的光学指纹被算出来了",
+   "blurb": "科学家预测了材料内部微小原子缺陷特有的光学指纹，可用于识别缺陷的身份和排布。这有望帮研究者精确调控量子光源，给通信和传感技术开新路。",
+   "tags": [
+    "量子光源",
+    "原子缺陷",
+    "光学指纹"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/optical-fingerprints.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
+  }
+ ],
+ "fun_fact": {
+  "title": "石墨比钻石稳定",
+  "text": "常温常压下，石墨的化学稳定性比钻石更高，钻石其实会缓慢转变为石墨，只是速度慢到没法察觉。所以“钻石恒久远”更多是广告词。"
+ },
+ "stats": {
+  "fetched": 2225,
+  "candidates": 90
+ },
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T14:49:27+08:00"
+}

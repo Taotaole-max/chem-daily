@@ -1,0 +1,101 @@
+{
+ "title": "星形八爪分子给太阳能电池上保险",
+ "cover_title": "八爪分子给电池上保险",
+ "cover_lines": [
+  "星形八聚物热稳提升四倍",
+  "甲烷加水500°C以下产氢",
+  "一个试剂打两份工"
+ ],
+ "body": "今天刷到几条挺有意思的，有给太阳能电池续命的，有让甲烷低温产氢的，还有让一个试剂打两份工的。\n\n1️⃣ 把Y系列受体接到POSS笼子上，做出星形八聚物POSS-8Y，玻璃化转变温度179°C。掺进D18:BTP-eC9体系后，三元有机太阳能电池效率达20.08%，80°C下T80约1128小时，热稳定性提升近四倍。这招相当于给电池加了层保险。（Angewandte Chemie）\n\n2️⃣ 在La掺杂CeO2上放Pt团簇，用晶格氧把水分解和甲烷氧化拆开，500°C以下一步完成甲烷水蒸气重整。产氢速率3714 mmol gcat⁻¹ h⁻¹，每摩尔甲烷产3.87摩尔氢，接近理论值4。低温产氢，听着就省心。（Angewandte Chemie）\n\n3️⃣ 钴(III)-salen催化剂让磺酰肼先当自由基前体、再当亲核试剂，通过质子耦合电子转移控制节奏，实现单试剂对烯烃和双环丁烷的1,2-双官能化。试剂不用提前分身，催化剂说了算，省事。（Angewandte Chemie）\n\n4️⃣ 用碳中心自由基驱动脂质过氧化，绕开铁依赖，建立铁非依赖的铁死亡策略。热响应纳米平台M-AI-A在43°C以上释放烷基自由基，在缺铁的非小细胞肺癌细胞里也能诱导铁死亡。自由基也能触发铁死亡，思路挺清奇。（Angewandte Chemie）\n\n5️⃣ 把扩散型忆阻器从单个器件做到28×14阵列，靠限域金属离子迁移控制弛豫动力学，用于神经形态计算。随机离子运动这个老难题，被阵列化往前推了一步。做器件的同学应该懂这有多不容易。（Nature Materials）\n\n大家最近在做什么方向，有没有被实验虐到？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "有机太阳能电池",
+  "催化",
+  "有机合成",
+  "铁死亡",
+  "忆阻器"
+ ],
+ "id": "2026-11-30",
+ "kind": "daily",
+ "date": "2026-11-30",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "11月30日 周一",
+   "title": "八爪分子给电池上保险",
+   "lines": [
+    "星形八聚物热稳提升四倍",
+    "甲烷加水500°C以下产氢",
+    "一个试剂打两份工"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/e64c251b-9b16-4756-ab6b-9094a0d4d432/anie75942-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/20f92142-28fe-42c1-805d-69ed6678b584/anie75970-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/faa464e4-9a76-43c7-b843-6d673893fc36/anie75989-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "星形八爪分子给太阳能电池上保险",
+   "text": "把Y系列受体接到POSS笼子上，做出星形八聚物POSS-8Y。它玻璃化转变温度179°C，掺进D18:BTP-eC9体系后，三元有机太阳能电池效率达20.08%，80°C下T80约1128小时，热稳定性提升近四倍。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Silsesquioxane‐Cored Star‐Shaped Octameric Acceptors as Kinetic Regulators for Efficient and Thermally Robust Organic Photovoltaics",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/e64c251b-9b16-4756-ab6b-9094a0d4d432/anie75942-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "催化",
+   "title": "甲烷加水低温产氢，一锅端",
+   "text": "在La掺杂CeO2上放Pt团簇，用晶格氧把水分解和甲烷氧化拆开，500°C以下一步完成甲烷水蒸气重整。产氢速率3714 mmol gcat⁻¹ h⁻¹，每摩尔甲烷产3.87摩尔氢，接近理论值4。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "One‐Step Near‐Theoretical H2 Production From CH4/H2O at Low Temperature via La‐Promoted Lattice‐Oxygen‐Decoupled Catalysis",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/20f92142-28fe-42c1-805d-69ed6678b584/anie75970-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "一个试剂打两份工，钴催化排班",
+   "text": "钴(III)-salen催化剂让磺酰肼先当自由基前体、再当亲核试剂，通过质子耦合电子转移控制节奏，实现单试剂对烯烃和双环丁烷的1,2-双官能化。试剂不用提前分身，催化剂说了算。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Catalyst‐Controlled Differentiation of a Single Reagent Enables Alkene Difunctionalization",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/faa464e4-9a76-43c7-b843-6d673893fc36/anie75989-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "碳自由基也能触发铁死亡",
+   "text": "用碳中心自由基驱动脂质过氧化，绕开铁依赖，建立铁非依赖的铁死亡策略。热响应纳米平台M-AI-A在43°C以上释放烷基自由基，在缺铁的非小细胞肺癌细胞里也能诱导铁死亡。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Carbon Radical Cascades Enable Iron‐Independent Ferroptosis for Overcoming Tumor Adaptive Resistance",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/15901d0a-c75a-49e3-8d7d-99945f8c4bbd/anie75949-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "材料化学",
+   "title": "扩散忆阻器阵列玩时间计算",
+   "text": "把扩散型忆阻器从单个器件做到28×14阵列，靠限域金属离子迁移控制弛豫动力学，用于神经形态计算。随机离子运动这个老难题，被阵列化往前推了一步。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Tunable diffusive memristor arrays for neuromorphic temporal computing",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02815-z/MediaObjects/41563_2026_2815_Fig1_HTML.png"
+  }
+ ]
+}
