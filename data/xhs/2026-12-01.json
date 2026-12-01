@@ -1,0 +1,100 @@
+{
+ "title": "电镜一次扫描拍出3D原子",
+ "cover_title": "电镜一次扫描拍出3D原子",
+ "cover_lines": [
+  "单次扫描拿到三维原子坐标",
+  "卤水同时提锂和镁",
+  "酶催化给芳环塞进一个碳"
+ ],
+ "body": "今天这几条，有能让你少扫几遍电镜的，也有把卤水吃干榨净的。\n\n1️⃣ 电子叠层干涉术在单次扫描里拿到了三维原子坐标，轴向精度皮米级，横向分辨率深亚埃级。以后看材料内部原子怎么排，不用反复扫了。（Nature Materials）\n\n2️⃣ 双功能膜电渗析系统从卤水里一边选择性提锂，一边原位生成氢氧化镁，富锂浓缩液直接转成电池级碳酸锂。卤水里的两种金属都不浪费。（Nature Chemical Engineering）\n\n3️⃣ 工程化的多铜氧化酶从硝基烷烃实现分子间插碳，把六元芳环扩成七元骨架，得到托酮和喹啉。骨架编辑又多了一种酶法工具。（Nature Catalysis）\n\n4️⃣ 离子钉扎策略实现公斤级合成n型碲化铋，做出高效稳定的全尺寸热电器件。n型性能提上来，热电器件才能更实用。（Nature Energy）\n\n5️⃣ 把邻碳硼烷当亲核终止试剂，通过B–H活化在钯/降冰片烯催化下形成C–B键，一锅同时构建C–C和C–B键。碳硼烷这种三维团块也能参与Catellani反应了。（Angewandte Chemie）\n\n你最近在做什么方向，有没有被哪条戳中？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "电镜",
+  "电催化",
+  "有机合成",
+  "能源材料"
+ ],
+ "id": "2026-12-01",
+ "kind": "daily",
+ "date": "2026-12-01",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月1日 周二",
+   "title": "电镜一次扫描拍出3D原子",
+   "lines": [
+    "单次扫描拿到三维原子坐标",
+    "卤水同时提锂和镁",
+    "酶催化给芳环塞进一个碳"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02817-x/MediaObjects/41563_2026_2817_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00467-z/MediaObjects/44286_2026_467_Figa_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01640-6/MediaObjects/41929_2026_1640_Figa_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "电子显微镜一次扫描拍出3D原子",
+   "text": "用电子叠层干涉术（electron ptychographic interferometry）在单次扫描中拿到三维原子坐标，轴向精度达到皮米级，横向分辨率深亚埃级。以后看材料内部原子怎么排，不用反复扫了。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02817-x/MediaObjects/41563_2026_2817_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "化学工程",
+   "title": "双功能膜从卤水同时提锂和镁",
+   "text": "双功能膜电渗析系统一边选择性提取锂，一边原位生成氢氧化镁（Mg(OH)2）实现镁的资源化，富锂浓缩液直接转化成电池级碳酸锂（Li2CO3）。卤水里的两种金属都不浪费。",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "title_en": "Simultaneous lithium extraction and magnesium valorization from brine via separation−dissociation bifunctional membranes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00467-z/MediaObjects/44286_2026_467_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "酶催化给芳环塞进一个碳",
+   "text": "用工程化的多铜氧化酶（multicopper oxidase）从硝基烷烃实现分子间插碳，把六元芳环扩成七元骨架，得到托酮和喹啉。骨架编辑又多了一种酶法工具。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01640-6/MediaObjects/41929_2026_1640_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "材料化学",
+   "title": "离子钉扎让碲化铋公斤级量产",
+   "text": "用离子钉扎策略实现公斤级合成n型碲化铋，做出高效稳定的全尺寸热电器件。n型性能提上来，热电器件才能更实用。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02167-7/MediaObjects/41560_2026_2167_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "有机合成",
+   "title": "碳硼烷也来玩Catellani反应",
+   "text": "把邻碳硼烷当亲核终止试剂，通过B–H活化在钯/降冰片烯（Pd/NBE）催化下形成C–B键，一锅同时构建C–C和C–B键。碳硼烷这种三维团块也能参与Catellani反应了。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Boron Cluster in Catellani‐Type Reactions: Palladium/Norbornene‐Catalyzed C–H/B–H Activation for the Synthesis of Diverse and Complex Aryl Carboranes",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/83b881ad-bf4a-401e-b237-fdbec3224dda/anie75965-gra-0001-m.png"
+  }
+ ]
+}

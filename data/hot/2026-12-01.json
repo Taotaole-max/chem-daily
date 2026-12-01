@@ -1,0 +1,353 @@
+{
+ "updated": "2026-12-01",
+ "windows": [
+  {
+   "key": "1m",
+   "label": "近 1 个月",
+   "items": [
+    {
+     "title_en": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+     "source": "Nature Machine Intelligence",
+     "cited": 28,
+     "date": "2026-11-26",
+     "link": "https://doi.org/10.1038/s42256-026-01334-5",
+     "tier": 7,
+     "title_zh": "强化学习优化扩散模型加速材料逆向设计",
+     "one_line": "用强化学习微调扩散模型，减少对大量标注数据的依赖，实现目标导向的材料设计。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Feynman–Kac-flow: inference steering of conditional flow matching to an energy-tilted posterior",
+     "source": "Digital Discovery",
+     "cited": 18,
+     "date": "2026-11-12",
+     "link": "https://doi.org/10.1039/d6dd00258g",
+     "tier": 5,
+     "title_zh": "Feynman-Kac流：条件流匹配的推断引导",
+     "one_line": "将Feynman-Kac引导推广到条件流匹配，实现推断时向能量倾斜分布的控制。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "SimPoly: Simulation of polymers with machine learning force fields derived from first principles",
+     "source": "Nature Communications",
+     "cited": 13,
+     "date": "2026-11-09",
+     "link": "https://doi.org/10.1038/s41467-026-78736-x",
+     "tier": 7,
+     "title_zh": "SimPoly：基于第一性原理机器学习力场的聚合物模拟",
+     "one_line": "用第一性原理数据训练机器学习力场，兼顾精度与效率，模拟聚合物多尺度行为。",
+     "field": "高分子与软物质"
+    },
+    {
+     "title_en": "Toward triggered generation of indistinguishable single photons from MoTe2 quantum emitters",
+     "source": "Nature Communications",
+     "cited": 9,
+     "date": "2026-11-11",
+     "link": "https://doi.org/10.1038/s41467-026-78808-y",
+     "tier": 7,
+     "title_zh": "MoTe2量子发射器产生不可区分单光子",
+     "one_line": "在二维材料MoTe2中实现可重复的电信波段单光子源，提升光子不可区分性。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Charge and Spin Photogalvanic Effects in the p ‐Wave Magnet NiI 2",
+     "source": "Advanced Materials",
+     "cited": 8,
+     "date": "2026-11-30",
+     "link": "https://doi.org/10.1002/adma.75868",
+     "tier": 8,
+     "title_zh": "NiI2中的电荷与自旋光伽伐尼效应",
+     "one_line": "第一性原理计算表明，非线性光学输运可探测p波磁体NiI2的磁态与铁电极化。",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "Systematic trends in water properties across Jacob's ladder density functionals",
+     "source": "Digital Discovery",
+     "cited": 8,
+     "date": "2026-11-11",
+     "link": "https://doi.org/10.1039/d6dd00571c",
+     "tier": 5,
+     "title_zh": "水性质在Jacob阶梯密度泛函中的系统趋势",
+     "one_line": "系统比较不同密度泛函对水性质的预测，为选择交换关联近似提供依据。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Inverse Design of Inorganic Compounds with Generative AI",
+     "source": "Journal of the American Chemical Society",
+     "cited": 7,
+     "date": "2026-11-13",
+     "link": "https://doi.org/10.1021/jacs.6c18007",
+     "tier": 8,
+     "title_zh": "生成式AI逆向设计无机化合物",
+     "one_line": "将生成式AI用于无机化合物逆向设计，从目标性质直接生成候选结构。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+     "source": "Nature Communications",
+     "cited": 7,
+     "date": "2026-11-28",
+     "link": "https://doi.org/10.1038/s41467-026-79640-0",
+     "tier": 7,
+     "title_zh": "EGMOF：混合扩散-Transformer高效生成MOF",
+     "one_line": "结合扩散模型与Transformer，无需大量标注数据即可按目标性质生成金属有机框架。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Exploring transition metal complexes with large language models",
+     "source": "Chemical Science",
+     "cited": 7,
+     "date": "2026-11-11",
+     "link": "https://doi.org/10.1039/d6sc00436a",
+     "tier": 6,
+     "title_zh": "大语言模型探索过渡金属配合物",
+     "one_line": "微调开源大语言模型，生成并筛选过渡金属配合物，探索其化学空间。",
+     "field": "无机与配位"
+    },
+    {
+     "title_en": "Thermoelastic Wave‐Based Logic for Mechanically Cognitive Materials",
+     "source": "Advanced Functional Materials",
+     "cited": 7,
+     "date": "2026-11-10",
+     "link": "https://doi.org/10.1002/adfm.79391",
+     "tier": 6,
+     "title_zh": "热弹性波逻辑用于机械认知材料",
+     "one_line": "利用波散射与机械记忆实现低延迟的弹性声学计算，构建多功能机械材料。",
+     "field": "材料化学"
+    }
+   ]
+  },
+  {
+   "key": "3m",
+   "label": "近 3 个月",
+   "items": [
+    {
+     "title_en": "Thermal conductivity predictions with foundation atomistic models",
+     "source": "Nature Communications",
+     "cited": 72,
+     "date": "2026-09-05",
+     "link": "https://doi.org/10.1038/s41467-026-76391-w",
+     "tier": 7,
+     "title_zh": "用基础原子模型预测热导率",
+     "one_line": "用机器学习基础模型算材料热导率，并与传统判据对比验证",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Less can be more for predicting properties with large language models",
+     "source": "Nature Computational Science",
+     "cited": 35,
+     "date": "2026-10-12",
+     "link": "https://doi.org/10.1038/s43588-026-01045-2",
+     "tier": 8,
+     "title_zh": "大模型预测性质，少即是多",
+     "one_line": "研究大语言模型预测材料性质时怎样用更少数据更可靠",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Low Energy Excitations in a [4]Triangulene Honeycomb Antiferromagnet",
+     "source": "ACS Nano",
+     "cited": 32,
+     "date": "2026-10-20",
+     "link": "https://doi.org/10.1021/acsnano.6c11666",
+     "tier": 7,
+     "title_zh": "三角烯蜂窝反铁磁体的低能激发",
+     "one_line": "在表面合成碳基蜂窝晶格，观测到低能磁激发",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "AIMNet2-rxn: A machine-learned potential for generalized reaction modeling on a millions-of-pathways scale",
+     "source": "Science Advances",
+     "cited": 32,
+     "date": "2026-10-07",
+     "link": "https://doi.org/10.1126/sciadv.aea1557",
+     "tier": 7,
+     "title_zh": "可模拟百万条反应路径的通用势",
+     "one_line": "训练出能覆盖多种反应的机器学习势，可大规模模拟反应机理",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Robust Spin Splitting and Fermiology in the Layered Altermagnet CoNb4Se8",
+     "source": "Advanced Materials",
+     "cited": 29,
+     "date": "2026-10-18",
+     "link": "https://doi.org/10.1002/adma.75367",
+     "tier": 8,
+     "title_zh": "层状交错磁体CoNb4Se8的自旋劈裂",
+     "one_line": "用光电子谱确认层状交错磁体中的自旋劈裂和费米面结构",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+     "source": "Nature Machine Intelligence",
+     "cited": 28,
+     "date": "2026-11-26",
+     "link": "https://doi.org/10.1038/s42256-026-01334-5",
+     "tier": 7,
+     "title_zh": "扩散模型加强化学习加速材料逆向设计",
+     "one_line": "用强化学习调扩散模型，少量标注数据就能按目标生成新材料",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Colossal magnetic tunability of excitons in 2D van der Waals magnetic semiconductor CrSBr",
+     "source": "Nature Communications",
+     "cited": 21,
+     "date": "2026-09-24",
+     "link": "https://doi.org/10.1038/s41467-026-77986-z",
+     "tier": 7,
+     "title_zh": "二维磁体CrSBr中激子的巨大磁调",
+     "one_line": "在二维磁性半导体里发现激子受磁场调控幅度很大",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "Single-stripe magnetic order and bilayer spin dynamics in single-crystalline La3Ni2O7",
+     "source": "Nature Materials",
+     "cited": 19,
+     "date": "2026-10-02",
+     "link": "https://doi.org/10.1038/s41563-026-02768-3",
+     "tier": 9,
+     "title_zh": "La3Ni2O7单晶的单条纹磁序与双层自旋动力学",
+     "one_line": "在镍氧化物单晶中确定磁序结构并测量双层自旋动力学",
+     "field": "无机与配位"
+    },
+    {
+     "title_en": "Interlayer hybridization promotes superconductivity in bilayer nickelates",
+     "source": "Nature Materials",
+     "cited": 16,
+     "date": "2026-09-23",
+     "link": "https://doi.org/10.1038/s41563-026-02750-z",
+     "tier": 9,
+     "title_zh": "层间杂化促进双层镍酸盐超导",
+     "one_line": "指出双层镍酸盐的超导来自层间轨道杂化",
+     "field": "无机与配位"
+    },
+    {
+     "title_en": "Extending single-cell proteomics from HeLa to small primary human immune cells",
+     "source": "Nature Communications",
+     "cited": 15,
+     "date": "2026-09-19",
+     "link": "https://doi.org/10.1038/s41467-026-77675-x",
+     "tier": 7,
+     "title_zh": "单细胞蛋白质组学扩展到人免疫细胞",
+     "one_line": "建立高灵敏无标记平台，从少量原代免疫细胞测得更深蛋白质组",
+     "field": "分析化学"
+    }
+   ]
+  },
+  {
+   "key": "12m",
+   "label": "近 1 年",
+   "items": [
+    {
+     "title_en": "The Open Materials 2024 (OMat24) inorganic materials dataset and models",
+     "source": "Nature Computational Science",
+     "cited": 599,
+     "date": "2026-06-02",
+     "link": "https://doi.org/10.1038/s43588-026-00996-w",
+     "tier": 8,
+     "title_zh": "开放无机材料数据集OMat24",
+     "one_line": "公开大规模无机材料数据与模型，供训练和评测材料机器学习模型。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Structural Insights into Recognition and Translocation of Oxidized Phospholipid by CD36 Using Mass Spectrometry, Molecular Docking, Dynamics, and Metadynamics Simulations",
+     "source": "Journal of the American Chemical Society",
+     "cited": 184,
+     "date": "2025-12-09",
+     "link": "https://doi.org/10.1021/jacs.5c07761",
+     "tier": 8,
+     "title_zh": "CD36识别氧化磷脂的结构机制",
+     "one_line": "用质谱和分子模拟揭示CD36如何识别并结合氧化磷脂。",
+     "field": "化学生物学与药物"
+    },
+    {
+     "title_en": "Vacuum ultraviolet second-harmonic generation in NH4B4O6F crystal",
+     "source": "Nature",
+     "cited": 148,
+     "date": "2026-01-28",
+     "link": "https://doi.org/10.1038/s41586-025-10007-z",
+     "tier": 10,
+     "title_zh": "NH4B4O6F晶体实现真空紫外倍频",
+     "one_line": "氟硼酸铵晶体可产生真空紫外倍频光，为紧凑激光源提供新材料。",
+     "field": "无机与配位"
+    },
+    {
+     "title_en": "NEP89: universal neuroevolution potential for inorganic and organic materials across 89 elements",
+     "source": "Nature Computational Science",
+     "cited": 145,
+     "date": "2026-07-08",
+     "link": "https://doi.org/10.1038/s43588-026-01009-6",
+     "tier": 8,
+     "title_zh": "覆盖89元素的通用神经演化势NEP89",
+     "one_line": "一个跨89种元素的通用机器学习势，兼顾速度快与精度高。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Co3O4 as full-solar-spectrum photocatalyst for selective methane conversion through reactive oxygen species control",
+     "source": "Nature Catalysis",
+     "cited": 143,
+     "date": "2026-01-23",
+     "link": "https://doi.org/10.1038/s41929-025-01471-x",
+     "tier": 9,
+     "title_zh": "Co3O4全光谱光催化选择性转化甲烷",
+     "one_line": "用四氧化三钴作全光谱光催化剂，通过调控活性氧选择性转化甲烷。",
+     "field": "催化"
+    },
+    {
+     "title_en": "Bayesian Optimization of Catalysis with In-Context Learning",
+     "source": "ACS Central Science",
+     "cited": 117,
+     "date": "2026-04-14",
+     "link": "https://doi.org/10.1021/acscentsci.5c02418",
+     "tier": 7,
+     "title_zh": "大模型上下文学习助力催化贝叶斯优化",
+     "one_line": "用冻结的大语言模型做带不确定度的回归，推动催化优化。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Boosting Acidic Oxygen Evolution Electrocatalysis by Engineering the Interfacial Water at the Electrified RuO 2 -Electrolyte Interface",
+     "source": "Journal of the American Chemical Society",
+     "cited": 104,
+     "date": "2025-12-10",
+     "link": "https://doi.org/10.1021/jacs.5c16177",
+     "tier": 8,
+     "title_zh": "调控界面水提升酸性析氧催化",
+     "one_line": "通过硼间隙掺杂改造RuO2界面水结构，提升酸性析氧稳定性。",
+     "field": "电化学与能源"
+    },
+    {
+     "title_en": "High-performance training and inference for deep equivariant interatomic potentials",
+     "source": "Digital Discovery",
+     "cited": 104,
+     "date": "2026-01-01",
+     "link": "https://doi.org/10.1039/d5dd00423c",
+     "tier": 5,
+     "title_zh": "深度等变原子势的高效训练与推理",
+     "one_line": "重构NequIP框架，让等变原子势训练和分子模拟大幅加速。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Broadband electromagnetic absorption up to 1473 K enabled by dielectric frequency-dispersion engineering in ceramic composites",
+     "source": "Nature Communications",
+     "cited": 102,
+     "date": "2025-12-10",
+     "link": "https://doi.org/10.1038/s41467-025-67003-0",
+     "tier": 7,
+     "title_zh": "陶瓷复合材料高温宽带电磁吸收",
+     "one_line": "靠介电频率色散调控，让陶瓷复合材料在1473K仍宽带吸波。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Defect-interface coupling for stable lattice-oxygen-driven oxygen evolution at industrial current densities",
+     "source": "Nature Communications",
+     "cited": 101,
+     "date": "2026-01-29",
+     "link": "https://doi.org/10.1038/s41467-026-68730-8",
+     "tier": 7,
+     "title_zh": "缺陷界面耦合实现稳定晶格氧析氧",
+     "one_line": "构建缺陷耦合异质结构，在工业电流密度下稳定驱动晶格氧析氧。",
+     "field": "电化学与能源"
+    }
+   ]
+  }
+ ]
+}

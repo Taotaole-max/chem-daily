@@ -1,0 +1,195 @@
+{
+ "lead": "今日份化学：原子级3D拍照、塑料变酸、卤水提锂，还有AI分子到底靠不靠谱。",
+ "items": [
+  {
+   "title_zh": "电子显微镜一次扫描拍出3D原子",
+   "blurb": "用电子叠层干涉术（electron ptychographic interferometry）在单次扫描中拿到三维原子坐标，轴向精度达到皮米级，横向分辨率深亚埃级。以后看材料内部原子怎么排，不用反复扫了。",
+   "tags": [
+    "电子显微",
+    "三维成像",
+    "原子分辨率"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02817-x",
+   "doi": "10.1038/s41563-026-02817-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02817-x/MediaObjects/41563_2026_2817_Fig1_HTML.png",
+   "authors": "Ang Li, Shuoyuan Huang, Yinhang Ma, Tong Liu, Xiaofei Ge, Zhaoqing Wang, Jingbo Pang, Mingzhu Xu, Quanzi Yuan, Stephen J. Pennycook, Hong-Jun Gao, Wu Zhou",
+   "id": "10.1038/s41563-026-02817-x"
+  },
+  {
+   "title_zh": "酶催化给芳环塞进一个碳",
+   "blurb": "用工程化的多铜氧化酶（multicopper oxidase）从硝基烷烃实现分子间插碳，把六元芳环扩成七元骨架，得到托酮和喹啉。骨架编辑又多了一种酶法工具。",
+   "tags": [
+    "酶催化",
+    "骨架编辑",
+    "芳环扩环"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01640-6",
+   "doi": "10.1038/s41929-026-01640-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01640-6/MediaObjects/41929_2026_1640_Figa_HTML.png",
+   "authors": "Bo Jiang, Binbin Chen, Hongxun Gao, Jiaxin Huang, Xiao Liu, Mingjie Ma, Yajie Wang",
+   "id": "10.1038/s41929-026-01640-6"
+  },
+  {
+   "title_zh": "碳硼烷也来玩Catellani反应",
+   "blurb": "把邻碳硼烷当亲核终止试剂，通过B–H活化在钯/降冰片烯（Pd/NBE）催化下形成C–B键，一锅同时构建C–C和C–B键。碳硼烷这种三维团块也能参与Catellani反应了。",
+   "tags": [
+    "碳硼烷",
+    "钯催化",
+    "C–H活化"
+   ],
+   "field": "有机合成",
+   "title_en": "Boron Cluster in Catellani‐Type Reactions: Palladium/Norbornene‐Catalyzed C–H/B–H Activation for the Synthesis of Diverse and Complex Aryl Carboranes",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2272966?af=R",
+   "doi": "10.1002/anie.2272966",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/83b881ad-bf4a-401e-b237-fdbec3224dda/anie75965-gra-0001-m.png",
+   "authors": "Shu‐Yi Li, \nYa‐Nan Ding, \nBo‐Sheng Zhang, \nJia‐Hao Li, \nXiao‐Ting Gong, \nJinhui Yang, \nXue‐Yuan Liu, \nYong‐Min Liang",
+   "id": "10.1002/anie.2272966"
+  },
+  {
+   "title_zh": "废塑料电催化变丙酮酸",
+   "blurb": "用PtCu合金催化剂加脉冲电催化，把废聚乳酸（PLA）塑料升级成丙酮酸（PA），选择性96.74%，克级生产，在真实水解液里稳定超过1000小时。技术经济分析显示每吨PA净赚3624美元。",
+   "tags": [
+    "电催化",
+    "塑料升级",
+    "丙酮酸"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Electrocatalytic Upcycling of Waste Polylactic Acid Plastics to Value-Added Pyruvic Acid",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17491",
+   "doi": "10.1021/jacs.6c17491",
+   "image": null,
+   "authors": "Xuejiao Li, Bo Zhou, Bingji Huang, Hongyao Xue, Jing Tang, Lisong Chen",
+   "id": "10.1021/jacs.6c17491"
+  },
+  {
+   "title_zh": "双功能膜从卤水同时提锂和镁",
+   "blurb": "双功能膜电渗析系统一边选择性提取锂，一边原位生成氢氧化镁（Mg(OH)2）实现镁的资源化，富锂浓缩液直接转化成电池级碳酸锂（Li2CO3）。卤水里的两种金属都不浪费。",
+   "tags": [
+    "膜分离",
+    "锂提取",
+    "卤水"
+   ],
+   "field": "化学工程",
+   "title_en": "Simultaneous lithium extraction and magnesium valorization from brine via separation−dissociation bifunctional membranes",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00467-z",
+   "doi": "10.1038/s44286-026-00467-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00467-z/MediaObjects/44286_2026_467_Figa_HTML.png",
+   "authors": "Fen Luo, Xiaojiang Li, Zijuan Ge, Jingjing Tu, Wenfeng Li, Xian Liang, Chengxiao Jiang, Yaoming Wang, Jie Tian, Weisheng Yu, Liang Wu, Tongwen Xu",
+   "id": "10.1038/s44286-026-00467-z"
+  },
+  {
+   "title_zh": "离子钉扎让碲化铋公斤级量产",
+   "blurb": "用离子钉扎策略实现公斤级合成n型碲化铋，做出高效稳定的全尺寸热电器件。n型性能提上来，热电器件才能更实用。",
+   "tags": [
+    "热电材料",
+    "碲化铋",
+    "离子钉扎"
+   ],
+   "field": "材料化学",
+   "title_en": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02167-7",
+   "doi": "10.1038/s41560-026-02167-7",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02167-7/MediaObjects/41560_2026_2167_Fig1_HTML.png",
+   "authors": "Qiang Zhang, Minhui Yuan, Ruyuan Li, Chuan-Dong Zhou, Dongxiang Lv, Yue Wu, Xin Ai, Xiao-Jian Tan, Guo-Qiang Liu, Qiang Zheng, Qihao Zhang, Wan Jiang, Jun Jiang",
+   "id": "10.1038/s41560-026-02167-7"
+  },
+  {
+   "title_zh": "氢负离子电池把电和氢一起存",
+   "blurb": "氢负离子电池（HIB）把电化学储能和储氢合在一台设备里，既能当充电电池又能当储氢装置。这篇前瞻文章梳理了工作原理、材料进展和实际挑战。",
+   "tags": [
+    "氢负离子电池",
+    "储能",
+    "储氢"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Hydride-ion batteries integrate electricity and hydrogen storage",
+   "source": "Joule",
+   "kind": "paper",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00429-0?rss=yes",
+   "doi": "10.1016/j.joule.2026.102745",
+   "image": null,
+   "authors": "Hujun Cao, Ping Chen",
+   "id": "10.1016/j.joule.2026.102745"
+  },
+  {
+   "title_zh": "球磨罐磨下来的铁能催化塑料分解",
+   "blurb": "铁-二氧化硅催化剂从五种塑料混合物中回收了几乎全部的氢，但系统耐久性还没验证。磨球掉下来的铁顺便当了催化剂，这思路挺接地气。",
+   "tags": [
+    "塑料降解",
+    "铁催化",
+    "氢回收"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Iron shed by grinding balls helps catalyze breakdown of plastics",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/physical-chemistry/surface-chemistry/polymers-plastics-ball-milling-catalysis-hydrogen-methane/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--Ball-mill-makes-catalyst-in-situ---703509:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Anirban Mukhopadhyay, special to C&EN",
+   "id": "https://cen.acs.org/physical-chemistry/surface-chemistry/polymers-plastics-ball-milling-catalysis-hydrogen-methane/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "AI设计的分子，到底多能打？",
+   "blurb": "计算预测和分子在活体里的实际表现之间差距不小，这篇文章呼吁建立更好的衡量和报告标准。AI分子设计很热闹，但验证环节得跟上。",
+   "tags": [
+    "AI分子设计",
+    "计算化学",
+    "验证标准"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "AI-designed molecules look impressive. How often do they work?",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03887-2",
+   "doi": "10.1038/d41586-026-03887-2",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03887-2/d41586-026-03887-2_54030646.jpg",
+   "authors": "Amalio Telenti, Jure Leskovec",
+   "id": "10.1038/d41586-026-03887-2"
+  },
+  {
+   "title_zh": "深海热液矿物可能给生命送氰化物",
+   "blurb": "热液喷口矿物可能为前生命化学提供氰化氢（HCN）来源，而HCN是合成氨基酸和核碱基的重要起点。生命起源的原料清单上又多了一个候选。",
+   "tags": [
+    "前生命化学",
+    "氰化氢",
+    "热液喷口"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hydrothermal-vent-mine.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "钻石和铅笔芯是亲戚",
+  "text": "金刚石和石墨都是碳的单质，只是原子排列不同。金刚石中每个碳原子与四个碳原子以四面体方式相连，石墨则是层状六边形结构，所以一个最硬一个很软。"
+ },
+ "stats": {
+  "fetched": 2403,
+  "candidates": 90
+ },
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T22:53:59+08:00"
+}

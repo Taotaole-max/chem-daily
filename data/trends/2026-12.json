@@ -1,0 +1,418 @@
+{
+ "month": "2026-12",
+ "updated": "2026-12-01",
+ "window": {
+  "recent": "2026年09月–11月",
+  "base": "2025年09月–11月"
+ },
+ "months": [
+  "2024-12",
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "headline": "电化学传感与卟啉化学领跑升温榜",
+ "intro": "这几个月化学圈的热点有点意思：电化学传感与生物传感突然加速，占比冲到去年同期的两倍多；卟啉和酞菁化学也悄悄回暖，金属催化氧化机理稳扎稳打。另一边，能源催化、固态电池和钙钛矿依旧霸占发文量前排，说明大家嘴上聊传感，手上还在猛搞电池和催化。整体看，分析检测与仿生催化在升温，能源材料的基本盘没动。",
+ "rising": [
+  {
+   "id": "T10212",
+   "name_en": "Electrochemical sensors and biosensors",
+   "series": [
+    7,
+    23,
+    10,
+    9,
+    12,
+    9,
+    14,
+    7,
+    5,
+    2,
+    10,
+    6,
+    6,
+    12,
+    8,
+    6,
+    7,
+    5,
+    8,
+    12,
+    8,
+    20,
+    18,
+    11
+   ],
+   "recent": 49,
+   "base": 18,
+   "ratio": 2.18,
+   "papers": [
+    {
+     "title_en": "Wireless electrocatalytic closed-loop system for drug-free management of diabesity",
+     "link": "https://doi.org/10.1126/science.ady8560",
+     "source": "Science",
+     "cited": 2
+    },
+    {
+     "title_en": "Mapping and Modeling Interfacial pH Dynamics at Enzymatic Microelectrode",
+     "link": "https://doi.org/10.1021/jacs.6c15657",
+     "source": "Journal of the American Chemical Society",
+     "cited": 1
+    },
+    {
+     "title_en": "Engineering Cellobiose Dehydrogenase for Enhanced Electron Transfer Efficiency and Minimized Oxygen Interference",
+     "link": "https://doi.org/10.1021/acscatal.6c04059",
+     "source": "ACS Catalysis",
+     "cited": 1
+    }
+   ],
+   "name_zh": "电化学传感与生物传感",
+   "one_line": "无线闭环系统治糖尿病肥胖、界面pH动态成像，传感正往活体闭环走。"
+  },
+  {
+   "id": "T10903",
+   "name_en": "Porphyrin and Phthalocyanine Chemistry",
+   "series": [
+    10,
+    12,
+    8,
+    9,
+    9,
+    9,
+    16,
+    19,
+    8,
+    5,
+    11,
+    7,
+    15,
+    13,
+    9,
+    9,
+    13,
+    10,
+    11,
+    11,
+    10,
+    10,
+    9,
+    24
+   ],
+   "recent": 43,
+   "base": 23,
+   "ratio": 1.55,
+   "papers": [
+    {
+     "title_en": "Metalloporphyrins and Metallocorroles with Designed Second-Sphere Structures for Catalytic Small Molecule Activation Reactions",
+     "link": "https://doi.org/10.1021/acs.accounts.6c00507",
+     "source": "Accounts of Chemical Research",
+     "cited": 3
+    },
+    {
+     "title_en": "Porphyrin-based metallo-organic cage for selective photocatalysis under heterogeneous and atmospheric conditions",
+     "link": "https://doi.org/10.1039/d6sc03415b",
+     "source": "Chemical Science",
+     "cited": 2
+    },
+    {
+     "title_en": "Antiaromatic expanded porphyrin enables redox-tunable photoconductivity in columnar liquid crystals",
+     "link": "https://doi.org/10.1039/d6sc06405a",
+     "source": "Chemical Science",
+     "cited": 1
+    }
+   ],
+   "name_zh": "卟啉与酞菁化学",
+   "one_line": "金属卟啉第二配位层设计、反芳香扩环卟啉，老骨架玩出新光电。"
+  },
+  {
+   "id": "T11747",
+   "name_en": "Metal-Catalyzed Oxygenation Mechanisms",
+   "series": [
+    19,
+    25,
+    21,
+    17,
+    15,
+    18,
+    17,
+    24,
+    19,
+    12,
+    20,
+    12,
+    27,
+    22,
+    20,
+    19,
+    16,
+    18,
+    22,
+    16,
+    20,
+    25,
+    23,
+    26
+   ],
+   "recent": 74,
+   "base": 44,
+   "ratio": 1.47,
+   "papers": [
+    {
+     "title_en": "Dynamic charge distribution as a key driver of catalytic reactivity in an artificial metalloenzyme",
+     "link": "https://doi.org/10.1039/d6sc05720a",
+     "source": "Chemical Science",
+     "cited": 2
+    },
+    {
+     "title_en": "Bioinspired Persulfidation of a Mononuclear Ni(II)-ONO Compound: Evidence for Sulfur/Nitrogen “Crosstalk”",
+     "link": "https://doi.org/10.1021/acs.inorgchem.6c04125",
+     "source": "Inorganic Chemistry",
+     "cited": 2
+    },
+    {
+     "title_en": "Promoting N−N Bond Formation of Ammonia Oxidation by a Dangling Carboxylate Proton Relay",
+     "link": "https://doi.org/10.1021/acscatal.6c04736",
+     "source": "ACS Catalysis",
+     "cited": 2
+    }
+   ],
+   "name_zh": "金属催化氧化机理",
+   "one_line": "人工金属酶电荷分布驱动、镍配合物硫化接力，机理研究越来越动态。"
+  },
+  {
+   "id": "T12240",
+   "name_en": "Nanomaterials for catalytic reactions",
+   "series": [
+    8,
+    22,
+    15,
+    13,
+    11,
+    14,
+    10,
+    13,
+    10,
+    7,
+    6,
+    11,
+    12,
+    35,
+    11,
+    20,
+    21,
+    9,
+    11,
+    15,
+    15,
+    14,
+    13,
+    15
+   ],
+   "recent": 42,
+   "base": 24,
+   "ratio": 1.46,
+   "papers": [
+    {
+     "title_en": "Single-atom Cu catalyst in a zirconium MOF for highly selective hydrogenation of unsaturated aldehydes to unsaturated alcohols",
+     "link": "https://doi.org/10.1039/d6sc04923k",
+     "source": "Chemical Science",
+     "cited": 3
+    },
+    {
+     "title_en": "Tuning Supported Fe-Ag Catalysts for Selective Acetylene Hydrogenation: A Combined Experimental and Computational Study",
+     "link": "https://doi.org/10.1021/acscatal.6c06433",
+     "source": "ACS Catalysis",
+     "cited": 1
+    },
+    {
+     "title_en": "Sn-containing Heusler alloy catalysts promote alkyne coupling during phenylacetylene hydrogenation",
+     "link": "https://doi.org/10.1039/d6cc02806c",
+     "source": "Chemical Communications",
+     "cited": 1
+    }
+   ],
+   "name_zh": "催化用纳米材料",
+   "one_line": "单原子铜、Fe-Ag和Heusler合金，选择性加氢的配方还在卷。"
+  },
+  {
+   "id": "T11593",
+   "name_en": "Carbon dioxide utilization in catalysis",
+   "series": [
+    14,
+    33,
+    11,
+    10,
+    17,
+    15,
+    17,
+    12,
+    11,
+    10,
+    11,
+    15,
+    20,
+    34,
+    18,
+    13,
+    14,
+    13,
+    10,
+    12,
+    10,
+    19,
+    20,
+    21
+   ],
+   "recent": 60,
+   "base": 36,
+   "ratio": 1.44,
+   "papers": [
+    {
+     "title_en": "One‐Pot Biphasic Photocatalytic CO 2 ‐to‐Carbonylation Cascades",
+     "link": "https://doi.org/10.1002/anie.5220236",
+     "source": "Angewandte Chemie International Edition",
+     "cited": 1
+    },
+    {
+     "title_en": "Electrosynthesis of arylglycines from carbon dioxide, nitrite and aldehydes",
+     "link": "https://doi.org/10.1038/s44160-026-01161-x",
+     "source": "Nature Synthesis",
+     "cited": 1
+    },
+    {
+     "title_en": "Epoxide-Mediated Carbon Dioxide Coupling Yields the Five-Membered Cyclic Carbonate in Cytosporin Biosynthesis",
+     "link": "https://doi.org/10.1021/jacs.6c12612",
+     "source": "Journal of the American Chemical Society",
+     "cited": 1
+    }
+   ],
+   "name_zh": "催化中的二氧化碳利用",
+   "one_line": "光催化CO2到羰基化 cascade、电合成芳基甘氨酸，CO2继续当碳源。"
+  },
+  {
+   "id": "T11809",
+   "name_en": "Advanced NMR Techniques and Applications",
+   "series": [
+    12,
+    14,
+    9,
+    15,
+    11,
+    15,
+    12,
+    14,
+    13,
+    6,
+    13,
+    8,
+    13,
+    1,
+    13,
+    13,
+    12,
+    10,
+    11,
+    15,
+    12,
+    23,
+    7,
+    16
+   ],
+   "recent": 46,
+   "base": 27,
+   "ratio": 1.44,
+   "papers": [
+    {
+     "title_en": "Accessible hybrid DFT-quality NMR crystallography via gas-phase machine learning interatomic potentials",
+     "link": "https://doi.org/10.1039/d6sc04941a",
+     "source": "Chemical Science",
+     "cited": 3
+    },
+    {
+     "title_en": "Breaking the denoising dilemma in NMR spectroscopy by blind source separation",
+     "link": "https://doi.org/10.1039/d6sc03538h",
+     "source": "Chemical Science",
+     "cited": 3
+    },
+    {
+     "title_en": "Aliphatic chains as physical realizations of one-dimensional spin chains supporting magnetically silent spin waves",
+     "link": "https://doi.org/10.1126/sciadv.aef7347",
+     "source": "Science Advances",
+     "cited": 3
+    }
+   ],
+   "name_zh": "先进核磁技术与应用",
+   "one_line": "机器学习势函数做NMR晶体学、盲源分离去噪，核磁也在AI化。"
+  }
+ ],
+ "biggest": [
+  {
+   "id": "T10030",
+   "name_en": "Electrocatalysts for Energy Conversion",
+   "recent": 677,
+   "name_zh": "能源转化电催化剂"
+  },
+  {
+   "id": "T10281",
+   "name_en": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+   "recent": 554,
+   "name_zh": "固态电解质与锂金属/锂硫电池"
+  },
+  {
+   "id": "T10247",
+   "name_en": "Perovskite Materials and Applications",
+   "recent": 525,
+   "name_zh": "钙钛矿材料与应用"
+  },
+  {
+   "id": "T10701",
+   "name_en": "Radical Photochemical Reactions",
+   "recent": 386,
+   "name_zh": "自由基光化学反应"
+  },
+  {
+   "id": "T10018",
+   "name_en": "Lithium- and Sodium-Ion Battery Electrodes",
+   "recent": 382,
+   "name_zh": "锂/钠离子电池电极"
+  },
+  {
+   "id": "T10078",
+   "name_en": "Advanced Photocatalysis Techniques",
+   "recent": 372,
+   "name_zh": "先进光催化技术"
+  },
+  {
+   "id": "T11690",
+   "name_en": "Aqueous and Flow Batteries",
+   "recent": 360,
+   "name_zh": "水系与液流电池"
+  },
+  {
+   "id": "T10096",
+   "name_en": "Metal-Organic Frameworks: Synthesis and Applications",
+   "recent": 261,
+   "name_zh": "金属有机框架合成与应用"
+  }
+ ]
+}
