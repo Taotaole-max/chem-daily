@@ -1,0 +1,101 @@
+{
+ "title": "有机太阳能电池效率破20.65%",
+ "cover_title": "分子偶极排队效率20.65%",
+ "cover_lines": [
+  "阴极界面层分子怎么排",
+  "分子螺旋一转电导就涨",
+  "小行星上找到生命原料"
+ ],
+ "body": "今天这几条，从天上到实验室，化学圈挺热闹。\n\n1️⃣ 有机太阳能电池的阴极界面层里，分子偶极的取向很关键。研究者用分步溶剂沉积控制排列，拿到了认证效率20.65%。（Nature Energy）\n\n2️⃣ 把分子做成阿基米德螺旋，加电压后它会按电压方向转，旋转还能提升电导。分子版螺旋桨，转着转着电就通了。（Nature）\n\n3️⃣ 在小行星样本里发现了简单的磷酸酯化合物。这类化学键对生命很重要，说明生命原料可能在古老天体上非生物地形成过。（Nature）\n\n4️⃣ 用可解释机器学习给锌电解液添加剂做归因指纹，分成三类。筛出的2-氟吡啶-5-甲醛预测循环3218小时，实验做到3010小时，误差6.5%以内。（Advanced Materials）\n\n5️⃣ 聚合物网络被酶拆解时，拆得快慢跟拓扑结构有关。这个机制还能给人工催化体系提供模仿思路，以后设计可降解塑料说不定更精准。（Nature）\n\n你最近在折腾什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "有机太阳能电池",
+  "机器学习",
+  "小行星",
+  "高分子",
+  "电化学"
+ ],
+ "id": "2026-12-03",
+ "kind": "daily",
+ "date": "2026-12-03",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月3日 周四",
+   "title": "分子偶极排队效率20.65%",
+   "lines": [
+    "阴极界面层分子怎么排",
+    "分子螺旋一转电导就涨",
+    "小行星上找到生命原料"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02170-y/MediaObjects/41560_2026_2170_Fig1_HTML.png",
+    "https://media.nature.com/lw1200/magazine-assets/d41586-026-03433-0/d41586-026-03433-0_54037268.jpg",
+    "https://media.nature.com/lw1200/magazine-assets/d41586-026-03611-0/d41586-026-03611-0_54030772.jpg"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "分子偶极排队，有机太阳能电池效率20.65%",
+   "text": "有机太阳能电池的阴极界面层里，分子偶极怎么排很关键。研究者用分步溶剂沉积控制取向，拿到了认证效率20.65%。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Orienting molecular dipoles at soft interfaces",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02170-y/MediaObjects/41560_2026_2170_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "分子版阿基米德螺旋转起来导电",
+   "text": "阿基米德螺旋能靠水流带动旋转，反过来旋转也能推流体。把分子做成这种螺旋，加电压后它会按电压方向转，而且旋转还能提升电导。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03433-0/d41586-026-03433-0_54037268.jpg"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "小行星上找到生命关键的磷酸酯",
+   "text": "在小行星样本里发现了简单的磷酸酯（phosphoester）化合物。这类化学键对生命很重要，说明构成生命的原料可能在古老天体上非生物地形成过。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03611-0/d41586-026-03611-0_54030772.jpg"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "机器学习给锌电池添加剂贴指纹",
+   "text": "用可解释机器学习给锌电解液添加剂做归因指纹，分成三类。筛出的2-氟吡啶-5-甲醛预测循环3218小时，实验做到3010小时，误差6.5%以内。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Attribution Fingerprinting by Interpretable Machine Learning Reveals Category‐Specific Additive Design Rules for Zinc Anodes",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/bd41b569-9318-4f2a-80c7-794361ca6a1c/adma75609-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "酶拆高分子也看拓扑结构",
+   "text": "聚合物网络被酶拆解时，拆得快慢跟它的拓扑结构有关。这个机制还能给人工催化体系提供模仿思路，以后设计可降解塑料说不定能更精准。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Topologically selective deconstruction of polymers",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11343-4/MediaObjects/41586_2026_11343_Fig1_HTML.png"
+  }
+ ]
+}

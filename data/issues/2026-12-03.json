@@ -1,0 +1,195 @@
+{
+ "lead": "今天这期有点东西：分子螺丝、小行星上的生命积木，还有能拆塑料的酶。",
+ "items": [
+  {
+   "title_zh": "酶拆高分子也看拓扑结构",
+   "blurb": "聚合物网络被酶拆解时，拆得快慢跟它的拓扑结构有关。这个机制还能给人工催化体系提供模仿思路，以后设计可降解塑料说不定能更精准。",
+   "tags": [
+    "高分子",
+    "酶降解",
+    "拓扑"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Topologically selective deconstruction of polymers",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11343-4",
+   "doi": "10.1038/s41586-026-11343-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11343-4/MediaObjects/41586_2026_11343_Fig1_HTML.png",
+   "authors": "Anna G. Davis, Juan A. Cintron-Cruz, Sullivan Fitz, Myounguk Kim, Kwangwook Ko, Eduard O. Bobylev, Steven Worthington, Monica Olvera de la Cruz, Stephen L. Craig, Jeremiah A. Johnson",
+   "id": "10.1038/s41586-026-11343-4"
+  },
+  {
+   "title_zh": "分子版阿基米德螺旋转起来导电",
+   "blurb": "阿基米德螺旋能靠水流带动旋转，反过来旋转也能推流体。把分子做成这种螺旋，加电压后它会按电压方向转，而且旋转还能提升电导。",
+   "tags": [
+    "分子机器",
+    "电导",
+    "物理化学"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03433-0",
+   "doi": "10.1038/d41586-026-03433-0",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03433-0/d41586-026-03433-0_54037268.jpg",
+   "authors": "",
+   "id": "10.1038/d41586-026-03433-0"
+  },
+  {
+   "title_zh": "小行星上找到生命关键的磷酸酯",
+   "blurb": "在小行星样本里发现了简单的磷酸酯（phosphoester）化合物。这类化学键对生命很重要，说明构成生命的原料可能在古老天体上非生物地形成过。",
+   "tags": [
+    "磷酸酯",
+    "小行星",
+    "生命起源"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03611-0",
+   "doi": "10.1038/d41586-026-03611-0",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03611-0/d41586-026-03611-0_54030772.jpg",
+   "authors": "Valentine Megevand, Sylvain Bernard",
+   "id": "10.1038/d41586-026-03611-0"
+  },
+  {
+   "title_zh": "自动电镜给纳米颗粒拍4D大片",
+   "blurb": "把闭环采集和液相透射电镜（liquid-cell TEM）结合，自动生成纳米颗粒变化的4D数据集，体素分辨率到亚纳米级，能追踪形状怎么演变。",
+   "tags": [
+    "电子断层扫描",
+    "纳米颗粒",
+    "自动化"
+   ],
+   "field": "分析化学",
+   "title_en": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11291-z",
+   "doi": "10.1038/s41586-026-11291-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11291-z/MediaObjects/41586_2026_11291_Fig1_HTML.png",
+   "authors": "Zhiheng Lyu, Lehan Yao, Carlos L. Bassani, Xingzhi Wang, Junseo Lee, Sohini Mandal, Proloy Nandi, Shengsong Yang, Binyu Wu, John R. Crockett, Jiahui Li, Sindy Liu, Falon C. Kalutantirige, Seoeun Seol,",
+   "id": "10.1038/s41586-026-11291-z"
+  },
+  {
+   "title_zh": "分子偶极排队，有机太阳能电池效率20.65%",
+   "blurb": "有机太阳能电池的阴极界面层里，分子偶极怎么排很关键。研究者用分步溶剂沉积控制取向，拿到了认证效率20.65%。",
+   "tags": [
+    "有机太阳能电池",
+    "界面偶极",
+    "溶剂沉积"
+   ],
+   "field": "材料化学",
+   "title_en": "Orienting molecular dipoles at soft interfaces",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02170-y",
+   "doi": "10.1038/s41560-026-02170-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02170-y/MediaObjects/41560_2026_2170_Fig1_HTML.png",
+   "authors": "Dayong Zhang, Antonio Facchetti",
+   "id": "10.1038/s41560-026-02170-y"
+  },
+  {
+   "title_zh": "层状介质织构化，电容储能两头都要",
+   "blurb": "介质电容器想同时要高能量密度和高效率，但极化和击穿强度天生打架。研究者用织构和应变工程解耦这两个参数，做出了高性能储能。",
+   "tags": [
+    "介电储能",
+    "织构工程",
+    "电容器"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02165-9",
+   "doi": "10.1038/s41560-026-02165-9",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02165-9/MediaObjects/41560_2026_2165_Fig1_HTML.png",
+   "authors": "Chengzhuan Gong, Dingyu Peng, Yiqian Liu, Bingbing Yang, Zhigao Sheng, Xiaoguang Zhu, Renhuai Wei, Shujun Zhang, Rong Yu, Yuping Sun, Xuebin Zhu, Ce-Wen Nan, Yuan-Hua Lin",
+   "id": "10.1038/s41560-026-02165-9"
+  },
+  {
+   "title_zh": "机器学习给锌电池添加剂贴指纹",
+   "blurb": "用可解释机器学习给锌电解液添加剂做归因指纹，分成三类。筛出的2-氟吡啶-5-甲醛预测循环3218小时，实验做到3010小时，误差6.5%以内。",
+   "tags": [
+    "锌离子电池",
+    "机器学习",
+    "添加剂"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Attribution Fingerprinting by Interpretable Machine Learning Reveals Category‐Specific Additive Design Rules for Zinc Anodes",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75609?af=R",
+   "doi": "10.1002/adma.75609",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/bd41b569-9318-4f2a-80c7-794361ca6a1c/adma75609-gra-0001-m.png",
+   "authors": "Guolang Zhou, \nMinmeng Tang, \nXinwang Xu, \nXin Tang, \nTianshi Wang, \nChong Zhao, \nChao Tang, \nCheng Liu, \nTengfei Miao, \nLe Xu, \nYubo Yan, \nZhendong Yu, \nZhipeng Cheng, \nLili Zhang, \nWenshuai Zhu, \nJu",
+   "id": "10.1002/adma.75609"
+  },
+  {
+   "title_zh": "工程化酶造四邻位取代氮杂䓬",
+   "blurb": "四邻位取代的二苯并[c,e]氮杂䓬位阻极大，一直很难催化不对称合成。研究者用工程化亚胺还原酶（IRED）做动态动力学拆分，最高97%产率、>99:1 er。",
+   "tags": [
+    "生物催化",
+    "阻转选择性",
+    "亚胺还原酶"
+   ],
+   "field": "有机合成",
+   "title_en": "Atroposelective Construction of Tetra‐ortho‐Substituted Dibenz[c,e]azepines Using an Engineered Imine Reductase",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1024447?af=R",
+   "doi": "10.1002/anie.1024447",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/58e0b6c3-7c02-4717-bbd7-6245c0be9b6c/anie75456-gra-0001-m.png",
+   "authors": "Zitian Zhou, \nYuxuan Yan, \nShuai Fan, \nZhouchang Yao, \nWenbang Wang, \nKeting Li, \nTianzhang Qiao, \nLing Huang, \nZhaoyong Yang, \nHaigen Fu",
+   "id": "10.1002/anie.1024447"
+  },
+  {
+   "title_zh": "一个P450酶，给甾体定点加羟基",
+   "blurb": "发现一个细胞色素P450单加氧酶CYP68J3_YNI，能在甾体的C15、C12、C7位置做可编程的单、双或三羟基化。用它化学酶法12步合成了六种强心甾体。",
+   "tags": [
+    "P450酶",
+    "甾体",
+    "化学酶合成"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "A Versatile Cytochrome P450 Monooxygenase Enables Programmable Steroidal Hydroxylations and Concise Chemoenzymatic Synthesis of Cardiotonic Steroids",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20478",
+   "doi": "10.1021/jacs.6c20478",
+   "image": null,
+   "authors": "Ming Gao, Guojuan Yi, Mengfei Long, Xi Song, Tao Long, Ying Ma",
+   "id": "10.1021/jacs.6c20478"
+  },
+  {
+   "title_zh": "尼龙回收，便宜又干净的路子近了",
+   "blurb": "实验室里回收塑料是一回事，处理成山的旧衣服、渔网和地毯是另一回事。西北大学化学家朝这个差距迈了一步，具体方法摘要没细说。",
+   "tags": [
+    "尼龙回收",
+    "塑料",
+    "绿色化学"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "A cheaper, cleaner path to recycling stubborn nylon",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-cheaper-cleaner-path.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水分子不是直线",
+  "text": "水分子（H₂O）呈弯曲形，H-O-H键角约104.5度，不是180度。这个角度让水有极性，也是水能溶解那么多东西的原因之一。"
+ },
+ "stats": {
+  "fetched": 2102,
+  "candidates": 90
+ },
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T04:35:28+08:00"
+}
