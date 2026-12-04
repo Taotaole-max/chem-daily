@@ -1,0 +1,195 @@
+{
+ "lead": "今日份化学：电池想变强、酶想变准、氮气的老谜案也想结案。",
+ "items": [
+  {
+   "title_zh": "层状晶态锂有机框架当固态电解质",
+   "blurb": "Science 报道了一种层状晶态锂有机框架（lithium–organic-framework）电解质，用于全固态电池。固态电池的痛点之一是离子怎么在固体里顺畅跑，这类晶态框架给锂离子安排了一条有秩序的路。",
+   "tags": [
+    "全固态电池",
+    "电解质",
+    "锂"
+   ],
+   "field": "电化学与能源",
+   "title_en": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aei8355?af=R",
+   "doi": "10.1126/science.aei8355",
+   "image": null,
+   "authors": "Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen, Zhiwei Fang, Zhe Huang, Shiqi Liu, Sheng Xu, Hanjun Wang, Xu Chen, Mingdeng Wei, Yuxin Tang, Haijun Yu, Yang Sun, Haoshen Zhou, Kisuk Kang,",
+   "id": "10.1126/science.aei8355"
+  },
+  {
+   "title_zh": "P450 酶把烯烃水合做出手性",
+   "blurb": "烯烃的 Drago–Mukaiyama 水合一直缺少对映选择性版本。现在经过工程改造的细胞色素 P450（cytochrome P450）能催化端烯和内烯的不对称水合，还借过氧化氢物中间体的动力学拆分（kinetic resolution）把对映选择性再往上提。",
+   "tags": [
+    "生物催化",
+    "不对称合成",
+    "P450"
+   ],
+   "field": "催化",
+   "title_en": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01639-z",
+   "doi": "10.1038/s41929-026-01639-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01639-z/MediaObjects/41929_2026_1639_Figa_HTML.png",
+   "authors": "Dongping Chen, Xinyuan Ji, Xiang Zhang, Thomas R. Ward",
+   "id": "10.1038/s41929-026-01639-z"
+  },
+  {
+   "title_zh": "图神经网络直接预测电荷密度",
+   "blurb": "做 Kohn–Sham 计算要先有电荷密度，传统流程得反复自洽迭代，很费算力。这个工作用图神经网络（graph neural network）直接预测电荷密度输入，让多种晶体的能带结构计算省掉重复迭代。",
+   "tags": [
+    "机器学习",
+    "电子结构",
+    "计算化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "AI in materials science: universal charge densities for electronic structure calculations",
+   "source": "Nature Machine Intelligence",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s42256-026-01365-y",
+   "doi": "10.1038/s42256-026-01365-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01365-y/MediaObjects/42256_2026_1365_Fig1_HTML.png",
+   "authors": "Honghui Shang",
+   "id": "10.1038/s42256-026-01365-y"
+  },
+  {
+   "title_zh": "用颗粒堆积理论给固态电池电极开方",
+   "blurb": "全固态电池想同时要能量密度和离子传输，电极微观结构是关键。研究者用颗粒堆积理论（particle-packing theory）找出结构限制，设计出活性材料占比超过 90 wt% 的复合电极。",
+   "tags": [
+    "全固态电池",
+    "复合电极",
+    "颗粒堆积"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02168-6",
+   "doi": "10.1038/s41560-026-02168-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02168-6/MediaObjects/41560_2026_2168_Fig1_HTML.png",
+   "authors": "Seung Woo Nam, Yejin Shim, Dongkyu Lee, Geung-Jong Lee, Jeyun Yeom, Eunhyuk Choi, Jeong A. Gu, KyungSu Kim, Junho Song, Seung Ho Choi, Woosuk Cho, Dong-Joo Yoo",
+   "id": "10.1038/s41560-026-02168-6"
+  },
+  {
+   "title_zh": "微生物群落自己拼出活材料",
+   "blurb": "把微生物群落包进刺激响应性多糖（polysaccharide）里，它们靠自身代谢长成有分区又互相连通的活材料。这种材料能做图案化、细胞间通信和分工，还被用作自动化进化平台和帮助植物生物修复、固氮的活种子涂层。",
+   "tags": [
+    "活材料",
+    "微生物群落",
+    "多糖"
+   ],
+   "field": "材料化学",
+   "title_en": "Programmable assembly of living materials via microbial consortia",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02810-4",
+   "doi": "10.1038/s41563-026-02810-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02810-4/MediaObjects/41563_2026_2810_Fig1_HTML.png",
+   "authors": "Lin Wang, Yanjing Wang, Qiulin Wang, Liman Ding, Jing Sun, Jiaqi Chen, Runtao Zhu, Jiaxin Tang, Jiangfeng Chen, Yunquan Lan, Suize Yu, Tiankuo Wang, Xiao Yi, Yuefeng Guan, Ye Chen, Xin Wang, Zhuojun D",
+   "id": "10.1038/s41563-026-02810-4"
+  },
+  {
+   "title_zh": "酯酶剪聚合物，先挑环状结构下手",
+   "blurb": "酯酶（esterase）能切断塑料里的酯键，但先切哪一根一直没看清。MIT 团队发现这些酶和其他切酯试剂对断键位置有选择性，会优先处理环状结构，这种偏好此前没被观察到。",
+   "tags": [
+    "塑料降解",
+    "酯酶",
+    "高分子"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Chemists find that bond-breaking reactions have a surprising preference for loops",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chemists-find-that-bon.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html"
+  },
+  {
+   "title_zh": "硼掺杂大环：红光到近红外的发光选手",
+   "blurb": "研究报道了呋喃衍生的 10-硼杂四氧杂咕啉及其氧二硼杂环庚烷稠合衍生物，中性态就具有整体芳香性，在含硼大环里很稀罕。它们吸收覆盖紫外到近红外，红光荧光量子产率 35%–46%，红光照射下还能产生单线态氧。",
+   "tags": [
+    "硼杂大环",
+    "芳香性",
+    "荧光"
+   ],
+   "field": "有机合成",
+   "title_en": "Globally Aromatic 10‐Boratetraoxacorroles: Boron‐Doped Macrocyclic Chromophores With Intense Red‐to‐Near‐Infrared Emission",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9305962?af=R",
+   "doi": "10.1002/anie.9305962",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/103de840-f8e5-44d1-935f-dc250d5f9e7d/anie76005-gra-0001-m.png",
+   "authors": "Jonas Fehler, \nLukas Swoboda, \nSuman Dolai, \nAlexandra Friedrich, \nVivien Schütz, \nHolger Helten",
+   "id": "10.1002/anie.9305962"
+  },
+  {
+   "title_zh": "痕量铁让钴催化剂更耐造",
+   "blurb": "Fritz Haber 研究所用实时电子和 X 射线成像与谱学发现，电解液里的痕量铁能改变钴基电催化剂在析氧反应（OER）中的表现。铁帮忙稳住催化剂表面，减少浸出造成的材料损失，也抑制不想要的红沉积结构生成。",
+   "tags": [
+    "析氧反应",
+    "电催化",
+    "绿氢"
+   ],
+   "field": "催化",
+   "title_en": "Trace iron impurities make cobalt water-splitting catalysts more active and stable",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-iron-impurities-cobalt-catalysts-stable.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/influence-of-iron-impu.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-iron-impurities-cobalt-catalysts-stable.html"
+  },
+  {
+   "title_zh": "双蛋白电路识别 RAS 突变杀癌细胞",
+   "blurb": "C&EN 报道了一个由两种蛋白组成的电路，能感知 RAS 突变并启动细胞死亡。实验室测试里它的表现优于 daraxonrasib，思路是把分子识别和细胞命运直接接上线。",
+   "tags": [
+    "蛋白电路",
+    "RAS",
+    "癌症"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Engineered protein circuits kill cancer cells",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/biological-chemistry/cancer/engineered-protein-circuits-cancer/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://cen.acs.org/content/dam/cen/104/12/WIP/Anticancer-protein-circuit---706509.mp4",
+   "authors": "Max Barnhart",
+   "id": "https://cen.acs.org/biological-chemistry/cancer/engineered-protein-circuits-cancer/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "固态氮的晶体结构谜案有了新证据",
+   "blurb": "固态氮的晶体结构争了大约五十年。研究人员给出了有力证据，支持一个长期存在的理论预测，也让人更了解极端条件下物质的反常行为。具体结构结论还得看原文。",
+   "tags": [
+    "固态氮",
+    "晶体结构",
+    "高压"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
+  }
+ ],
+ "fun_fact": {
+  "title": "氮气三键很硬",
+  "text": "氮气分子里的 N≡N 三键键能约 941 kJ/mol，是常见双原子分子里最高的之一。所以空气里那么多氮气，大多数生物却用不了，得靠固氮酶或哈伯法把它拆开。"
+ },
+ "stats": {
+  "fetched": 1904,
+  "candidates": 90
+ },
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T08:10:26+08:00"
+}

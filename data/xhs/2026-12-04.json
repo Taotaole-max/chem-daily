@@ -1,0 +1,101 @@
+{
+ "title": "酶把烯烃水合做出手性",
+ "cover_title": "P450酶做出手性水合",
+ "cover_lines": [
+  "酶催化不对称水合",
+  "微生物拼出活材料",
+  "颗粒堆积设计电极"
+ ],
+ "body": "今天刷文献看到几个挺有意思的，有个酶催化的活儿直接把我从午睡里拽起来了。\n\n1️⃣ 烯烃的Drago–Mukaiyama水合一直缺对映选择性版本，现在工程改造的细胞色素P450能催化端烯和内烯的不对称水合，还借过氧化氢物中间体的动力学拆分把对映选择性再往上提（Nature Catalysis）。\n\n2️⃣ 把微生物群落包进刺激响应性多糖里，它们靠自身代谢长成有分区又互相连通的活材料，能做图案化、细胞间通信和分工，还被用作自动化进化平台和帮助植物生物修复、固氮的活种子涂层（Nature Materials）。\n\n3️⃣ 全固态电池想同时要能量密度和离子传输，电极微观结构是关键。研究者用颗粒堆积理论找出结构限制，设计出活性材料占比超过90 wt%的复合电极（Nature Energy）。\n\n4️⃣ 呋喃衍生的10-硼杂四氧杂咕啉及其氧二硼杂环庚烷稠合衍生物，中性态就具有整体芳香性，在含硼大环里很稀罕。它们吸收覆盖紫外到近红外，红光荧光量子产率35%–46%，红光照射下还能产生单线态氧（Angewandte Chemie）。\n\n5️⃣ 一个由两种蛋白组成的电路能感知RAS突变并启动细胞死亡，实验室测试里表现优于daraxonrasib，思路是把分子识别和细胞命运直接接上线（C&EN）。\n\n你们最近在做什么方向，有没有被哪条戳中？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "固态电池",
+  "酶催化",
+  "化学生物学",
+  "文献分享"
+ ],
+ "id": "2026-12-04",
+ "kind": "daily",
+ "date": "2026-12-04",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月4日 周五",
+   "title": "P450酶做出手性水合",
+   "lines": [
+    "酶催化不对称水合",
+    "微生物拼出活材料",
+    "颗粒堆积设计电极"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01639-z/MediaObjects/41929_2026_1639_Figa_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02810-4/MediaObjects/41563_2026_2810_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02168-6/MediaObjects/41560_2026_2168_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "催化",
+   "title": "P450 酶把烯烃水合做出手性",
+   "text": "烯烃的 Drago–Mukaiyama 水合一直缺少对映选择性版本。现在经过工程改造的细胞色素 P450（cytochrome P450）能催化端烯和内烯的不对称水合，还借过氧化氢物中间体的动力学拆分（kinetic resolution）把对映选择性再往上提。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01639-z/MediaObjects/41929_2026_1639_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "微生物群落自己拼出活材料",
+   "text": "把微生物群落包进刺激响应性多糖（polysaccharide）里，它们靠自身代谢长成有分区又互相连通的活材料。这种材料能做图案化、细胞间通信和分工，还被用作自动化进化平台和帮助植物生物修复、固氮的活种子涂层。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Programmable assembly of living materials via microbial consortia",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02810-4/MediaObjects/41563_2026_2810_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "用颗粒堆积理论给固态电池电极开方",
+   "text": "全固态电池想同时要能量密度和离子传输，电极微观结构是关键。研究者用颗粒堆积理论（particle-packing theory）找出结构限制，设计出活性材料占比超过 90 wt% 的复合电极。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02168-6/MediaObjects/41560_2026_2168_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "有机合成",
+   "title": "硼掺杂大环：红光到近红外的发光选手",
+   "text": "研究报道了呋喃衍生的 10-硼杂四氧杂咕啉及其氧二硼杂环庚烷稠合衍生物，中性态就具有整体芳香性，在含硼大环里很稀罕。它们吸收覆盖紫外到近红外，红光荧光量子产率 35%–46%，红光照射下还能产生单线态氧。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Globally Aromatic 10‐Boratetraoxacorroles: Boron‐Doped Macrocyclic Chromophores With Intense Red‐to‐Near‐Infrared Emission",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/103de840-f8e5-44d1-935f-dc250d5f9e7d/anie76005-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "双蛋白电路识别 RAS 突变杀癌细胞",
+   "text": "C&EN 报道了一个由两种蛋白组成的电路，能感知 RAS 突变并启动细胞死亡。实验室测试里它的表现优于 daraxonrasib，思路是把分子识别和细胞命运直接接上线。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Engineered protein circuits kill cancer cells",
+   "image": "https://cen.acs.org/content/dam/cen/104/12/WIP/Anticancer-protein-circuit---706509.mp4"
+  }
+ ]
+}
