@@ -1,0 +1,195 @@
+{
+ "lead": "今天这期有点硬核，但保证不劝退，从不对称C–H活化到机器人找催化剂，全是干货。",
+ "items": [
+  {
+   "title_zh": "一个钯催化剂，七种不对称转化，专治季碳手性醇",
+   "blurb": "用同一个手性钯催化剂，对α-氧代酰胺进行七种不对称C–H官能化反应，包括芳基化、环化、烯化、氟化、羰基化、硝氧基化和环氧化。还能对两个甲基依次动手，把三个取代基都独立装上去，合成各种手性叔醇。",
+   "tags": [
+    "C–H活化",
+    "不对称催化",
+    "手性叔醇"
+   ],
+   "field": "有机合成",
+   "title_en": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R",
+   "doi": "10.1126/science.aeh7574",
+   "image": null,
+   "authors": "Peng Lu, Zihan Li, Yuxin Ouyang, Xinglong Zhang, Jin-Quan Yu",
+   "id": "10.1126/science.aeh7574"
+  },
+  {
+   "title_zh": "11步19%产率，gram级合成抗癌明星chetomin",
+   "blurb": "真菌天然产物(+)-chetomin属于复杂的ETP生物碱，一直难合成。现在用三酮哌嗪的C–H二硫化反应，一步装上所有硫原子，11步克级合成，总产率19%。还能顺手做骨架改造的类似物和chaetocochins A到C。",
+   "tags": [
+    "天然产物合成",
+    "ETP生物碱",
+    "克级合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Practical synthesis of chetomin-type alkaloids",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aei2385?af=R",
+   "doi": "10.1126/science.aei2385",
+   "image": null,
+   "authors": "Jian Liu, Robin Ekberg, Hugo Talbot, Mattias Belting, Daniel Strand",
+   "id": "10.1126/science.aei2385"
+  },
+  {
+   "title_zh": "酸性CO2电解总不稳？加层自由基缓冲层试试",
+   "blurb": "酸性条件下电催化CO2还原能避免碳酸盐损失，但铜催化剂容易被自由基氧化。研究者引入缓冲吸附层来保护铜表面，让稳定性和多碳产物生成都更有保障。",
+   "tags": [
+    "CO2还原",
+    "电催化",
+    "稳定性"
+   ],
+   "field": "催化",
+   "title_en": "Stable acidic CO 2 electrolysis to multi-carbon products enabled by radical buffering",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01652-2",
+   "doi": "10.1038/s41929-026-01652-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01652-2/MediaObjects/41929_2026_1652_Figa_HTML.png",
+   "authors": "Jieyuan Liu, Yu Yan, Feng Li, Mengyang Fan, Zunmin Guo, Jiexin Zhu, Shijie Liu, Cao-Thang Dinh, Rui Kai Miao, Edward H. Sargent, David Sinton",
+   "id": "10.1038/s41929-026-01652-2"
+  },
+  {
+   "title_zh": "近红外光一照，体内直接打印生物电子器件",
+   "blurb": "用近红外光触发光聚合，在体内原位打印可降解的生物电子器件，不需要开刀植入。这样就能实时监测生理信号，为微创或非侵入式医疗设备提供了新思路。",
+   "tags": [
+    "体内打印",
+    "生物电子",
+    "光聚合"
+   ],
+   "field": "材料化学",
+   "title_en": "Photopolymerization-based in vivo printing of organic bioelectronics",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02809-x",
+   "doi": "10.1038/s41563-026-02809-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02809-x/MediaObjects/41563_2026_2809_Fig1_HTML.png",
+   "authors": "Zhixing Ge, Chung Yin Tsang, Songyang Lv, Quanduo Liang, Yunxia Jin, Zixiong Wu, Shicheng Fan, Zhibei Wang, Zhijie Li, Shuhan Pan, Jizhong Wu, Chengzhi Zhang, Yuxin Liu, Junhua Zhao, Bingbing Gao, Yon",
+   "id": "10.1038/s41563-026-02809-x"
+  },
+  {
+   "title_zh": "真菌拉上细菌，帮植物在缺氮时照样长",
+   "blurb": "野外观察和实验发现，根部内生真菌Colletotrichum tofieldiae会协调细菌一起，形成植物–真菌–细菌三方合作，在氮限制条件下维持植物生长。这对可持续农业微生物策略有启发。",
+   "tags": [
+    "植物微生物组",
+    "共生",
+    "氮限制"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Fungal–bacterial cooperation secures plant growth under nitrogen limitation",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11358-x",
+   "doi": "10.1038/s41586-026-11358-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11358-x/MediaObjects/41586_2026_11358_Fig1_HTML.png",
+   "authors": "Tan Anh Nhi Nguyen, Takuya Wada, Masami Nakamura, Yuniar Devi Utami, Salvatore Cosentino, Norio Takeshita, Momoko Takagi, Kenta Ikazaki, Yasuhiro Tsujimoto, Takatoshi Kiba, Kei Hiruma",
+   "id": "10.1038/s41586-026-11358-x"
+  },
+  {
+   "title_zh": "六方氮化硼里，室温也能玩量子纠缠",
+   "blurb": "六方氮化硼中电子自旋与核自旋的超精细相互作用很强，能在室温下产生量子纠缠，还能做长寿命量子存储和增强型交流磁传感。二维材料往量子器件又迈了一步。",
+   "tags": [
+    "量子纠缠",
+    "六方氮化硼",
+    "室温"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Room-temperature quantum entanglement in a van der Waals material",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02805-1",
+   "doi": "10.1038/s41563-026-02805-1",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02805-1/MediaObjects/41563_2026_2805_Fig1_HTML.png",
+   "authors": "Xingyu Gao, Saakshi Dikshit, Zhun Ge, Sumukh Vaidya, Zhiyan Xie, Peng Ju, Tongcang Li",
+   "id": "10.1038/s41563-026-02805-1"
+  },
+  {
+   "title_zh": "超高活性位点密度，L10铂基高熵金属间化合物",
+   "blurb": "用镉诱导中熔点金属策略合成Pt基高熵金属间化合物，50%-L10-HEI催化剂活性位点密度冲到47.1 m2 gcat–1，远超此前报道。在0.7 V下电流密度1.81 A cm–2，9万次循环后保持88.4%，预测寿命超5.1万小时。",
+   "tags": [
+    "燃料电池",
+    "高熵合金",
+    "铂催化剂"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Ultrahigh Active-Site-Density L10-Platinum-Based High-Entropy Intermetallics for Durable High-Power Heavy-Duty Fuel Cells",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20116",
+   "doi": "10.1021/jacs.6c20116",
+   "image": null,
+   "authors": "Peng Qin, Chengyu Li, Gongao Peng, Mingqiang Zhu, Liang Tian, Geoffrey I. N. Waterhouse",
+   "id": "10.1021/jacs.6c20116"
+  },
+  {
+   "title_zh": "把脂肪酶关进多孔聚合物，100°C照样干活",
+   "blurb": "将洋葱伯克霍尔德菌脂肪酶包埋进无定形多孔共价有机聚合物，在100°C甚至120°C下催化酯化和酯交换，底物熔融后无需有机溶剂。生物催化耐高温的难题有了新解法。",
+   "tags": [
+    "生物催化",
+    "酶固定化",
+    "耐高温"
+   ],
+   "field": "催化",
+   "title_en": "Entrapping an Enzyme in a Porous Organic Polymer for Catalyzing Reactions at ≥ 100°C",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4204036?af=R",
+   "doi": "10.1002/anie.4204036",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d5daa693-908f-48ae-a306-0f0326350365/anie76045-gra-0001-m.png",
+   "authors": "Aneta Swárovská, \nNathalia Vargas‐Valverde, \nWolfgang Kroutil",
+   "id": "10.1002/anie.4204036"
+  },
+  {
+   "title_zh": "聚氨酯回收新招：140°C、20分钟、无溶剂",
+   "blurb": "用酰基TBD衍生物在温和无溶剂条件下解聚热塑性和热固性聚氨酯，140°C下20分钟完全解聚，异氰酸酯官能团被保护下来。两种单体回收率超85%，纯度85–98%，还能重新聚合。",
+   "tags": [
+    "聚氨酯回收",
+    "化学解聚",
+    "TBD"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Chemical Recycling of Polyurethanes Using Acyl Triazabicyclodecene",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c15787",
+   "doi": "10.1021/jacs.6c15787",
+   "image": null,
+   "authors": "Laura J. Reed, Lillian M. Felsenthal, William R. Dichtel",
+   "id": "10.1021/jacs.6c15787"
+  },
+  {
+   "title_zh": "机器人自己动手，加速找电催化剂",
+   "blurb": "波鸿鲁尔大学团队开发了一套测量系统，能 largely 自主探索多金属合金的巨大组成空间，帮助筛选用于绿氢和燃料电池的电催化剂。理论上有数百万种组合，人工试错太慢。",
+   "tags": [
+    "机器人实验",
+    "电催化剂",
+    "高通量"
+   ],
+   "field": "化学工程",
+   "title_en": "Robotic measurement system speeds up the search for new catalysts",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-robotic-catalysts.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/robotic-measurement-sy.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-robotic-catalysts.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "液氧其实是淡蓝色",
+  "text": "氧气在常温下无色，但冷却到-183°C变成液体后，会呈现出明显的淡蓝色。这是因为氧分子吸收了红光区域的波长，透射光就带上了蓝色调。"
+ },
+ "stats": {
+  "fetched": 1919,
+  "candidates": 90
+ },
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T14:33:56+08:00"
+}

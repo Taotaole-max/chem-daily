@@ -1,0 +1,101 @@
+{
+ "title": "真菌拉细菌帮植物扛饿🌱",
+ "cover_title": "真菌拉细菌帮植物扛饿",
+ "cover_lines": [
+  "近红外光照体内打印器件",
+  "氮化硼室温玩量子纠缠",
+  "脂肪酶100°C照样干活"
+ ],
+ "body": "今天这几条，从植物根到量子材料，跨度有点大，但都挺有意思。\n\n1️⃣ 野外观察和实验发现，根部内生真菌Colletotrichum tofieldiae会协调细菌一起，形成植物–真菌–细菌三方合作，在氮限制条件下维持植物生长。这对可持续农业微生物策略有启发。（Nature）\n\n2️⃣ 用近红外光触发光聚合，在体内原位打印可降解的生物电子器件，不需要开刀植入。这样就能实时监测生理信号，为微创或非侵入式医疗设备提供了新思路。（Nature Materials）\n\n3️⃣ 六方氮化硼中电子自旋与核自旋的超精细相互作用很强，能在室温下产生量子纠缠，还能做长寿命量子存储和增强型交流磁传感。二维材料往量子器件又迈了一步。（Nature Materials）\n\n4️⃣ 将洋葱伯克霍尔德菌脂肪酶包埋进无定形多孔共价有机聚合物，在100°C甚至120°C下催化酯化和酯交换，底物熔融后无需有机溶剂。生物催化耐高温的难题有了新解法。（Angewandte Chemie）\n\n5️⃣ 用同一个手性钯催化剂，对α-氧代酰胺进行七种不对称C–H官能化反应，包括芳基化、环化、烯化、氟化、羰基化、硝氧基化和环氧化。还能对两个甲基依次动手，把三个取代基都独立装上去，合成各种手性叔醇。（Science）\n\n大家最近在做什么方向，有没有被哪个反应卡住？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "有机合成",
+  "量子材料",
+  "生物催化",
+  "电化学"
+ ],
+ "id": "2026-12-05",
+ "kind": "daily",
+ "date": "2026-12-05",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月5日 周六",
+   "title": "真菌拉细菌帮植物扛饿",
+   "lines": [
+    "近红外光照体内打印器件",
+    "氮化硼室温玩量子纠缠",
+    "脂肪酶100°C照样干活"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11358-x/MediaObjects/41586_2026_11358_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02809-x/MediaObjects/41563_2026_2809_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02805-1/MediaObjects/41563_2026_2805_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "真菌拉上细菌，帮植物在缺氮时照样长",
+   "text": "野外观察和实验发现，根部内生真菌Colletotrichum tofieldiae会协调细菌一起，形成植物–真菌–细菌三方合作，在氮限制条件下维持植物生长。这对可持续农业微生物策略有启发。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Fungal–bacterial cooperation secures plant growth under nitrogen limitation",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11358-x/MediaObjects/41586_2026_11358_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "近红外光一照，体内直接打印生物电子器件",
+   "text": "用近红外光触发光聚合，在体内原位打印可降解的生物电子器件，不需要开刀植入。这样就能实时监测生理信号，为微创或非侵入式医疗设备提供了新思路。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Photopolymerization-based in vivo printing of organic bioelectronics",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02809-x/MediaObjects/41563_2026_2809_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "六方氮化硼里，室温也能玩量子纠缠",
+   "text": "六方氮化硼中电子自旋与核自旋的超精细相互作用很强，能在室温下产生量子纠缠，还能做长寿命量子存储和增强型交流磁传感。二维材料往量子器件又迈了一步。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Room-temperature quantum entanglement in a van der Waals material",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02805-1/MediaObjects/41563_2026_2805_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "催化",
+   "title": "把脂肪酶关进多孔聚合物，100°C照样干活",
+   "text": "将洋葱伯克霍尔德菌脂肪酶包埋进无定形多孔共价有机聚合物，在100°C甚至120°C下催化酯化和酯交换，底物熔融后无需有机溶剂。生物催化耐高温的难题有了新解法。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Entrapping an Enzyme in a Porous Organic Polymer for Catalyzing Reactions at ≥ 100°C",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d5daa693-908f-48ae-a306-0f0326350365/anie76045-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "有机合成",
+   "title": "一个钯催化剂，七种不对称转化，专治季碳手性醇",
+   "text": "用同一个手性钯催化剂，对α-氧代酰胺进行七种不对称C–H官能化反应，包括芳基化、环化、烯化、氟化、羰基化、硝氧基化和环氧化。还能对两个甲基依次动手，把三个取代基都独立装上去，合成各种手性叔醇。",
+   "source": "Science",
+   "kind": "paper",
+   "title_en": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+   "image": ""
+  }
+ ]
+}
