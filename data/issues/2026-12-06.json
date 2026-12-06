@@ -1,0 +1,195 @@
+{
+ "lead": "DNA当硬盘，水泥回炉60秒，化学家今天有点忙。",
+ "items": [
+  {
+   "title_zh": "DNA变硬盘，晶体管来读写",
+   "blurb": "把DNA的四种碱基当成二进制来编码，用三维有机电化学晶体管（OECT）阵列做写入和读取。两种聚合物（OMIEC）负责精确映射，编码准确率100%，还能做加密和神经信号压缩。",
+   "tags": [
+    "DNA存储",
+    "有机晶体管",
+    "加密"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Electronic DNA functions in electrochemical transistors",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aef6372?af=R",
+   "doi": "10.1126/science.aef6372",
+   "image": null,
+   "authors": "Lin Gao, Rui Wang, Yongjoon Cho, Yao Yao, Dayong Zhang, Yujie Peng, Yifan Wang, Changjian Liu, Yongfa Cheng, Yuyang Wang, Mengge Wu, Hong Wang, Yu Wang, Lu Li, Junsheng Yu, Xinge Yu, Tobin J. Marks, A",
+   "id": "10.1126/science.aef6372"
+  },
+  {
+   "title_zh": "废水泥60秒闪回青春",
+   "blurb": "用闪速回收把水化水泥浆在60秒内变回富含阿利特（alite）的水泥，反应活性恢复到熟料水平。相比传统水泥生产，能耗和二氧化碳排放都降低了。",
+   "tags": [
+    "水泥回收",
+    "闪速工艺",
+    "减碳"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Flash recycling of waste cement",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee05413g",
+   "doi": "10.1039/d6ee05413g",
+   "image": null,
+   "authors": "Qiming Liu, Chanyeong Park, Yi Cheng, Samira Hossain, Justin Sharp, Ralph Abdel Nour",
+   "id": "10.1039/d6ee05413g"
+  },
+  {
+   "title_zh": "AI生成晶体，还顺手合成了",
+   "blurb": "PRISMA框架把扩散生成、机器学习筛选和第一性原理验证串成闭环，找出151个高双折射候选材料，包括层状CaMoN2。还预测了三维Lieb骨架氟化物，并成功合成BaMoF6和CaMoF6。",
+   "tags": [
+    "生成模型",
+    "晶体设计",
+    "双折射"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Generative Discovery of 3D Lieb‐Lattice Fluorides and Highly Birefringent Crystals",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75951?af=R",
+   "doi": "10.1002/adma.75951",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/af8205cb-b900-4490-8ec6-47fe33a8b2ef/adma75951-gra-0001-m.png",
+   "authors": "Alexandr Izyurov, \nViacheslav A. Korotnev, \nLiudmila A. Klimova, \nFrederic Arnold, \nKonstantin V. Kravtsov, \nTagir Mazitov, \nArslan Mazitov, \nKevin Lemoine, \nAleksey Arsenin, \nIvan A. Kruglov, \nValent",
+   "id": "10.1002/adma.75951"
+  },
+  {
+   "title_zh": "聚合物学会记仇和变强",
+   "blurb": "Adapt-ring网络能响应机械应变和分子输入，通过网络重组和生长把受力历史“写”进材料，实现自适应增强。合成高分子也有了点活体材料的味道。",
+   "tags": [
+    "自适应高分子",
+    "网络重组",
+    "力学历史"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "When polymers learn to adapt",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02836-8",
+   "doi": "10.1038/s41563-026-02836-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02836-8/MediaObjects/41563_2026_2836_Fig1_HTML.png",
+   "authors": "Yi Ding, Xuzhou Yan",
+   "id": "10.1038/s41563-026-02836-8"
+  },
+  {
+   "title_zh": "主链改造，蛋白骨架松绑",
+   "blurb": "用α-氨基异丁酸当进化桥梁，把环状α,α-二取代氨基酸和α-甲基-D-氨基酸编进核糖体翻译。蛋白的Ramachandran图景被拓宽，还做出了耐蛋白酶的GLP-1类似物和热稳定混合手性蛋白。",
+   "tags": [
+    "非天然氨基酸",
+    "遗传编码",
+    "蛋白稳定性"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02313-4",
+   "doi": "10.1038/s41557-026-02313-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02313-4/MediaObjects/41557_2026_2313_Figa_HTML.png",
+   "authors": "Wenlong Ding, Leiting Wei, Yulin Chen, Lihui Lao, Suze Ma, Dan Miao, Linzhen Hu, Zhijian Yan, Chao Liu, Shixian Lin",
+   "id": "10.1038/s41557-026-02313-4"
+  },
+  {
+   "title_zh": "富sp3锆MOF，湿着也能筛丙烯",
+   "blurb": "NNM-73用两种紧凑的sp3富集二羧酸配体搭出超微孔锆金属有机框架（Zr-MOF），丙烯/丙烷摄取比50.2。动态穿透给出聚合物级丙烯（≥99.96%），在约100%湿度下连跑五次性能不降。",
+   "tags": [
+    "锆MOF",
+    "气体分离",
+    "耐湿度"
+   ],
+   "field": "材料化学",
+   "title_en": "sp3-Rich Ultramicroporous Zirconium Metal–Organic Framework Enables Humidity-Robust Molecular Sieving of Propylene/Propane",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18680",
+   "doi": "10.1021/jacs.6c18680",
+   "image": null,
+   "authors": "Beibei Sun, Yiheng Sun, Yuewen Gu, Qiao Kang, Shuyan Cai, Hongliang Huang",
+   "id": "10.1021/jacs.6c18680"
+  },
+  {
+   "title_zh": "亚稳λ-IrO2，电解水更省铱",
+   "blurb": "先低温熔盐合成尖晶石LiIr2O4，再酸脱锂得到亚稳λ-IrO2，暴露(001)面。本征析氧活性比金红石IrO2高一个数量级，铱溶出低77%，在PEM电解槽里1.53 V就到1.0 A cm−2。",
+   "tags": [
+    "析氧催化",
+    "亚稳相",
+    "PEM电解"
+   ],
+   "field": "催化",
+   "title_en": "High‑Performance Proton Exchange Membrane Water Electrolysis Enabled by λ‑MnO2‑Isostructural Iridium Oxide Nanocatalysts",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75989?af=R",
+   "doi": "10.1002/adma.75989",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/045fdc87-5e5c-4571-aaef-2bc622405a65/adma75989-gra-0001-m.png",
+   "authors": "Hui Chen, \nRong He, \nMingcheng Zhang, \nWei An, \nXinyue Ni, \nXiyang Wang, \nMuhan Na, \nYuanbo Yin, \nXiao Zhao, \nLan Yang, \nYuqi Liu, \nZhongfeng Wang, \nKun Qi, \nXiaoxin Zou",
+   "id": "10.1002/adma.75989"
+  },
+  {
+   "title_zh": "电解液一膨胀，电池扛住-70°C",
+   "blurb": "用1,3-二氧六环当溶胀剂，同时削弱Na+与溶剂、Na+与PF6−的相互作用，得到对温度不敏感的松散溶剂化结构。硬碳负极在-70°C还能给210 mAh g−1，1.20 Ah软包在-60°C保留0.70 Ah。",
+   "tags": [
+    "钠离子电池",
+    "超低温",
+    "溶剂化结构"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Dual Disruption of Cation Coordination Enables Ultralow‐Temperature Batteries",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7002335?af=R",
+   "doi": "10.1002/anie.7002335",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/09b8d388-ad90-41c2-9f9a-c0c469def9c8/anie76067-gra-0001-m.png",
+   "authors": "Jun Hu, \nFangyuan Cheng, \nChun Fang, \nMenglu Feng, \nQian Liang, \nDaomin Qin, \nMeilian Cao, \nJian Peng, \nJiantao Han, \nYunhui Huang",
+   "id": "10.1002/anie.7002335"
+  },
+  {
+   "title_zh": "硒鎓盐，混一混就成关键中间体",
+   "blurb": "从稳定的Se(III)阳离子硒烷直接合成硒鎓盐，空气室温下“混合搅拌”即可，不用外加活化剂。产物能当光化学、亲核和金属催化的通用枢纽，实现芳烃后期多样化，规模可放大到10.0 mmol。",
+   "tags": [
+    "硒鎓盐",
+    "C–H官能化",
+    "后期修饰"
+   ],
+   "field": "有机合成",
+   "title_en": "Cationic Selenuranes Enable Direct Linchpin Formation in Arenes",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18929",
+   "doi": "10.1021/jacs.6c18929",
+   "image": null,
+   "authors": "Kirill Zhiliaev, Till Schreyer, Mihai V. Popescu, Javier Mateos",
+   "id": "10.1021/jacs.6c18929"
+  },
+  {
+   "title_zh": "新酶出马，聚乙烯预处理有戏",
+   "blurb": "聚乙烯（PE）占全球塑料产量约30%，碳碳骨架稳、又疏水，微生物很难啃。新发现的酶指向一种预处理思路，虽然离大规模降解还有距离，但至少给难回收塑料开了条路。",
+   "tags": [
+    "聚乙烯",
+    "酶降解",
+    "塑料回收"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Enzyme discovery points to a new way to pretreat hard-to-recycle plastic",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chonnam-national-unive-9.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "DNA双螺旋直径约2纳米",
+  "text": "DNA双螺旋的直径大约2纳米，每圈约10.5个碱基对，螺距约3.4纳米。这个尺寸让DNA成了天然的信息高密度载体，也是今天DNA存储研究爱拿它说事的原因。"
+ },
+ "stats": {
+  "fetched": 1967,
+  "candidates": 90
+ },
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T14:20:47+08:00"
+}

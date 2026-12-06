@@ -468,3 +468,13 @@ https://www.sciencedaily.com/releases/2026/11/261129014730.htm
 10.1002/anie.4204036
 10.1021/jacs.6c15787
 https://phys.org/news/2026-12-robotic-catalysts.html
+10.1126/science.aef6372
+10.1039/d6ee05413g
+10.1002/adma.75951
+10.1038/s41563-026-02836-8
+10.1038/s41557-026-02313-4
+10.1021/jacs.6c18680
+10.1002/adma.75989
+10.1002/anie.7002335
+10.1021/jacs.6c18929
+https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html

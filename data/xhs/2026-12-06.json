@@ -1,0 +1,101 @@
+{
+ "title": "AI造晶体还顺手合成，电池扛-70°C",
+ "cover_title": "AI找晶体，真给合出来了",
+ "cover_lines": [
+  "AI生成151个候选材料",
+  "电池-70°C还能放电",
+  "聚合物学会记仇变强"
+ ],
+ "body": "今天这几条都挺硬核，尤其AI那篇和电池那篇，看完想立刻开组会分享。\n\n1️⃣ PRISMA框架把生成、筛选和第一性原理验证串成闭环，找出151个高双折射候选材料，包括层状CaMoN2，还预测了三维Lieb骨架氟化物并成功合成BaMoF6和CaMoF6。AI不止画饼，这次真把晶体做出来了。（Advanced Materials）\n\n2️⃣ 用1,3-二氧六环当溶胀剂，得到对温度不敏感的松散溶剂化结构。硬碳负极在-70°C还能给210 mAh g−1，1.20 Ah软包在-60°C保留0.70 Ah。北方冬天电动车有救了？（Angewandte Chemie）\n\n3️⃣ Adapt-ring网络能响应机械应变和分子输入，把受力历史“写”进材料里，实现自适应增强。合成高分子也有了点活体材料的味道，以后材料会不会记仇？（Nature Materials）\n\n4️⃣ 先低温熔盐合成尖晶石LiIr2O4，再酸脱锂得到亚稳λ-IrO2，暴露(001)面。本征析氧活性比金红石IrO2高一个数量级，铱溶出低77%，在PEM电解槽里1.53 V就到1.0 A cm−2。省铱就是省钱。（Advanced Materials）\n\n你最近在做什么方向，有没有被哪条戳中？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "AI化学",
+  "电池",
+  "高分子",
+  "催化",
+  "塑料降解"
+ ],
+ "id": "2026-12-06",
+ "kind": "daily",
+ "date": "2026-12-06",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月6日 周日",
+   "title": "AI找晶体，真给合出来了",
+   "lines": [
+    "AI生成151个候选材料",
+    "电池-70°C还能放电",
+    "聚合物学会记仇变强"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/af8205cb-b900-4490-8ec6-47fe33a8b2ef/adma75951-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/09b8d388-ad90-41c2-9f9a-c0c469def9c8/anie76067-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02836-8/MediaObjects/41563_2026_2836_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "AI生成晶体，还顺手合成了",
+   "text": "PRISMA框架把扩散生成、机器学习筛选和第一性原理验证串成闭环，找出151个高双折射候选材料，包括层状CaMoN2。还预测了三维Lieb骨架氟化物，并成功合成BaMoF6和CaMoF6。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Generative Discovery of 3D Lieb‐Lattice Fluorides and Highly Birefringent Crystals",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/af8205cb-b900-4490-8ec6-47fe33a8b2ef/adma75951-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "电解液一膨胀，电池扛住-70°C",
+   "text": "用1,3-二氧六环当溶胀剂，同时削弱Na+与溶剂、Na+与PF6−的相互作用，得到对温度不敏感的松散溶剂化结构。硬碳负极在-70°C还能给210 mAh g−1，1.20 Ah软包在-60°C保留0.70 Ah。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Dual Disruption of Cation Coordination Enables Ultralow‐Temperature Batteries",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/09b8d388-ad90-41c2-9f9a-c0c469def9c8/anie76067-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "聚合物学会记仇和变强",
+   "text": "Adapt-ring网络能响应机械应变和分子输入，通过网络重组和生长把受力历史“写”进材料，实现自适应增强。合成高分子也有了点活体材料的味道。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "When polymers learn to adapt",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02836-8/MediaObjects/41563_2026_2836_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "催化",
+   "title": "亚稳λ-IrO2，电解水更省铱",
+   "text": "先低温熔盐合成尖晶石LiIr2O4，再酸脱锂得到亚稳λ-IrO2，暴露(001)面。本征析氧活性比金红石IrO2高一个数量级，铱溶出低77%，在PEM电解槽里1.53 V就到1.0 A cm−2。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "High‑Performance Proton Exchange Membrane Water Electrolysis Enabled by λ‑MnO2‑Isostructural Iridium Oxide Nanocatalysts",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/045fdc87-5e5c-4571-aaef-2bc622405a65/adma75989-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "新酶出马，聚乙烯预处理有戏",
+   "text": "聚乙烯（PE）占全球塑料产量约30%，碳碳骨架稳、又疏水，微生物很难啃。新发现的酶指向一种预处理思路，虽然离大规模降解还有距离，但至少给难回收塑料开了条路。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Enzyme discovery points to a new way to pretreat hard-to-recycle plastic",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chonnam-national-unive-9.jpg"
+  }
+ ]
+}
