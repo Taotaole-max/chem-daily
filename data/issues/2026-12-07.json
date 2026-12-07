@@ -1,0 +1,195 @@
+{
+ "lead": "今天的化学新闻有点东西：电合成稳了，酶把塑料挑着剪，还有AI要考med chem。",
+ "items": [
+  {
+   "title_zh": "电合成不用来回换极，恒压也能挑着反应",
+   "blurb": "传统上用电化学还原做Birch还原，得快速切换正负极来保选择性。现在用泰勒涡流反应器控制传质，在恒压条件下也能复制出同样的化学选择性，让操作更简单。",
+   "tags": [
+    "有机电合成",
+    "反应工程",
+    "传质控制"
+   ],
+   "field": "化学工程",
+   "title_en": "Reaction engineering enables a constant-voltage alternative to rapid alternating polarity in organic electrosynthesis",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00479-9",
+   "doi": "10.1038/s44286-026-00479-9",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00479-9/MediaObjects/44286_2026_479_Figa_HTML.png",
+   "authors": "Megan Kelly, Md Asmaul Hoque, Luana Cardinale, Shannon S. Stahl, Marcel Schreier",
+   "id": "10.1038/s44286-026-00479-9"
+  },
+  {
+   "title_zh": "酶+光氧化还原，11步合成环肽生物碱",
+   "blurb": "从L-脯氨酸出发，10到11步全合成四种burpitide类天然产物。关键是用祖先序列重建改造脯氨酸羟化酶，得到高稳定、可克级生产的酶，再搭配罕见的光氧化还原大环化。",
+   "tags": [
+    "化学酶合成",
+    "环肽",
+    "光氧化还原"
+   ],
+   "field": "有机合成",
+   "title_en": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21646",
+   "doi": "10.1021/jacs.6c21646",
+   "image": null,
+   "authors": "Christopher Slotman, Kridsadakorn Prakinee, Luca Schlautmann, Alexander F. Kiefer",
+   "id": "10.1021/jacs.6c21646"
+  },
+  {
+   "title_zh": "抗癌分子chetomin终于被合成出来",
+   "blurb": "C&EN报道，chetomin这个抗癌化合物有了11步的合成路线，还能做到克级规模，为后续做类似物、优化活性铺了路。",
+   "tags": [
+    "全合成",
+    "抗癌化合物",
+    "克级合成"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Chetomin succumbs to synthesis at last",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/synthesis/chetomin-synthesis-cancer-fighting-compound/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/708046-chetomin-lead:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Bethany Halford",
+   "id": "https://cen.acs.org/synthesis/chetomin-synthesis-cancer-fighting-compound/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "一块陶瓷催化剂，既能转化CO2又能水解制氢",
+   "blurb": "KAIST团队做出一种陶瓷催化剂，可以根据原料供应或生产需求，在二氧化碳转化和水分解制氢之间稳定切换，给碳利用和制氢提供了新思路。",
+   "tags": [
+    "催化",
+    "二氧化碳转化",
+    "制氢"
+   ],
+   "field": "催化",
+   "title_en": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-dual-fu.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"
+  },
+  {
+   "title_zh": "酯酶剪塑料，居然先挑环状结构下手",
+   "blurb": "MIT化学家发现，酯酶等断裂酯键的试剂并非随机下手，而是优先切断聚合物中位于环状拓扑上的酯键。这是首次观察到基于分子拓扑的选择性，可能帮助设计更好的塑料降解回收工艺。",
+   "tags": [
+    "高分子降解",
+    "酯酶",
+    "拓扑选择性"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Bond-breaking reactions have a surprising preference for loops",
+   "source": "MIT News 化学",
+   "kind": "news",
+   "link": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+   "doi": null,
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Polymer-Deconstruction-01-press.jpg?itok=yYf0w30K",
+   "authors": "Anne Trafton | MIT News",
+   "id": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202"
+  },
+  {
+   "title_zh": "超长纳米孔让分子待更久，检测更准",
+   "blurb": "牛津大学化学家造出创纪录长度的蛋白质纳米孔，能更久地留住分子，从而提升单分子传感的精度。",
+   "tags": [
+    "纳米孔",
+    "单分子检测",
+    "传感"
+   ],
+   "field": "分析化学",
+   "title_en": "Record-length nanopores hold molecules longer for improved detection",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-length-nanopore.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html"
+  },
+  {
+   "title_zh": "纳米晶体振动帮忙，近红外转可见光效率创新高",
+   "blurb": "港科大团队开发无铅体系，利用纳米晶体内部的振动辅助，把近红外光转成可见光，克服了长期存在的能垒问题。",
+   "tags": [
+    "纳米晶体",
+    "上转换发光",
+    "无铅"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-harness-ma.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html"
+  },
+  {
+   "title_zh": "泥炭地排了几百年水，给地球加了温",
+   "blurb": "自1800年以来，泥炭地排水释放的二氧化碳带来的增温效应，超过了甲烷减少带来的降温效应，解释了当前人为全球变暖约3%的贡献。如果维持现有排水，到2100年这一增温可能几乎翻倍。",
+   "tags": [
+    "泥炭地",
+    "温室气体",
+    "全球变暖"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "How centuries of peatland drainage have heated Earth",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03868-5",
+   "doi": "10.1038/d41586-026-03868-5",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03868-5/d41586-026-03868-5_54042964.jpg",
+   "authors": "",
+   "id": "10.1038/d41586-026-03868-5"
+  },
+  {
+   "title_zh": "六方氮化硼里，电子和核自旋纠缠上了",
+   "blurb": "在二维材料六方氮化硼中，单个电子自旋与附近的13C核自旋之间实现了量子纠缠，为量子技术提供了新平台。",
+   "tags": [
+    "量子纠缠",
+    "二维材料",
+    "六方氮化硼"
+   ],
+   "field": "材料化学",
+   "title_en": "Quantum entanglement in two-dimensional materials",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02807-z",
+   "doi": "10.1038/s41563-026-02807-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02807-z/MediaObjects/41563_2026_2807_Fig1_HTML.png",
+   "authors": "Igor Aharonovich, Mehran Kianinia",
+   "id": "10.1038/s41563-026-02807-z"
+  },
+  {
+   "title_zh": "OpenAI出题考AI：药物化学会不会做",
+   "blurb": "OpenAI推出MedChemBench，用来测试AI模型在药物化学相关任务上的能力，相当于给AI设了场专业课考试。",
+   "tags": [
+    "AI",
+    "药物化学",
+    "基准测试"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "OpenAI launches exam for AI drug discovery models",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/pharmaceuticals/drug-discovery/openai-launches-exam-ai-drug/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/OpenAI-launches-AI-MedChemBench--a-benchmark-to-test-other-Ai-drug-discovery-models---699397-1:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Aayushi Pratap",
+   "id": "https://cen.acs.org/pharmaceuticals/drug-discovery/openai-launches-exam-ai-drug/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "石墨烯的发现用了胶带",
+  "text": "2004年，科学家用普通胶带反复撕贴石墨，最终得到单层碳原子厚度的石墨烯。这种简单方法证明了二维材料可以稳定存在，也拿了2010年诺贝尔物理学奖。"
+ },
+ "stats": {
+  "fetched": 1736,
+  "candidates": 90
+ },
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T14:50:17+08:00"
+}

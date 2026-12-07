@@ -1,0 +1,100 @@
+{
+ "title": "酯酶剪塑料先挑环状？今日化学新鲜事",
+ "cover_title": "酯酶剪塑料先挑环状",
+ "cover_lines": [
+  "酯酶剪塑料有选择性",
+  "陶瓷催化剂能切换反应",
+  "抗癌分子克级合成"
+ ],
+ "body": "今天刷到几条挺有意思的，有酶剪塑料的怪癖，也有催化剂一键切换。\n\n1️⃣ MIT化学家发现，酯酶等断裂酯键的试剂并不是随机下手，而是优先切断聚合物中位于环状拓扑上的酯键。这是首次观察到基于分子拓扑的选择性，可能帮助设计更好的塑料降解回收工艺。（MIT News 化学）\n\n2️⃣ C&EN报道，抗癌化合物chetomin终于有了11步的合成路线，还能做到克级规模，为后续做类似物、优化活性铺了路。（C&EN）\n\n3️⃣ 传统电化学还原做Birch还原得快速切换正负极来保选择性，现在用泰勒涡流反应器控制传质，恒压条件下也能复制出同样的化学选择性，操作更简单了。（Nature Chemical Engineering）\n\n4️⃣ 自1800年以来，泥炭地排水释放的二氧化碳带来的增温效应，超过了甲烷减少带来的降温效应，解释了当前人为全球变暖约3%的贡献。如果维持现有排水，到2100年这一增温可能几乎翻倍。（Nature）\n\n大家最近在做什么方向，有没有被酶或催化剂折磨的？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "塑料降解",
+  "催化",
+  "有机合成",
+  "环境化学"
+ ],
+ "id": "2026-12-07",
+ "kind": "daily",
+ "date": "2026-12-07",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月7日 周一",
+   "title": "酯酶剪塑料先挑环状",
+   "lines": [
+    "酯酶剪塑料有选择性",
+    "陶瓷催化剂能切换反应",
+    "抗癌分子克级合成"
+   ],
+   "thumbs": [
+    "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Polymer-Deconstruction-01-press.jpg?itok=yYf0w30K",
+    "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-dual-fu.jpg",
+    "https://s7d1.scene7.com/is/image/CENODS/708046-chetomin-lead:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "酯酶剪塑料，居然先挑环状结构下手",
+   "text": "MIT化学家发现，酯酶等断裂酯键的试剂并非随机下手，而是优先切断聚合物中位于环状拓扑上的酯键。这是首次观察到基于分子拓扑的选择性，可能帮助设计更好的塑料降解回收工艺。",
+   "source": "MIT News 化学",
+   "kind": "news",
+   "title_en": "Bond-breaking reactions have a surprising preference for loops",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Polymer-Deconstruction-01-press.jpg?itok=yYf0w30K"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "催化",
+   "title": "一块陶瓷催化剂，既能转化CO2又能水解制氢",
+   "text": "KAIST团队做出一种陶瓷催化剂，可以根据原料供应或生产需求，在二氧化碳转化和水分解制氢之间稳定切换，给碳利用和制氢提供了新思路。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-dual-fu.jpg"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "抗癌分子chetomin终于被合成出来",
+   "text": "C&EN报道，chetomin这个抗癌化合物有了11步的合成路线，还能做到克级规模，为后续做类似物、优化活性铺了路。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Chetomin succumbs to synthesis at last",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/708046-chetomin-lead:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学工程",
+   "title": "电合成不用来回换极，恒压也能挑着反应",
+   "text": "传统上用电化学还原做Birch还原，得快速切换正负极来保选择性。现在用泰勒涡流反应器控制传质，在恒压条件下也能复制出同样的化学选择性，让操作更简单。",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "title_en": "Reaction engineering enables a constant-voltage alternative to rapid alternating polarity in organic electrosynthesis",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00479-9/MediaObjects/44286_2026_479_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "泥炭地排了几百年水，给地球加了温",
+   "text": "自1800年以来，泥炭地排水释放的二氧化碳带来的增温效应，超过了甲烷减少带来的降温效应，解释了当前人为全球变暖约3%的贡献。如果维持现有排水，到2100年这一增温可能几乎翻倍。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "How centuries of peatland drainage have heated Earth",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03868-5/d41586-026-03868-5_54042964.jpg"
+  }
+ ]
+}
