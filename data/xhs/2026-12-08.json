@@ -1,0 +1,100 @@
+{
+ "title": "铜离子让廉价锂盐逆袭🔋",
+ "cover_title": "铜离子植入，廉价锂盐变高能正极",
+ "cover_lines": [
+  "铜离子植入让便宜锂盐翻身",
+  "烧绿石重构，二氧化碳变甲酸",
+  "亲核芳香取代造蛋白降解剂"
+ ],
+ "body": "今天这几条，从电池到药，都挺有梗。\n\n1️⃣ 层状正极老得靠镍钴撑场面，贵得离谱。这里往碳酸锂和硫酸锂里植入铜离子，激活可逆的阴离子氧化还原，便宜锂盐也能当高能正极，循环还更持久。（Nature Materials）\n\n2️⃣ 烧绿石前驱体电化学重构，自发形成强耦合的应变铋锡双金属界面。二氧化碳变甲酸，法拉第效率超90%，最大电流密度1005.8 mA cm−2，100 cm2 器件里也能稳定跑。（Advanced Materials）\n\n3️⃣ 把靶向共价抑制和靶向蛋白降解结合，用亲核芳香取代把抑制剂改造成能招募E3连接酶的选择性降解剂。降解效力强，可降解蛋白的范围也拓宽了。（Nature Chemistry）\n\n4️⃣ 三分子酶促反应本来就少见，这里用光生物催化实现三组分自由基偶联，立体选择性地搭出密集取代的氨基酸和内酰胺，带着连续手性中心。（Nature Chemistry）\n\n你最近在做什么方向，有没有被哪条戳到？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "电化学",
+  "有机合成",
+  "化学生物学",
+  "文献分享"
+ ],
+ "id": "2026-12-08",
+ "kind": "daily",
+ "date": "2026-12-08",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月8日 周二",
+   "title": "铜离子植入，廉价锂盐变高能正极",
+   "lines": [
+    "铜离子植入让便宜锂盐翻身",
+    "烧绿石重构，二氧化碳变甲酸",
+    "亲核芳香取代造蛋白降解剂"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02818-w/MediaObjects/41563_2026_2818_Fig1_HTML.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/0c52f395-8930-483d-a623-19182f855bf5/adma76028-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02278-4/MediaObjects/41557_2026_2278_Figa_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "铜离子植入让廉价锂盐变身高能正极",
+   "text": "层状正极含镍钴太贵，这里用铜离子植入（Cu-ion implantation）激活碳酸锂（Li2CO3）和硫酸锂（Li2SO4）里的可逆阴离子氧化还原（anionic redox），让便宜锂盐也能当高能正极，循环还更持久。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Cu-ion implantation enables reversible anionic redox of Li 2 CO 3 and Li 2 SO 4 as lithium battery cathodes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02818-w/MediaObjects/41563_2026_2818_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "催化",
+   "title": "烧绿石氧化物重构出应变界面，CO2变甲酸",
+   "text": "用单相烧绿石（pyrochlore）Bi2Sn2O7前驱体电化学重构，自发形成强耦合的应变Bi-Sn双金属界面。催化剂在2600 mV电位窗口内甲酸法拉第效率（FEformate）超90%，最大电流密度1005.8 mA cm−2，还在100 cm2 MEA器件里稳定运行。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "A Pyrochlore Oxide‐Reconstructed Unusual Strained Interface Unlocks Exceptional Industrial‐Grade CO2‐to‐Formate Electrosynthesis",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0c52f395-8930-483d-a623-19182f855bf5/adma76028-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "亲核芳香取代也能造蛋白降解剂",
+   "text": "把靶向共价抑制和靶向蛋白降解（targeted protein degradation）结合，用亲核芳香取代（SNAr）化学把抑制剂变成能招募E3连接酶（E3 ligase）的选择性降解剂，降解效力强，还拓宽了可降解蛋白的范围。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02278-4/MediaObjects/41557_2026_2278_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "光+酶，三组分自由基偶联搭手性中心",
+   "text": "三分子酶促反应本来就少见，这里用光生物催化（photobiocatalysis）实现三组分自由基偶联，立体选择性地组装出密集取代的氨基酸和内酰胺（lactam），带着连续手性中心。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02279-3/MediaObjects/41557_2026_2279_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "水合质子的核心可能就三个水分子",
+   "text": "质子在水里怎么传输、怎么排布，物理化学家吵了快一个世纪。新研究提出三个水分子可能构成水合质子（hydrated proton）的核心，这关系到细胞代谢、酶过程和燃料电池效率。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Three water molecules may form the core of a hydrated proton",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bgu-researchers-determ-1.jpg"
+  }
+ ]
+}

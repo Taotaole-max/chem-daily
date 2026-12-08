@@ -1,0 +1,195 @@
+{
+ "lead": "今日份化学快递：电池、降解剂、光酶三件套，还有水里的质子玩三人行。",
+ "items": [
+  {
+   "title_zh": "铜离子植入让廉价锂盐变身高能正极",
+   "blurb": "层状正极含镍钴太贵，这里用铜离子植入（Cu-ion implantation）激活碳酸锂（Li2CO3）和硫酸锂（Li2SO4）里的可逆阴离子氧化还原（anionic redox），让便宜锂盐也能当高能正极，循环还更持久。",
+   "tags": [
+    "锂电池",
+    "阴离子氧化还原",
+    "廉价正极"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Cu-ion implantation enables reversible anionic redox of Li 2 CO 3 and Li 2 SO 4 as lithium battery cathodes",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02818-w",
+   "doi": "10.1038/s41563-026-02818-w",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02818-w/MediaObjects/41563_2026_2818_Fig1_HTML.png",
+   "authors": "Mingliang Yu, Jing Wang, Xiaolin Liu, Bo Li, Hongchang Hao, Hsin-Mei Kao, Jinghao Huang, Ankit Kumar Yadav, Nan Zhang, Weiran Zhang, Qiu Zhang, Tengrui Wang, Matthew Li, Mu-huai Lu, Min Soo Jung, Zhic",
+   "id": "10.1038/s41563-026-02818-w"
+  },
+  {
+   "title_zh": "亲核芳香取代也能造蛋白降解剂",
+   "blurb": "把靶向共价抑制和靶向蛋白降解（targeted protein degradation）结合，用亲核芳香取代（SNAr）化学把抑制剂变成能招募E3连接酶（E3 ligase）的选择性降解剂，降解效力强，还拓宽了可降解蛋白的范围。",
+   "tags": [
+    "蛋白降解",
+    "SNAr化学",
+    "药物发现"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02278-4",
+   "doi": "10.1038/s41557-026-02278-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02278-4/MediaObjects/41557_2026_2278_Figa_HTML.png",
+   "authors": "Zhe Zhuang, Woong Sub Byun, Zuzanna Kozicka, Sanghee Shin, Scott B. Ficarro, Brendan G. Dwyer, Katherine A. Donovan, Zixuan Jiang, Hannah M. Jones, Dinah M. Abeja, Meredith N. Nix, Jianing Zhong, Miko",
+   "id": "10.1038/s41557-026-02278-4"
+  },
+  {
+   "title_zh": "光+酶，三组分自由基偶联搭手性中心",
+   "blurb": "三分子酶促反应本来就少见，这里用光生物催化（photobiocatalysis）实现三组分自由基偶联，立体选择性地组装出密集取代的氨基酸和内酰胺（lactam），带着连续手性中心。",
+   "tags": [
+    "光生物催化",
+    "自由基偶联",
+    "手性合成"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02279-3",
+   "doi": "10.1038/s41557-026-02279-3",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02279-3/MediaObjects/41557_2026_2279_Figa_HTML.png",
+   "authors": "Qingdong Hu, Cang-Xin Zheng, Binh Khanh Mai, Tian-Ci Wang, Peng Liu, Yang Yang",
+   "id": "10.1038/s41557-026-02279-3"
+  },
+  {
+   "title_zh": "烧绿石氧化物重构出应变界面，CO2变甲酸",
+   "blurb": "用单相烧绿石（pyrochlore）Bi2Sn2O7前驱体电化学重构，自发形成强耦合的应变Bi-Sn双金属界面。催化剂在2600 mV电位窗口内甲酸法拉第效率（FEformate）超90%，最大电流密度1005.8 mA cm−2，还在100 cm2 MEA器件里稳定运行。",
+   "tags": [
+    "CO2还原",
+    "甲酸",
+    "电催化"
+   ],
+   "field": "催化",
+   "title_en": "A Pyrochlore Oxide‐Reconstructed Unusual Strained Interface Unlocks Exceptional Industrial‐Grade CO2‐to‐Formate Electrosynthesis",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76028?af=R",
+   "doi": "10.1002/adma.76028",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0c52f395-8930-483d-a623-19182f855bf5/adma76028-gra-0001-m.png",
+   "authors": "Zheng Tang, \nMengdie Lv, \nWei‐Hsiang Huang, \nHuanhuan Tao, \nYiyuan Yang, \nZhongliang Dong, \nBeibei Wang, \nLingjie Yuan, \nBowen Li, \nMingxu Sun, \nSu‐Yang Hsu, \nTsung‐Yi Chen, \nMin‐Hsin Yeh, \nJin‐Ming C",
+   "id": "10.1002/adma.76028"
+  },
+  {
+   "title_zh": "手性铑催化，甲基C-H键装上三氟乙基",
+   "blurb": "用手性二铑（dirhodium）催化剂和稳定的三氟甲基三氟甲磺酰腙（trifluoromethyl triftosylhydrazone）卡宾前体，实现四类活化甲基C(sp3)-H键的区域和对映选择性三氟乙基化，还能后期修饰复杂分子，并用于杀虫剂(R)-Flufenprox的不对称合成。",
+   "tags": [
+    "C-H官能化",
+    "卡宾插入",
+    "不对称合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Enantioselective Methyl C−H Trifluoroethylation With Trifluoromethyl Triftosylhydrazones",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-23723?af=R",
+   "doi": "10.1002/anie-26-23723",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/083f8a75-8b22-4fd6-a618-5b588a8414f8/anie76060-gra-0001-m.png",
+   "authors": "Nan Wang, \nYongquan Ning, \nJiayu Li, \nQingchi Jiao, \nZeyuan Zhang, \nZhaohong Liu, \nPeiqiu Liao, \nParamasivam Sivaguru, \nXihe Bi",
+   "id": "10.1002/anie-26-23723"
+  },
+  {
+   "title_zh": "水合质子的核心可能就三个水分子",
+   "blurb": "质子在水里怎么传输、怎么排布，物理化学家吵了快一个世纪。新研究提出三个水分子可能构成水合质子（hydrated proton）的核心，这关系到细胞代谢、酶过程和燃料电池效率。",
+   "tags": [
+    "水合质子",
+    "质子传输",
+    "物理化学"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Three water molecules may form the core of a hydrated proton",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bgu-researchers-determ-1.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html"
+  },
+  {
+   "title_zh": "CoordRep：给配位化合物一个标准身份证",
+   "blurb": "配位化合物结构难标准化，因为身份取决于连接性、金属电子构型和配体立体化学。CoordRep提出规范、连续、组合（3C）表示法，把几何畸变、给体关系、配体模块分字段记录，支持不变序列化、几何比较和数据库级整理。",
+   "tags": [
+    "配位化学",
+    "机器学习",
+    "化学信息学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "CoordRep: A Canonical, Continuous, and Compositional Representation for Machine Learning in Coordination Chemistry",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18435",
+   "doi": "10.1021/jacs.6c18435",
+   "image": null,
+   "authors": "Wen-Lin Luo, Cheng-Hui Li",
+   "id": "10.1021/jacs.6c18435"
+  },
+  {
+   "title_zh": "光驱动反应教烯烃玩出新连接",
+   "blurb": "研究人员用光驱动反应，在分子片段之间搭出意想不到的连接，算是交叉偶联（cross-coupling）的模仿秀，给烯烃化学添了新招式。",
+   "tags": [
+    "光化学",
+    "交叉偶联",
+    "烯烃"
+   ],
+   "field": "有机合成",
+   "title_en": "Cross-coupling mimic teaches alkenes a new trick",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/synthesis/cross-coupling-light-driven-reaction-alkenes/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": null,
+   "authors": "Brianna Barbu",
+   "id": "https://cen.acs.org/synthesis/cross-coupling-light-driven-reaction-alkenes/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "溶剂化让铁(IV)-氧配合物变出氧基性格",
+   "blurb": "高价铁-氧物种在酶里能活化强C-H键，但铁酰（ferryl）到氧基（oxyl）的电子结构转变一直难实验证实。这里展示溶剂效应和配体电子离域，让局域铁(IV)-氧物种在溶液里偏向有氧基特性的铁(III)-氧状态，给非血红素铁酶提供了模型。",
+   "tags": [
+    "铁-氧配合物",
+    "溶剂效应",
+    "生物无机"
+   ],
+   "field": "无机与配位",
+   "title_en": "Solvation-induced redox tautomerization of an iron(IV)–oxo complex",
+   "source": "Chem",
+   "kind": "paper",
+   "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00431-6?rss=yes",
+   "doi": "10.1016/j.chempr.2026.103365",
+   "image": null,
+   "authors": "Ayan Bera, Kuheli Dutta, Leon Gerndt, Teresa Corona, Guilherme L. Tripodi, Ricardo Garcia-Serres, Michael Haumann, Vicente Zamudio-Bayer, Konstantin Hirsch, Christian Lorent, Tamanna Ahamad, Sagie Kat",
+   "id": "10.1016/j.chempr.2026.103365"
+  },
+  {
+   "title_zh": "超快工艺把未处理木材变成纤维素纳米晶",
+   "blurb": "纤维素纳米晶（cellulose nanocrystals）强度高、重量轻、可降解，但传统生产慢、步骤多还伤环境。新超快工艺直接处理未处理木材和农业材料，有望让这种可持续材料更便宜好得。",
+   "tags": [
+    "纤维素纳米晶",
+    "绿色化学",
+    "生物质"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanocrystals-direct-fr-1.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水分子不是直线排列",
+  "text": "水分子（H2O）是V形弯曲结构，H-O-H键角约104.5度，不是180度。这个角度来自氧上两对孤对电子的排斥，也让水有了极性，能溶解那么多东西。"
+ },
+ "stats": {
+  "fetched": 1582,
+  "candidates": 90
+ },
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T18:15:33+08:00"
+}
