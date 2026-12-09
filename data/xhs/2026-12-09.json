@@ -1,0 +1,101 @@
+{
+ "title": "硼酸酯增碳还能保双键？今日化学速览",
+ "cover_title": "硼酸酯增碳不拆B键",
+ "cover_lines": [
+  "硼酸酯增碳保双键",
+  "氢+钯拆永久化学品",
+  "小行星检出磷酸酯"
+ ],
+ "body": "今天这几条挺有意思，尤其是有机合成那条，学长看了直呼内行。\n\n1️⃣ 有机硼化合物的增碳一般会插到C–B键里，但这次在烯基硼酸酯的C–C键上插两个碳，还保住了C(sp2)–B官能团。方法用钯催化Suzuki–Miyaura偶联再接铁催化硼氢化，两步搞定，以后做双键保留的增碳不用愁了（Nature Chemistry）。\n\n2️⃣ 用氢气和钯纳米颗粒来打断PFAS这类极难降解的“永久化学品”。系统对六种测试的PFAS去除率超过90%，还把大部分坚固结构化学拆解了，环境修复又多了一条路（ScienceDaily 化学）。\n\n3️⃣ 小行星贝努样本里首次检出磷酸酯类化合物。这类含磷有机分子在太空岩石上被发现，为理解生命相关元素的太空化学提供了线索，说不定哪天能拼出生命起源的拼图（C&EN）。\n\n4️⃣ MIT等机构的新深度学习模型模拟分子碎裂过程，帮反推未知物结构。测试中未知分子进入前10预测的准确率最高达92%，优于现有方法，案例包括抑郁症生物标志物和农药在水中的新降解产物，分析化学人狂喜（MIT News 化学）。\n\n5️⃣ n型碲化铋中插层的银离子能改善热电性能，但受热和电场易迁移。硫辅助的离子钉扎策略抑制迁移，同时保留输运优势，实现了晶体棒的可放大合成，性能提升且运行更稳定，做热电器件的有福了（Nature Energy）。\n\n大家最近在做什么方向，有没有被哪个反应卡住？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "有机合成",
+  "环境化学",
+  "分析化学",
+  "天体化学",
+  "热电材料"
+ ],
+ "id": "2026-12-09",
+ "kind": "daily",
+ "date": "2026-12-09",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月9日 周三",
+   "title": "硼酸酯增碳不拆B键",
+   "lines": [
+    "硼酸酯增碳保双键",
+    "氢+钯拆永久化学品",
+    "小行星检出磷酸酯"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02318-z/MediaObjects/41557_2026_2318_Figa_HTML.png",
+    "https://www.sciencedaily.com/images/1920/palladium-coated-membrane-breaks-down-pfas.webp",
+    "https://s7d1.scene7.com/is/image/CENODS/NEWS--First-detection-of-phosphoesters-on-ancient-asteroid-hints-at-how-life-began---706357:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "有机合成",
+   "title": "硼酸酯增碳不拆B，还能保住双键",
+   "text": "有机硼化合物的增碳反应通常插C–B键，这次在烯基硼酸酯的C–C键上插两个碳，同时保住C(sp2)–B官能团。方法用钯催化Suzuki–Miyaura偶联再接铁催化硼氢化，两步搞定。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Two-carbon homologation of alkenyl boronic esters preserving the C( sp 2 )–B bond",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02318-z/MediaObjects/41557_2026_2318_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "氢+钯纳米颗粒，拆掉永久化学品",
+   "text": "用氢气和钯纳米颗粒来打断PFAS这类极难降解的‘永久化学品’。系统对六种测试的PFAS去除率超过90%，还把大部分坚固结构化学拆解了。",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "title_en": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+   "image": "https://www.sciencedaily.com/images/1920/palladium-coated-membrane-breaks-down-pfas.webp"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "小行星贝努上首次检出磷酸酯",
+   "text": "对小行星贝努（Bennu）样本的化学分析发现了磷酸酯类化合物。这类含磷有机分子在太空岩石上被检出，为理解生命相关元素的太空化学提供了线索。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "First detection of phosphoesters on an asteroid",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/NEWS--First-detection-of-phosphoesters-on-ancient-asteroid-hints-at-how-life-began---706357:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "分析化学",
+   "title": "深度学习模型更准地猜未知分子",
+   "text": "MIT等机构开发的新深度学习模型模拟分子碎裂过程，帮助反推未知物结构。测试中，未知分子进入前10预测的准确率最高达92%，优于现有方法，案例包括抑郁症生物标志物和农药在水中的新降解产物。",
+   "source": "MIT News 化学",
+   "kind": "news",
+   "title_en": "A better way to identify unknown molecules",
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "材料化学",
+   "title": "硫帮忙钉住银离子，热电材料更稳",
+   "text": "n型碲化铋中插层的银离子能改善热电性能，但受热和电场易迁移。硫辅助的离子钉扎策略抑制迁移，同时保留输运优势，实现了晶体棒的可放大合成，性能提升且运行更稳定。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02166-8/MediaObjects/41560_2026_2166_Fig1_HTML.png"
+  }
+ ]
+}

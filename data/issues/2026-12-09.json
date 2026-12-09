@@ -1,0 +1,195 @@
+{
+ "lead": "今天的化学新闻从太空到实验室，从塑料到AI，主打一个‘拆’字。",
+ "items": [
+  {
+   "title_zh": "硼酸酯增碳不拆B，还能保住双键",
+   "blurb": "有机硼化合物的增碳反应通常插C–B键，这次在烯基硼酸酯的C–C键上插两个碳，同时保住C(sp2)–B官能团。方法用钯催化Suzuki–Miyaura偶联再接铁催化硼氢化，两步搞定。",
+   "tags": [
+    "有机合成",
+    "硼化学",
+    "增碳反应"
+   ],
+   "field": "有机合成",
+   "title_en": "Two-carbon homologation of alkenyl boronic esters preserving the C( sp 2 )–B bond",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02318-z",
+   "doi": "10.1038/s41557-026-02318-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02318-z/MediaObjects/41557_2026_2318_Figa_HTML.png",
+   "authors": "Jiahuan Yu, Kangbao Zhong, Yalin Yang, Yihui Li, Yu Lan, Nana Dong, Yundong Fu, Zeqi Wang, Shujing Wang, Zhiguo Zhang, Qiang Liu, Yujie Wang",
+   "id": "10.1038/s41557-026-02318-z"
+  },
+  {
+   "title_zh": "氢+钯纳米颗粒，拆掉永久化学品",
+   "blurb": "用氢气和钯纳米颗粒来打断PFAS这类极难降解的‘永久化学品’。系统对六种测试的PFAS去除率超过90%，还把大部分坚固结构化学拆解了。",
+   "tags": [
+    "PFAS",
+    "环境化学",
+    "催化降解"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/palladium-coated-membrane-breaks-down-pfas.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+  },
+  {
+   "title_zh": "AI在六千万种配置里淘氨合成催化剂",
+   "blurb": "用生成式AI在反应网络层面筛选氨合成催化剂，探索了6000万种配置，覆盖N*、NH*、NNH*、HNNH*等关键中间体。最终筛出279种候选，DFT计算显示Fe–Ru–Ti走解离路径，Al–Pd–Zr走缔合路径。",
+   "tags": [
+    "AI化学",
+    "氨合成",
+    "催化剂发现"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Reaction-Network-Level Discovery of Ammonia Synthesis Catalysts via Ten-Million-Scale Generative Exploration",
+   "source": "ACS Catalysis",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acscatal.6c04920",
+   "doi": "10.1021/acscatal.6c04920",
+   "image": null,
+   "authors": "Ruili Li, Rui Qi, Shuoqi Zhang, Qingli Tang, Qingqing Mao, Ritankar Das",
+   "id": "10.1021/acscatal.6c04920"
+  },
+  {
+   "title_zh": "AI代理从质谱数据里猜出药物代谢物",
+   "blurb": "GNPS2代理AI系统整合谱图比对、分子式推断、结构枚举和谱图预测，从LC-MS/MS数据推测未知分子结构。实验证实了羟嗪O-磷酸酯和对乙酰氨基酚O-对香豆酸酯的结构，还发现两个未表征的布洛芬-肉碱结合物。",
+   "tags": [
+    "AI化学",
+    "质谱分析",
+    "代谢物鉴定"
+   ],
+   "field": "分析化学",
+   "title_en": "Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c12950",
+   "doi": "10.1021/jacs.6c12950",
+   "image": null,
+   "authors": "Xianghu Wang, Abubaker Patan, Haoqi Nina Zhao, Vincent Charron-Lamoureux, Yourae Shin, Daniel Petras",
+   "id": "10.1021/jacs.6c12950"
+  },
+  {
+   "title_zh": "硫帮忙钉住银离子，热电材料更稳",
+   "blurb": "n型碲化铋中插层的银离子能改善热电性能，但受热和电场易迁移。硫辅助的离子钉扎策略抑制迁移，同时保留输运优势，实现了晶体棒的可放大合成，性能提升且运行更稳定。",
+   "tags": [
+    "热电材料",
+    "碲化铋",
+    "离子迁移"
+   ],
+   "field": "材料化学",
+   "title_en": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02166-8",
+   "doi": "10.1038/s41560-026-02166-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02166-8/MediaObjects/41560_2026_2166_Fig1_HTML.png",
+   "authors": "",
+   "id": "10.1038/s41560-026-02166-8"
+  },
+  {
+   "title_zh": "钴负载沸石，低温把聚乙烯变生物柴油",
+   "blurb": "聚乙烯到羧酸的催化氧化是废塑料升级的路线之一，但通常需要不小能量输入。这项工作报告了钴负载沸石催化剂上的低温选择性氧化，将聚乙烯转化为生物柴油。",
+   "tags": [
+    "塑料升级",
+    "催化氧化",
+    "生物柴油"
+   ],
+   "field": "催化",
+   "title_en": "Low-Temperature Selective Oxidation of Polyethylene to Biodiesel over Cobalt-Loaded Zeolite Catalyst",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee04897h",
+   "doi": "10.1039/d6ee04897h",
+   "image": null,
+   "authors": "Tuoyu Lin, Mujin Cai, Zhenyu Hu, Ruiheng Wang, Wen-Wei Li",
+   "id": "10.1039/d6ee04897h"
+  },
+  {
+   "title_zh": "铁卟啉靠PCET把NO干净地变氨",
+   "blurb": "铁卟啉{FeNO}7是亚硝酸还原的关键中间体，但进一步还原常需高过电位。这项工作用带第二配位层硫醇基的铁卟啉，以水为质子源，通过质子耦合电子转移（PCET）选择性将NO还原为NH4+，过电位明显降低。",
+   "tags": [
+    "铁卟啉",
+    "PCET",
+    "NO还原"
+   ],
+   "field": "无机与配位",
+   "title_en": "Proton-Coupled Electron Transfer to an Iron Porphyrin {FeNO}7 Species Allows Selective Reduction of NO to NH3",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c16150",
+   "doi": "10.1021/jacs.6c16150",
+   "image": null,
+   "authors": "Souvik Dinda, Sudip Barman, Srijan Sengupta, Rabin Kumar Poria, Arkaprabha Das, Abhishek Dey",
+   "id": "10.1021/jacs.6c16150"
+  },
+  {
+   "title_zh": "两个镍催化剂搭档，拼更多碳块",
+   "blurb": "科学家开发了一种更高效的方法，用简单的碳构建块合成有价值的化学品。新框架发表在Science上，有望克服拖慢多个行业产品开发的障碍。",
+   "tags": [
+    "镍催化",
+    "有机合成",
+    "碳碳键"
+   ],
+   "field": "有机合成",
+   "title_en": "Pairing two nickel catalysts lets chemists join more kinds of carbon building blocks",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/chemicals.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html"
+  },
+  {
+   "title_zh": "深度学习模型更准地猜未知分子",
+   "blurb": "MIT等机构开发的新深度学习模型模拟分子碎裂过程，帮助反推未知物结构。测试中，未知分子进入前10预测的准确率最高达92%，优于现有方法，案例包括抑郁症生物标志物和农药在水中的新降解产物。",
+   "tags": [
+    "深度学习",
+    "质谱",
+    "结构鉴定"
+   ],
+   "field": "分析化学",
+   "title_en": "A better way to identify unknown molecules",
+   "source": "MIT News 化学",
+   "kind": "news",
+   "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "doi": null,
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
+   "authors": "Adam Zewe | MIT News",
+   "id": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+  },
+  {
+   "title_zh": "小行星贝努上首次检出磷酸酯",
+   "blurb": "对小行星贝努（Bennu）样本的化学分析发现了磷酸酯类化合物。这类含磷有机分子在太空岩石上被检出，为理解生命相关元素的太空化学提供了线索。",
+   "tags": [
+    "小行星",
+    "磷酸酯",
+    "天体化学"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "First detection of phosphoesters on an asteroid",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/biological-chemistry/origins-of-life/bennu-asteroid-phosphoesters-origins-life/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/NEWS--First-detection-of-phosphoesters-on-ancient-asteroid-hints-at-how-life-began---706357:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Tosin Thompson, special to C&EN",
+   "id": "https://cen.acs.org/biological-chemistry/origins-of-life/bennu-asteroid-phosphoesters-origins-life/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "冷知识：氦在宇宙排第二",
+  "text": "氦是宇宙中第二丰富的元素，仅次于氢，约占宇宙普通物质质量的24%。但它在地球大气中含量极低，约百万分之五点二，因为氦太轻，容易逃逸到太空。"
+ },
+ "stats": {
+  "fetched": 1815,
+  "candidates": 90
+ },
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T18:12:45+08:00"
+}
