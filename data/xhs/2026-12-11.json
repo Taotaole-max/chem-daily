@@ -1,0 +1,101 @@
+{
+ "title": "车顶发电？钙钛矿叠层上车了",
+ "cover_title": "钙钛矿叠层要上车顶了",
+ "cover_lines": [
+  "钙钛矿搭硅，车顶能发电",
+  "水一搅和，催化剂自己长",
+  "自由基聚合终于排整齐"
+ ],
+ "body": "今天这几条，从车顶到烧杯都有点意思。\n\n1️⃣ 钙钛矿/硅叠层组件用位置选择性分子富集策略稳住了宽带隙钙钛矿，还符合车载光伏的标准要求（Nature）。以后车顶顺便发电补点续航，不是做梦。\n\n2️⃣ CO2加氢制甲醇时发现，水会把铜锌催化剂表面的锌变成可移动的Zn3(OH)3基元，形成Zn3(OH)3–Cu界面当活性位点（Nature）。催化剂活性中心长啥样，总算看清一步。\n\n3️⃣ 自由基聚合用酰胺卟啉负载的钴配合物，靠氢键实现间规选择性，多种甲基丙烯酸酯和简单丙烯酸酯都能用（Nature Chemistry）。还能顺手把PMMA升级回收，靠立构规整度调性能。\n\n4️⃣ 阿秒尺度上测了水、乙醇和水溶液中电子回碰的能量依赖时间，把高次谐波光谱学变成探测液体电子过程的阿秒分辨工具（Nature）。液相超快电子动力学多了个直接看的窗口。\n\n5️⃣ 磁场加速电解水一直有争议，研究指出薄膜样品里磁阻效应可能主导了测到的电化学响应（Nature Materials）。也就是说读数里混进了别的物理效应，磁场加速可能是个误会。\n\n你最近在做什么方向，有没有被哪条戳中？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "钙钛矿",
+  "催化",
+  "高分子",
+  "电化学",
+  "光谱"
+ ],
+ "id": "2026-12-11",
+ "kind": "daily",
+ "date": "2026-12-11",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月11日 周五",
+   "title": "钙钛矿叠层要上车顶了",
+   "lines": [
+    "钙钛矿搭硅，车顶能发电",
+    "水一搅和，催化剂自己长",
+    "自由基聚合终于排整齐"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11307-8/MediaObjects/41586_2026_11307_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02295-3/MediaObjects/41557_2026_2295_Figa_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "钙钛矿搭硅，给车顶装个太阳能",
+   "text": "用位置选择性分子富集策略稳住宽带隙钙钛矿，做出钙钛矿/硅叠层组件，并符合车载光伏的标准要求。意思是以后车顶可能顺便发电，作为辅助能源给电动车补点续航。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "催化",
+   "title": "水一搅和，锌铜界面自己长出来",
+   "text": "研究CO2加氢制甲醇时发现，反应体系里的水会把铜锌催化剂表面的锌变成可移动的Zn3(OH)3基元，形成Zn3(OH)3–Cu界面作为活性位点。催化剂活性中心长什么样，终于看清了一步。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11307-8/MediaObjects/41586_2026_11307_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "自由基聚合终于能排整齐了",
+   "text": "用酰胺卟啉负载的钴配合物做自由基聚合，靠氢键作用实现间规选择性，多种甲基丙烯酸酯和简单丙烯酸酯都能用。还能顺手把PMMA升级回收，靠立构规整度调材料性能。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Stereoselective radical polymerization mediated by organocobalt complexes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02295-3/MediaObjects/41557_2026_2295_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "阿秒尺度的电子回碰，在液体里拍到了",
+   "text": "在阿秒时间尺度上测量水、乙醇和水溶液中电子回碰的能量依赖时间，把高次谐波光谱学变成探测液体电子过程的阿秒分辨工具。液相里的超快电子动力学，多了个直接看的窗口。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Attosecond interferometry of electron recollision in solutions",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "磁场加速电解水，可能是个误会",
+   "text": "外加磁场能加速析氧、改善电解水，但原因一直有争议。研究指出在薄膜样品里，磁阻效应可能主导了测到的电化学响应，也就是说读数里混进了别的物理效应。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Understanding the role of magnetoresistance in electrocatalysis",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02820-2/MediaObjects/41563_2026_2820_Fig1_HTML.png"
+  }
+ ]
+}

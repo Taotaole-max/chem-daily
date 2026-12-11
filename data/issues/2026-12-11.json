@@ -1,0 +1,195 @@
+{
+ "lead": "今天的化学日报：从太阳照到车顶，到CO2拆塑料，再到电子在液体里打台球。",
+ "items": [
+  {
+   "title_zh": "钙钛矿搭硅，给车顶装个太阳能",
+   "blurb": "用位置选择性分子富集策略稳住宽带隙钙钛矿，做出钙钛矿/硅叠层组件，并符合车载光伏的标准要求。意思是以后车顶可能顺便发电，作为辅助能源给电动车补点续航。",
+   "tags": [
+    "钙钛矿",
+    "叠层电池",
+    "车载光伏"
+   ],
+   "field": "材料化学",
+   "title_en": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11296-8",
+   "doi": "10.1038/s41586-026-11296-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png",
+   "authors": "Zhoucheng Xu, Xiang Liu, Zhewei Zhang, Kaitao Liang, Yao Li, Yinheng Ren, Zheyu Li, Jie Xu, Shanyue Hou, Hao Tian, Xinru Xu, Han Yang, Haiyang Zhao, Jianfeng Hua, Tie Guo, Dongsheng Ren, Yu Chen, Guan",
+   "id": "10.1038/s41586-026-11296-8"
+  },
+  {
+   "title_zh": "水一搅和，锌铜界面自己长出来",
+   "blurb": "研究CO2加氢制甲醇时发现，反应体系里的水会把铜锌催化剂表面的锌变成可移动的Zn3(OH)3基元，形成Zn3(OH)3–Cu界面作为活性位点。催化剂活性中心长什么样，终于看清了一步。",
+   "tags": [
+    "CO2加氢",
+    "甲醇",
+    "催化剂界面"
+   ],
+   "field": "催化",
+   "title_en": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11307-8",
+   "doi": "10.1038/s41586-026-11307-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11307-8/MediaObjects/41586_2026_11307_Fig1_HTML.png",
+   "authors": "Yunjian Ling, Wenjie Liao, Jun Cai, Weipeng Shao, Jiayu Lv, Xiangxue Luo, Ruochen Liu, Yihui Ren, Yuxi Huang, Shui Lin, Xiaofan Yu, Tao Zhang, Hui Zhang, Xinhe Bao, Zhi Liu, José A. Rodriguez, Ping Li",
+   "id": "10.1038/s41586-026-11307-8"
+  },
+  {
+   "title_zh": "拿CO2当燃料，把塑料拆回单体",
+   "blurb": "针对动态聚二硫化物，用CO2作化学燃料推动解聚平衡，不需要额外溶剂和催化剂就能自发回收。CO2驱动的主链氨甲酰化打乱超分子网络，抬高自由能，把塑料拆回原料，闭环回收。",
+   "tags": [
+    "塑料回收",
+    "CO2利用",
+    "动态聚合物"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "CO2-driven chemical recycling of dynamic polymers",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+   "doi": "10.1126/science.aef3421",
+   "image": null,
+   "authors": "Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang",
+   "id": "10.1126/science.aef3421"
+  },
+  {
+   "title_zh": "自由基聚合终于能排整齐了",
+   "blurb": "用酰胺卟啉负载的钴配合物做自由基聚合，靠氢键作用实现间规选择性，多种甲基丙烯酸酯和简单丙烯酸酯都能用。还能顺手把PMMA升级回收，靠立构规整度调材料性能。",
+   "tags": [
+    "自由基聚合",
+    "立构选择性",
+    "高分子"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Stereoselective radical polymerization mediated by organocobalt complexes",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02295-3",
+   "doi": "10.1038/s41557-026-02295-3",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02295-3/MediaObjects/41557_2026_2295_Figa_HTML.png",
+   "authors": "Xiaonan Li, Jiayuan Li, Duo-Sheng Wang, X. Peter Zhang, Jia Niu",
+   "id": "10.1038/s41557-026-02295-3"
+  },
+  {
+   "title_zh": "McMurry反应第一次做出手性",
+   "blurb": "McMurry反应是羰基脱氧偶联造烯烃的老牌方法，但催化不对称版本一直没人做出来。这次用Cp*Mo催化剂和手性salen-Mo催化剂，对1,3-二羰基化合物做去对称化偶联，拿到含手性季碳的烯酮产物。",
+   "tags": [
+    "钼催化",
+    "不对称合成",
+    "McMurry反应"
+   ],
+   "field": "有机合成",
+   "title_en": "Molybdenum-Catalyzed Enantioselective McMurry Deoxygenative Coupling of Carbonyl Compounds",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c23039",
+   "doi": "10.1021/jacs.6c23039",
+   "image": null,
+   "authors": "Li-Ya Cao, Yi-Zhe Yu, Lu-Fan Zhang, Chun-Xiang Zhuo",
+   "id": "10.1021/jacs.6c23039"
+  },
+  {
+   "title_zh": "阿秒尺度的电子回碰，在液体里拍到了",
+   "blurb": "在阿秒时间尺度上测量水、乙醇和水溶液中电子回碰的能量依赖时间，把高次谐波光谱学变成探测液体电子过程的阿秒分辨工具。液相里的超快电子动力学，多了个直接看的窗口。",
+   "tags": [
+    "阿秒",
+    "高次谐波",
+    "液相光谱"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Attosecond interferometry of electron recollision in solutions",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11387-6",
+   "doi": "10.1038/s41586-026-11387-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11387-6/MediaObjects/41586_2026_11387_Fig1_HTML.png",
+   "authors": "Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld, Hans Jakob Wörner",
+   "id": "10.1038/s41586-026-11387-6"
+  },
+  {
+   "title_zh": "磁场加速电解水，可能是个误会",
+   "blurb": "外加磁场能加速析氧、改善电解水，但原因一直有争议。研究指出在薄膜样品里，磁阻效应可能主导了测到的电化学响应，也就是说读数里混进了别的物理效应。",
+   "tags": [
+    "磁阻",
+    "电催化",
+    "析氧"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Understanding the role of magnetoresistance in electrocatalysis",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02820-2",
+   "doi": "10.1038/s41563-026-02820-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02820-2/MediaObjects/41563_2026_2820_Fig1_HTML.png",
+   "authors": "Gilberto Teobaldi, Oscar Cespedes, Alexander J. Cowan",
+   "id": "10.1038/s41563-026-02820-2"
+  },
+  {
+   "title_zh": "给分子式和光谱，AI把3D结构拼回来",
+   "blurb": "提出SpecDiffMol框架，用条件扩散模型从分子式和多种光谱直接重建三维分子结构。目标是自动化结构解析，还能追踪动态构象变化，省去一部分手工解谱的活。",
+   "tags": [
+    "AI",
+    "结构解析",
+    "扩散模型"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model",
+   "source": "Nature Computational Science",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s43588-026-01087-6",
+   "doi": "10.1038/s43588-026-01087-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01087-6/MediaObjects/43588_2026_1087_Fig1_HTML.png",
+   "authors": "Wenjie Du, Xiaohan Qin, Yixi Shen, Ledu Wang, Chuangwei Liu, Song Wang, Jun Jiang, Yang Wang",
+   "id": "10.1038/s43588-026-01087-6"
+  },
+  {
+   "title_zh": "AI帮忙做碳碳偶联，一锅搞定",
+   "blurb": "Google和Molecule One用AI简化碳碳偶联反应，做成一锅法。按报道说法，这能让合成更容易自动化，并降低药物制造成本。",
+   "tags": [
+    "AI化学",
+    "碳碳偶联",
+    "自动化合成"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Google and Molecule One use AI to simplify carbon-carbon coupling",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": null,
+   "authors": "Sascha Brodsky, special to C&EN",
+   "id": "https://cen.acs.org/business/start-ups/google-ai-robotics-carbon-carbon-coupling-synthesis/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "氟糖探针，让藏起来的肿瘤现形",
+   "blurb": "用单个氟糖探针配合MRI，同时显示肿瘤细胞里的两条糖代谢通路。思路是把代谢差异变成磁共振信号，帮那些不容易被发现的肿瘤露个脸。",
+   "tags": [
+    "氟糖",
+    "MRI",
+    "肿瘤成像"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Fluorosugar uncovers hidden cancers with MRI",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/biological-chemistry/cancer/Fluorosugar-uncovers-hidden-cancers-MRI/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--Sugar-tracer-lights-up-previously-invisible-cancers---705155:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Louisa Dalton, special to C&EN",
+   "id": "https://cen.acs.org/biological-chemistry/cancer/Fluorosugar-uncovers-hidden-cancers-MRI/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "钻石其实就是纯碳",
+  "text": "钻石和铅笔芯里的石墨都是碳单质，差别只在原子排列方式。钻石是三维网状结构，石墨是层状结构，所以一个硬得能划玻璃，一个软得能写字。"
+ },
+ "stats": {
+  "fetched": 1916,
+  "candidates": 90
+ },
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T22:01:55+08:00"
+}
