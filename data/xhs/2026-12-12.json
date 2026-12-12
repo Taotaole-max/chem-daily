@@ -1,0 +1,101 @@
+{
+ "title": "叠层效率33.55% 钙钛矿又支棱了",
+ "cover_title": "33.55% 叠层电池新纪录",
+ "cover_lines": [
+  "氯代氮杂吲哚给钙钛矿查漏",
+  "硝酸盐电还原轻松拿捏羟胺",
+  "球磨机里掰手性 1小时搞定"
+ ],
+ "body": "今天这几条，从叠层电池纪录到球磨机里转手性，都挺能打。\n\n1️⃣ 宽禁带钙钛矿的缺陷和卤素迁移一直拖累叠层电池，这次用氯代7-氮杂吲哚异构体，让吡啶氮抓铅离子、氯补碘空位，协同钝化。最优的4C7A把钙钛矿/硅叠层认证效率推到33.55%，稳定性也涨了（Angewandte Chemie）。\n\n2️⃣ 电还原硝酸盐制羟胺，活性和选择性老打架。作者拿*NO结合能当描述符筛出CuBi2O4，重构后得到BiCu催化剂，法拉第效率97.22%±0.2%，部分电流密度106.24±5.7 mA cm−2，羟胺还能拿去合成肟（Angewandte Chemie）。\n\n3️⃣ 机械化学去消旋化以前只对聚集体结晶好使。这回用手性共形物和铜催化剂球磨，BINOL外消旋体1–3小时就能转成任一对应异构体，ee≥95%、产率≥94%，纯对映体也能翻个手（Angewandte Chemie）。\n\n4️⃣ 新提出的电荷感知势函数随体系线性缩放，能准确模拟电荷转移、相变和反应性固-电解质界面，对做大规模电池和催化模拟的人来说，精度和速度总算能兼顾（Nature Computational Science）。\n\n5️⃣ 靶向酰基蛋白质组学通常得靠昂贵肽库，这次用酰基-NHS化学建参考图谱，结合高度多重靶向蛋白质组学，实现无抗体、超低输入的赖氨酸乳酰化分析，单细胞和临床微量样本也能用（Nature Chemistry）。\n\n你们最近在做什么方向，有没有被哪条戳中？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "钙钛矿",
+  "电催化",
+  "有机合成",
+  "计算化学",
+  "蛋白质组学"
+ ],
+ "id": "2026-12-12",
+ "kind": "daily",
+ "date": "2026-12-12",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月12日 周六",
+   "title": "33.55% 叠层电池新纪录",
+   "lines": [
+    "氯代氮杂吲哚给钙钛矿查漏",
+    "硝酸盐电还原轻松拿捏羟胺",
+    "球磨机里掰手性 1小时搞定"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/d8be401c-6c1f-4049-bd26-a52c7460cb3e/anie76190-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/fc772a0a-0225-422a-80fa-856a85af3173/anie76175-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/714caa33-1a99-47ae-b077-53488d24255e/anie76090-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "氯代氮杂吲哚：给钙钛矿查漏补缺",
+   "text": "宽禁带钙钛矿的缺陷和卤素迁移拖累叠层电池。作者用氯代7-氮杂吲哚异构体，让吡啶氮抓Pb2+、氯补碘空位，协同钝化。最优4C7A使钙钛矿/硅叠层认证效率达33.55%，稳定性也提升。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Chlorinated 7‐Azaindole Isomer Engineering for Efficient Perovskite/Silicon Tandem Solar Cells",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d8be401c-6c1f-4049-bd26-a52c7460cb3e/anie76190-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "硝酸盐变羟胺：活性选择性两手抓",
+   "text": "电还原硝酸盐制羟胺面临活性与选择性的权衡。作者以*NO结合能为描述符筛选出CuBi2O4，重构为BiCu催化剂，法拉第效率达97.22%±0.2%，部分电流密度106.24±5.7 mA cm−2，羟胺可用于合成肟。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Overcoming the Activity–Selectivity Trade‐Off Enables Highly Efficient Nitrate‐to‐Hydroxylamine Electrosynthesis for Oxime Production",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/fc772a0a-0225-422a-80fa-856a85af3173/anie76175-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "球磨机里掰手性：BINOL想转就转",
+   "text": "机械化学去消旋化以前只适用于聚集体结晶。作者用手性共形物（fasoracetam或NBC）和铜催化剂球磨，让BINOL外消旋体在1–3小时内转化为任一对应异构体，ee≥95%、产率≥94%，还能把纯对映体翻个手。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Coformer‐Dictated Mechanochemical Enantioconvergence of BINOL",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/714caa33-1a99-47ae-b077-53488d24255e/anie76090-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "电荷感知势函数：大体系也能算",
+   "text": "新提出的电荷感知基础势函数随体系线性缩放，能准确模拟电荷转移、相变和反应性固-电解质界面。对需要大规模原子模拟的电池和催化研究来说，这是个兼顾精度和速度的新工具。",
+   "source": "Nature Computational Science",
+   "kind": "paper",
+   "title_en": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01074-x/MediaObjects/43588_2026_1074_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "不用抗体，也能扫乳酰化蛋白",
+   "text": "靶向酰基蛋白质组学通常依赖昂贵肽库。作者用酰基-NHS化学建参考图谱，结合高度多重靶向蛋白质组学，实现无抗体、超低输入的赖氨酸乳酰化及多种酰化修饰分析，能用于单细胞和临床微量样本。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02299-z/MediaObjects/41557_2026_2299_Figa_HTML.png"
+  }
+ ]
+}

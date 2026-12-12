@@ -1,0 +1,195 @@
+{
+ "lead": "钙钛矿今天霸屏，铁卟啉偷偷造乙酸，BINOL被球磨机掰正了。",
+ "items": [
+  {
+   "title_zh": "纯相钙钛矿：不加铯也能稳住",
+   "blurb": "传统靠掺铯或MA稳住α-FAPbI3，但纳米尺度A位阳离子不均一。作者用八氟萘通过阴离子-π作用调控结晶，长出无A位掺杂的纯相薄膜，未钝化电池效率>23%，85°C跑2400小时还剩97%。",
+   "tags": [
+    "钙钛矿",
+    "稳定性",
+    "光伏"
+   ],
+   "field": "材料化学",
+   "title_en": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+   "doi": "10.1126/science.aee1827",
+   "image": null,
+   "authors": "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Aus",
+   "id": "10.1126/science.aee1827"
+  },
+  {
+   "title_zh": "氯代氮杂吲哚：给钙钛矿查漏补缺",
+   "blurb": "宽禁带钙钛矿的缺陷和卤素迁移拖累叠层电池。作者用氯代7-氮杂吲哚异构体，让吡啶氮抓Pb2+、氯补碘空位，协同钝化。最优4C7A使钙钛矿/硅叠层认证效率达33.55%，稳定性也提升。",
+   "tags": [
+    "叠层电池",
+    "钝化",
+    "异构体"
+   ],
+   "field": "材料化学",
+   "title_en": "Chlorinated 7‐Azaindole Isomer Engineering for Efficient Perovskite/Silicon Tandem Solar Cells",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1683319?af=R",
+   "doi": "10.1002/anie.1683319",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d8be401c-6c1f-4049-bd26-a52c7460cb3e/anie76190-gra-0001-m.png",
+   "authors": "Dan Yang, \nShifeng Deng, \nJianwei Chen, \nZhuojia Lin, \nZhen Chang, \nJingwei Zhang, \nJun Yao, \nKun Li, \nShiqi Rong, \nQingshun Dong, \nLei Shi, \nWenzhen An, \nKai Wang, \nKeyou Yan",
+   "id": "10.1002/anie.1683319"
+  },
+  {
+   "title_zh": "硝酸盐变羟胺：活性选择性两手抓",
+   "blurb": "电还原硝酸盐制羟胺面临活性与选择性的权衡。作者以*NO结合能为描述符筛选出CuBi2O4，重构为BiCu催化剂，法拉第效率达97.22%±0.2%，部分电流密度106.24±5.7 mA cm−2，羟胺可用于合成肟。",
+   "tags": [
+    "电催化",
+    "硝酸盐还原",
+    "羟胺"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Overcoming the Activity–Selectivity Trade‐Off Enables Highly Efficient Nitrate‐to‐Hydroxylamine Electrosynthesis for Oxime Production",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2190580?af=R",
+   "doi": "10.1002/anie.2190580",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/fc772a0a-0225-422a-80fa-856a85af3173/anie76175-gra-0001-m.png",
+   "authors": "Sijia Liu, \nCongcong Cui, \nMingxin Guo, \nTobias Heil, \nYucheng Huang, \nLei Dai, \nJian Zhang, \nQing Qin",
+   "id": "10.1002/anie.2190580"
+  },
+  {
+   "title_zh": "MOF前驱体稳住铂团簇",
+   "blurb": "把铂预组织在金属有机框架（MOF）前驱体里，热解后得到高载量、抗烧结的铂团簇，部分嵌入二氧化铈。这种催化剂在质子交换膜电解水制氢中表现耐久，为稳定铂催化剂提供了网状控制思路。",
+   "tags": [
+    "铂催化剂",
+    "MOF",
+    "电解水"
+   ],
+   "field": "催化",
+   "title_en": "Building stable platinum catalysts through reticular control",
+   "source": "Nature Synthesis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44160-026-01235-w",
+   "doi": "10.1038/s44160-026-01235-w",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44160-026-01235-w/MediaObjects/44160_2026_1235_Fig1_HTML.png",
+   "authors": "Yizhen Chen, Sen Zhang",
+   "id": "10.1038/s44160-026-01235-w"
+  },
+  {
+   "title_zh": "铁卟啉会插羰：CO2直接变乙酸",
+   "blurb": "单金属铁卟啉通常只能结合一个CO2，难以形成C–C键。作者在第二配位圈引入双胍基，让铁卟啉先还原CO2到CO，再插入Fe–CH3键生成乙酰中间体，最终得到乙酸和乙酰胺，机理类似CO脱氢酶/乙酰辅酶A合成酶。",
+   "tags": [
+    "铁卟啉",
+    "CO2还原",
+    "C–C键"
+   ],
+   "field": "催化",
+   "title_en": "An Iron Porphyrin with a Biguanide Group in the 2nd Sphere Orchestrates C–C Bond Formation during the Reduction of both CO and CO2 via an Iron Porphyrin Acetyl Intermediate",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14079",
+   "doi": "10.1021/jacs.6c14079",
+   "image": null,
+   "authors": "Soumili Ghosh, Arnab Roy, Suman Patra, Nisha Maurya, Apurba Pal, Abhishek Dey",
+   "id": "10.1021/jacs.6c14079"
+  },
+  {
+   "title_zh": "球磨机里掰手性：BINOL想转就转",
+   "blurb": "机械化学去消旋化以前只适用于聚集体结晶。作者用手性共形物（fasoracetam或NBC）和铜催化剂球磨，让BINOL外消旋体在1–3小时内转化为任一对应异构体，ee≥95%、产率≥94%，还能把纯对映体翻个手。",
+   "tags": [
+    "机械化学",
+    "去消旋化",
+    "BINOL"
+   ],
+   "field": "有机合成",
+   "title_en": "Coformer‐Dictated Mechanochemical Enantioconvergence of BINOL",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.3857455?af=R",
+   "doi": "10.1002/anie.3857455",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/714caa33-1a99-47ae-b077-53488d24255e/anie76090-gra-0001-m.png",
+   "authors": "Leon Poljanić, \nYoussra Haddouch, \nKoen Robeyns, \nLucia Casali, \nFranziska Emmerling, \nTom Leyssens",
+   "id": "10.1002/anie.3857455"
+  },
+  {
+   "title_zh": "电荷感知势函数：大体系也能算",
+   "blurb": "新提出的电荷感知基础势函数随体系线性缩放，能准确模拟电荷转移、相变和反应性固-电解质界面。对需要大规模原子模拟的电池和催化研究来说，这是个兼顾精度和速度的新工具。",
+   "tags": [
+    "计算化学",
+    "势函数",
+    "界面"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+   "source": "Nature Computational Science",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s43588-026-01074-x",
+   "doi": "10.1038/s43588-026-01074-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01074-x/MediaObjects/43588_2026_1074_Fig1_HTML.png",
+   "authors": "Tsz Wai Ko, Runze Liu, Adesh Rohan Mishra, Zihan Yu, Ji Qi, Shyue Ping Ong",
+   "id": "10.1038/s43588-026-01074-x"
+  },
+  {
+   "title_zh": "不用抗体，也能扫乳酰化蛋白",
+   "blurb": "靶向酰基蛋白质组学通常依赖昂贵肽库。作者用酰基-NHS化学建参考图谱，结合高度多重靶向蛋白质组学，实现无抗体、超低输入的赖氨酸乳酰化及多种酰化修饰分析，能用于单细胞和临床微量样本。",
+   "tags": [
+    "蛋白质组学",
+    "乳酰化",
+    "化学生物学"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02299-z",
+   "doi": "10.1038/s41557-026-02299-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02299-z/MediaObjects/41557_2026_2299_Figa_HTML.png",
+   "authors": "Chang Shao, Zimeng He, Qi Yuan, Victor-George Giurcoiu, Xiangyu He, Xu Cao, Haoran Huang, Yuebo Zhang, Yueyang Zhang, Dexiang Wang, Qihe Jiang, Zizhang Guo, Haiping Hao, Mathias Wilhelm, Hui Ye",
+   "id": "10.1038/s41557-026-02299-z"
+  },
+  {
+   "title_zh": "塑料靠原子 chaos 挡热",
+   "blurb": "研究者通过扰乱原子级振动来减慢塑料中的热传递，做出阻燃材料，同时不牺牲力学性能。潜在应用包括航天服和节能建筑隔热，具体机制和性能数据还得等论文。",
+   "tags": [
+    "高分子",
+    "隔热",
+    "阻燃"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "New plastic uses atomic chaos to block heat without sacrificing strength",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/thdbt.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
+  },
+  {
+   "title_zh": "印度加入电池回收原料争夺战",
+   "blurb": "印度近期禁止黑粉出口，想推动本国生产电池化学品，减少对进口关键矿物的依赖。这是全球电池回收供应链竞争的一部分，对做湿法冶金和回收工艺的人是个风向标。",
+   "tags": [
+    "电池回收",
+    "黑粉",
+    "供应链"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "India joins global race to secure battery recycling feedstock",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/policy/india-black-mass-battery-recycling-critical-minerals/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--India-joins-global-race-to-secure-battery-recycling-feedstock---699046:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Anirban Mukhopadhyay, special to C&EN",
+   "id": "https://cen.acs.org/policy/india-black-mass-battery-recycling-critical-minerals/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "苯的发现靠做梦？",
+  "text": "凯库勒曾回忆说，自己在炉火前打盹时梦见蛇咬住尾巴，从而想到苯的环状结构。这故事真实性有争议，但苯是平面正六边形、六个碳等价，却是教科书级事实。"
+ },
+ "stats": {
+  "fetched": 1824,
+  "candidates": 90
+ },
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T22:00:09+08:00"
+}
