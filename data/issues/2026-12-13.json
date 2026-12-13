@@ -1,0 +1,195 @@
+{
+ "lead": "今日份化学：光子芯片、AI 自驱实验室，还有给湖面贴降温面膜。",
+ "items": [
+  {
+   "title_zh": "硅和氮化硅搭伙，量子光路缩到芯片上",
+   "blurb": "把半导体材料和氮化硅（silicon nitride）拼在一起，能同时做出亮堂的量子光源、高效波长转换和几乎不损耗的光探测。三样东西共用一套制造平台，紧凑型量子光子技术有戏了。",
+   "tags": [
+    "量子光子学",
+    "集成光子学",
+    "材料集成"
+   ],
+   "field": "材料化学",
+   "title_en": "Quantum-photonic circuits made at chip size by combining materials",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-03933-z",
+   "doi": "10.1038/d41586-026-03933-z",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03933-z/d41586-026-03933-z_54072738.jpg",
+   "authors": "",
+   "id": "10.1038/d41586-026-03933-z"
+  },
+  {
+   "title_zh": "AI 带机器人自己跑 CO2 电还原实验",
+   "blurb": "这篇 Perspective 聊的是用自驱动实验室（SDL）来加速二氧化碳电还原（CO2R）研究，提出了针对 CO2R 的 SDL 开发指南和一个智能体发现流程。简单说，就是让机器自己设计、跑样、分析，人负责想大问题。",
+   "tags": [
+    "自驱动实验室",
+    "CO2电还原",
+    "AI化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Accelerating CO 2 electrocatalysis research through a human–AI–automation framework",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00484-y",
+   "doi": "10.1038/s44286-026-00484-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00484-y/MediaObjects/44286_2026_484_Figa_HTML.png",
+   "authors": "Roham Dorakhan, Amin Morteza Najarian, Hyeon Seok Lee, Jiheon Kim, Yang Bai, Xiaodong Li, Shaffiq Jaffer, Brandon R. Sutherland, Kedar Hippalgaonkar, Kostya S. Novoselov, Edward H. Sargent, Ali Shayes",
+   "id": "10.1038/s44286-026-00484-y"
+  },
+  {
+   "title_zh": "把铜蛋白用二硫键拴住，看扩散限速催化",
+   "blurb": "用极简设计做了两个二硫键连接的二聚铜蛋白，组氨酸富集基序的位置相对二硫键一变，界面铜中心的配位几何和构象张力跟着变，其中一个设计实现了扩散限速的催化。",
+   "tags": [
+    "蛋白质设计",
+    "铜蛋白",
+    "氧化还原催化"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11414-6",
+   "doi": "10.1038/s41586-026-11414-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11414-6/MediaObjects/41586_2026_11414_Fig1_HTML.png",
+   "authors": "Wonseok Lee, Dongjoon Im, Ryan A. Herold, David C. Grills, Dmitry E. Polyansky, Paul H. Oyala, Jeonguk Park, Seok-Hoon Lee, Jihyun Jang, Sangsu Bae, William A. Goddard III, Tae Su Choi, F. Akif Tezcan",
+   "id": "10.1038/s41586-026-11414-6"
+  },
+  {
+   "title_zh": "给湖面盖张辐射降温膜，蒸发少九成",
+   "blurb": "超疏水辐射降温盖（SRCC）能被动给水面降温，不像传统浮盖那样吸热。91% 覆盖率下实验抑制蒸发 93.1%，九湖模拟显示降温 4.87 °C，每年多出 10.78 km³ 淡水。",
+   "tags": [
+    "辐射制冷",
+    "蒸发抑制",
+    "水资源"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Radiative Cooling Floating Covers Cool Lakes and Suppress Evaporation",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75404?af=R",
+   "doi": "10.1002/adma.75404",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a7e036f1-d8ec-46f8-aef8-a3f502711dac/adma75404-gra-0001-m.png",
+   "authors": "Hafiz M. Asfahan, \nSiyuan Jia, \nSyeda Mishal Zahra, \nZhenyuan Xu, \nJia Zhu, \nWanlin Guo, \nXiuqiang Li",
+   "id": "10.1002/adma.75404"
+  },
+  {
+   "title_zh": "铱光催化靠铑帮忙，用氢气当还原剂",
+   "blurb": "fac-Ir(ppy)3 的光致电子转移化学，用 H2 当末端电子和质子源来驱动。铑配合物 [RhI(py)4][BArF24] 负责活化氢气，生成酸性 RhIII 氢化物，把 Ir 循环起来，芳基酮还原后二聚成频哪醇产物。",
+   "tags": [
+    "光氧化还原",
+    "氢气活化",
+    "双金属催化"
+   ],
+   "field": "催化",
+   "title_en": "An Iridium Photoredox Cycle Fueled by a Rhodium H2–Splitting Cycle",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c16934",
+   "doi": "10.1021/jacs.6c16934",
+   "image": null,
+   "authors": "Alexander I. Alabugin, Jonas C. Peters",
+   "id": "10.1021/jacs.6c16934"
+  },
+  {
+   "title_zh": "一维 COF 里塞铜，硝酸根变氨效率 92%",
+   "blurb": "TU-24 把菲咯啉口袋、乙炔桥和芘核编进一维共价有机框架（COF），后修饰引入铜。在 −0.7 V vs RHE 下氨法拉第效率 92.0%，−0.8 V 下面积产率 1.71 mg h⁻¹ cm⁻²，亚硝酸盐积累有限。",
+   "tags": [
+    "共价有机框架",
+    "电催化",
+    "硝酸根还原"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Cooperative Electronic Programming by Phenanthroline Pockets, Ethynyl Bridges, and Pyrene Cores in a One-Dimensional Covalent Organic Framework for Chemoselective Nitrate-to-Ammonia Electrosynthesis",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17905",
+   "doi": "10.1021/jacs.6c17905",
+   "image": null,
+   "authors": "Tsukasa Irie, Sourav Ghosh, Riki Nakatani, Hayato Orui, Chaoqi Chen, Saranya Sasikumar",
+   "id": "10.1021/jacs.6c17905"
+  },
+  {
+   "title_zh": "氢键网络调一调，钙钛矿电池效率 26.91%",
+   "blurb": "用 FASCN 氢键调控策略调节钙钛矿前驱体成核，让无定形中间体更受青睐。冠军 p–i–n 器件效率做到 26.91%，11.4 cm² 微型模组效率 23.53%。",
+   "tags": [
+    "钙钛矿太阳能电池",
+    "氢键调控",
+    "结晶"
+   ],
+   "field": "材料化学",
+   "title_en": "A flexible hydrogen-bonding network enables amorphous-mediated crystallization for efficient and stable perovskite solar cells",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee07128g",
+   "doi": "10.1039/d6ee07128g",
+   "image": null,
+   "authors": "Jiajia Du, Yilin Chang, Zhibin Yu, Le Liu, Cheng Tang, Yunxin Zhang",
+   "id": "10.1039/d6ee07128g"
+  },
+  {
+   "title_zh": "生命起源又添新证据，蛋白质可能先来",
+   "blurb": "一个世纪以来人们一直在猜生命怎么起源。一项由包括石溪大学 Ken Dill 在内的团队完成的研究，用实验室实验支持“蛋白质优先”的解释，可能为这个老问题提供新线索。",
+   "tags": [
+    "生命起源",
+    "蛋白质",
+    "化学生物学"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "What were the true origins of life on Earth? Lab experiment backs a protein-first explanation",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-true-life-earth-lab-protein.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-were-the-true-ori.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-true-life-earth-lab-protein.html"
+  },
+  {
+   "title_zh": "钴铁搭档，一锅法做出四个手性异构体",
+   "blurb": "用地球储量丰富的钴/铁双催化体系，对共轭烯酮做不对称一锅顺序加氢，拿到带 1,3-非相邻手性中心的醇，最高 96% 产率、>20:1 dr、>99% ee。调一调配对的手性催化剂，四个立体异构体都能分别合成。",
+   "tags": [
+    "不对称催化",
+    "地球丰产金属",
+    "立体发散合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Earth-Abundant Co/Fe Dual Catalysis Enables Stereodivergent Asymmetric One-Pot Sequential Hydrogenation of Conjugated Enones",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c22021",
+   "doi": "10.1021/jacs.6c22021",
+   "image": null,
+   "authors": "Pin-Ke Yu, Hai-Yang Liu, Zuo-Fei Wang, Xiu-Qin Dong, Chun-Jiang Wang",
+   "id": "10.1021/jacs.6c22021"
+  },
+  {
+   "title_zh": "两面神凝胶，让锌电池里的水各司其职",
+   "blurb": "水在电池里有两副面孔：正极喜欢它，负极怕它。韩国研究者一步做出两面“Janus”水凝胶，一面亲水一面疏水，把水留在该在的地方，帮锌电池延寿。",
+   "tags": [
+    "锌电池",
+    "水凝胶",
+    "电解质工程"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/water-in-batteries-ton.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "液氧是淡蓝色的",
+  "text": "氧气常温下无色，但冷却到 −183 °C 变成液体后是淡蓝色。这颜色来自氧分子中电子跃迁对红光的吸收，量不大但肉眼能看出来。"
+ },
+ "stats": {
+  "fetched": 1766,
+  "candidates": 90
+ },
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T20:08:07+08:00"
+}

@@ -1,0 +1,100 @@
+{
+ "title": "湖面盖膜省下九成蒸发🌊",
+ "cover_title": "湖面盖张膜，蒸发少九成",
+ "cover_lines": [
+  "九湖模拟降温4.87度",
+  "硅和氮化硅拼上芯片",
+  "蛋白质可能比核酸先来"
+ ],
+ "body": "昨天组会老板问“你这实验有啥用”，我当场卡壳。今天这几条倒是把“有用”写在脸上了。\n\n1️⃣ 给湖面盖一张超疏水辐射降温膜，被动降温还不像传统浮盖那样吸热。91%覆盖率下实验抑制蒸发93.1%，九湖模拟降温4.87 °C，每年多出10.78 km³淡水（Advanced Materials）。这要是真能铺，西北的湖有救了。\n\n2️⃣ 硅和氮化硅拼一起，能同时做出亮堂的量子光源、高效波长转换和几乎不损耗的光探测，三样共用一套制造平台（Nature）。量子光子学往芯片上缩，材料人又能蹭一波。\n\n3️⃣ 一维共价有机框架里塞铜，硝酸根变氨。−0.7 V vs RHE下氨法拉第效率92.0%，−0.8 V下面积产率1.71 mg h⁻¹ cm⁻²，亚硝酸盐积累有限（JACS）。电催化产氨这条赛道越来越挤了。\n\n你们最近在做什么方向，有没有被老板问过“这有啥用”？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "电催化",
+  "量子材料",
+  "生命起源",
+  "锌电池"
+ ],
+ "id": "2026-12-13",
+ "kind": "daily",
+ "date": "2026-12-13",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月13日 周日",
+   "title": "湖面盖张膜，蒸发少九成",
+   "lines": [
+    "九湖模拟降温4.87度",
+    "硅和氮化硅拼上芯片",
+    "蛋白质可能比核酸先来"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/a7e036f1-d8ec-46f8-aef8-a3f502711dac/adma75404-gra-0001-m.png",
+    "https://media.nature.com/lw1200/magazine-assets/d41586-026-03933-z/d41586-026-03933-z_54072738.jpg",
+    "https://scx1.b-cdn.net/csz/news/tmb/2026/what-were-the-true-ori.jpg"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "给湖面盖张辐射降温膜，蒸发少九成",
+   "text": "超疏水辐射降温盖（SRCC）能被动给水面降温，不像传统浮盖那样吸热。91% 覆盖率下实验抑制蒸发 93.1%，九湖模拟显示降温 4.87 °C，每年多出 10.78 km³ 淡水。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Radiative Cooling Floating Covers Cool Lakes and Suppress Evaporation",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a7e036f1-d8ec-46f8-aef8-a3f502711dac/adma75404-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "硅和氮化硅搭伙，量子光路缩到芯片上",
+   "text": "把半导体材料和氮化硅（silicon nitride）拼在一起，能同时做出亮堂的量子光源、高效波长转换和几乎不损耗的光探测。三样东西共用一套制造平台，紧凑型量子光子技术有戏了。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Quantum-photonic circuits made at chip size by combining materials",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03933-z/d41586-026-03933-z_54072738.jpg"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "生命起源又添新证据，蛋白质可能先来",
+   "text": "一个世纪以来人们一直在猜生命怎么起源。一项由包括石溪大学 Ken Dill 在内的团队完成的研究，用实验室实验支持“蛋白质优先”的解释，可能为这个老问题提供新线索。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "What were the true origins of life on Earth? Lab experiment backs a protein-first explanation",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-were-the-true-ori.jpg"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "两面神凝胶，让锌电池里的水各司其职",
+   "text": "水在电池里有两副面孔：正极喜欢它，负极怕它。韩国研究者一步做出两面“Janus”水凝胶，一面亲水一面疏水，把水留在该在的地方，帮锌电池延寿。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/water-in-batteries-ton.jpg"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "一维 COF 里塞铜，硝酸根变氨效率 92%",
+   "text": "TU-24 把菲咯啉口袋、乙炔桥和芘核编进一维共价有机框架（COF），后修饰引入铜。在 −0.7 V vs RHE 下氨法拉第效率 92.0%，−0.8 V 下面积产率 1.71 mg h⁻¹ cm⁻²，亚硝酸盐积累有限。",
+   "source": "JACS",
+   "kind": "paper",
+   "title_en": "Cooperative Electronic Programming by Phenanthroline Pockets, Ethynyl Bridges, and Pyrene Cores in a One-Dimensional Covalent Organic Framework for Chemoselective Nitrate-to-Ammonia Electrosynthesis",
+   "image": ""
+  }
+ ]
+}
