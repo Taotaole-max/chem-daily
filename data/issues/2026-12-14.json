@@ -1,0 +1,195 @@
+{
+ "lead": "今天从废塑料到海水制氨，化学人把边角料都盘活了。",
+ "items": [
+  {
+   "title_zh": "废PET一锅端：塑料变酸又产氢",
+   "blurb": "把PET塑料解聚、电渗析和电催化串成一条流程，直接产出高纯度对苯二甲酸、乙醇酸和氢气，还少产生化学废料。早期技术经济与生命周期分析显示能耗更低，算是给塑料回收找了一条更像样的路。",
+   "tags": [
+    "塑料回收",
+    "电催化",
+    "绿色化学"
+   ],
+   "field": "化学工程",
+   "title_en": "An integrated reaction–separation process for converting poly(ethylene terephthalate) waste into chemicals and fuels",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00481-1",
+   "doi": "10.1038/s44286-026-00481-1",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00481-1/MediaObjects/44286_2026_481_Figa_HTML.png",
+   "authors": "Hui Luo, Dingchang Yang, Helen Tyrrell, Rukayya Ibrahim Muazu, Enrico W. Manfredi-Haylock, Zhongmin Chen, Alain Y. Li, Julian Black, Ifan E. L. Stephens, Nilay Shah, Qilei Song, Maria-Magdalena Titiri",
+   "id": "10.1038/s44286-026-00481-1"
+  },
+  {
+   "title_zh": "氯在氧化铝上可能不是加酸",
+   "blurb": "教科书常说氯掺杂氯化γ-氧化铝是靠增强表面酸性来催化的。这篇工作提出另一种解释：氯的作用是借表面电荷重排形成的瞬态偶极，去稳定带电过渡态。老观点被挑战，催化机理又多了一层。",
+   "tags": [
+    "多相催化",
+    "表面化学",
+    "机理"
+   ],
+   "field": "催化",
+   "title_en": "Transient surface dipole stabilizes transition states in acid-catalysed naphtha-type reforming on chlorinated γ-alumina",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01651-3",
+   "doi": "10.1038/s41929-026-01651-3",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01651-3/MediaObjects/41929_2026_1651_Figa_HTML.png",
+   "authors": "Quy P. Nguyen, Ismaeel I. Alalq, Laura A. Gomez, Nabihan B. Abdul Rahman, Zaheer Masood, Bo Hu, Clark A. Miller, Lance L. Lobban, Daniel E. Resasco, Steven P. Crossley, Bin Wang",
+   "id": "10.1038/s41929-026-01651-3"
+  },
+  {
+   "title_zh": "海水里的硝酸盐直接变氨",
+   "blurb": "用FePSe3纳米片做电催化剂，在真实海水里把硝酸盐还原成氨，产率37.8 mg h⁻¹ mg cat⁻¹，稳定运行超过600小时。海水里做电催化本来杂质多、易中毒，这个稳定性挺能打。",
+   "tags": [
+    "电催化",
+    "海水制氨",
+    "能源"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Electroreduction of ocean nitrate to ammonia",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee05510a",
+   "doi": "10.1039/d6ee05510a",
+   "image": null,
+   "authors": "Zhijie Li, Tong Bao, Chaoqi Zhang, Yamin Xi, Yingying Zou, Yunying Wang",
+   "id": "10.1039/d6ee05510a"
+  },
+  {
+   "title_zh": "笼子当酶用，把反应网络掰回来",
+   "blurb": "手性光敏金属有机笼在可见光下催化吡喃酮与肉桂酸酯的[4+2]光环加成，产率最高98%、ee最高98%、dr>20:1。它靠主客体识别抓走杂乱的二聚体，把反应网络编辑成单一产物，选择性还和热环加成相反。",
+   "tags": [
+    "超分子催化",
+    "光化学",
+    "不对称合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21012",
+   "doi": "10.1021/jacs.6c21012",
+   "image": null,
+   "authors": "Yongxian Huang, Hengrui Zhou, Yu-Lin Lu, Yunqiang Li, Daping Jin, Yaping Wang",
+   "id": "10.1021/jacs.6c21012"
+  },
+  {
+   "title_zh": "镍催化给季碳做骨架编辑",
+   "blurb": "镍催化的dyotropic重排能选择性切断惰性C–C键，把无环全碳季碳中心重新排布，芳基或酮羰基发生1,2-迁移。条件温和、化学和区域选择性好，还能克级放大，做到GlyT1抑制剂前体和维拉帕米类似物。",
+   "tags": [
+    "有机合成",
+    "镍催化",
+    "骨架编辑"
+   ],
+   "field": "有机合成",
+   "title_en": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20965",
+   "doi": "10.1021/jacs.6c20965",
+   "image": null,
+   "authors": "Anzi Lu, Yu Xin, Nengzhong Wang, Yuanyuan Ping, Wangqing Kong",
+   "id": "10.1021/jacs.6c20965"
+  },
+  {
+   "title_zh": "COF二极管阵列，盐差发电提速",
+   "blurb": "把两种COF做成取向二极管阵列，不对称结构挡住离子回流、降低界面自由能损耗，Na+选择性0.99，渗透速率比生物通道高一个数量级。50倍盐度差下输出功率密度达573.85 W m⁻²，还能带动电子器件。",
+   "tags": [
+    "共价有机框架",
+    "离子传输",
+    "渗透能"
+   ],
+   "field": "材料化学",
+   "title_en": "Ultrafast Ion Transport in Oriented Covalent‐Organic Framework Diode Arrays for Sustainable Osmotic Power Generation",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8272423?af=R",
+   "doi": "10.1002/anie.8272423",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/6b83e83c-b907-47be-81af-658a6444ec09/anie75845-gra-0001-m.png",
+   "authors": "Yaoxu He, \nHaoyang Ling, \nZidi Yan, \nQingrui Meng, \nJingyi Li, \nDunjie Fang, \nJinjie He, \nWenxiong Shi, \nTeng Zhou, \nWeiwen Xin, \nXiang‐Yu Kong, \nLei Jiang, \nLiping Wen",
+   "id": "10.1002/anie.8272423"
+  },
+  {
+   "title_zh": "给钙钛矿晶粒套个弹性笼子",
+   "blurb": "在钙钛矿上下界面各加一层超薄SEBS-MA弹性体，顶部约束、底部锚定、中间缓冲应力，把断裂能从2.6提到11.1 J m⁻²。柔性器件效率超过25.5%，弯折5万次后仍保持九成以上初始效率。",
+   "tags": [
+    "钙钛矿",
+    "柔性器件",
+    "弹性体"
+   ],
+   "field": "材料化学",
+   "title_en": "Locking Grains in Place: A Symmetric Elastomeric Caging Strategy for Mechanically Robust Flexible Perovskite Solar Cells",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76128?af=R",
+   "doi": "10.1002/adma.76128",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/cf58177a-f3cb-45aa-bf16-cc294dc87638/adma76128-gra-0001-m.png",
+   "authors": "Pengbo Zhong, \nTianqi Niu, \nXin Chen, \nZheng Zhang, \nCheng Ma, \nYongchao Tu, \nXuan Ji, \nLei Liu, \nPei Zhou, \nYanrong Li, \nChenchen Zhang, \nSiyi Yang, \nJianxi Yao, \nKui Zhao",
+   "id": "10.1002/adma.76128"
+  },
+  {
+   "title_zh": "超分子材料里攒出离子云",
+   "blurb": "超分子纳米结构周围会形成致密的离子云，相当于稳定的离子缓冲库，能促进小鼠和人神经元的神经突快速分支与功能发育。材料化学和神经生物学这次搭上了线。",
+   "tags": [
+    "超分子材料",
+    "神经科学",
+    "离子缓冲"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02812-2",
+   "doi": "10.1038/s41563-026-02812-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02812-2/MediaObjects/41563_2026_2812_Fig1_HTML.png",
+   "authors": "Zois Syrgiannis, Matías A. Alvarez-Saavedra, Nicholas Α. Sather, Ivan R. Sasselli, Zaida Álvarez, Salvatore Incontro, Radoslav Z. Pavlović, Cara S. Smith, Oscar A. Carballo-Molina, Felipe Jiménez-Ánge",
+   "id": "10.1038/s41563-026-02812-2"
+  },
+  {
+   "title_zh": "第一次看清液体里电子的头几步",
+   "blurb": "国际团队找到了在水和其他液体中追踪电子运动的方法，时间尺度只有几纳秒的十亿分之一。化学和生物过程往往从电子动起来开始，这等于给了我们看开头几帧的慢放镜头。",
+   "tags": [
+    "超快光谱",
+    "电子动力学",
+    "物理化学"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Scientists capture the first moments of electron motion in liquids",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
+  },
+  {
+   "title_zh": "PFAS可能摸到甲状腺的开关",
+   "blurb": "C&EN报道，体内的“永久化学品”PFAS能结合甲状腺细胞，早期研究把这类暴露与甲状腺癌联系起来。机制还没完全钉死，但值得盯着。",
+   "tags": [
+    "PFAS",
+    "环境健康",
+    "甲状腺"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "How PFAS could disrupt the thyroid",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/policy/global-health/pfos-thyroid-disorders-hormones-t3-t4-cancer/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Feature--How-PFAS-might-be-exacerbating-thyroid-disorders---641801:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Sanket Jain, special to C&EN",
+   "id": "https://cen.acs.org/policy/global-health/pfos-thyroid-disorders-hormones-t3-t4-cancer/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "水能同时成酸和碱",
+  "text": "水是两性物质：一分子水可以从另一分子水那里抢质子，生成H3O+和OH-，这叫水的自偶电离。25℃时纯水中两者浓度都约10⁻⁷ mol/L，所以中性水的pH是7。"
+ },
+ "stats": {
+  "fetched": 1952,
+  "candidates": 90
+ },
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T20:59:23+08:00"
+}

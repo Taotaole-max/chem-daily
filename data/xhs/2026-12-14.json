@@ -1,0 +1,102 @@
+{
+ "title": "废塑料变酸产氢，钙钛矿抗弯5万次",
+ "cover_title": "废PET一锅端：塑料变酸又产氢",
+ "cover_lines": [
+  "废PET一锅变酸又产氢",
+  "钙钛矿套弹性笼抗弯5万次",
+  "超分子材料攒出离子云"
+ ],
+ "body": "今天这几条，从废塑料到钙钛矿，再到液体里的电子，都挺有看头。\n\n1️⃣ 废PET塑料一锅端：把解聚、电渗析和电催化串成一条流程，直接产出高纯度对苯二甲酸、乙醇酸和氢气，还少产生化学废料。早期技术经济与生命周期分析显示能耗更低，算是给塑料回收找了条更像样的路。（Nature Chemical Engineering）\n\n2️⃣ 钙钛矿晶粒套上弹性笼子：上下界面各加一层超薄SEBS-MA弹性体，顶部约束、底部锚定、中间缓冲应力，断裂能从2.6提到11.1 J m⁻²。柔性器件效率超过25.5%，弯折5万次后仍保持九成以上初始效率。（Advanced Materials）\n\n3️⃣ 超分子材料里攒出离子云：超分子纳米结构周围会形成致密的离子云，相当于稳定的离子缓冲库，能促进小鼠和人神经元的神经突快速分支与功能发育。材料化学和神经生物学这次搭上了线。（Nature Materials）\n\n4️⃣ 氯在氧化铝上可能不是加酸：教科书常说氯掺杂氯化γ-氧化铝是靠增强表面酸性来催化的，这篇工作提出另一种解释：氯的作用是借表面电荷重排形成的瞬态偶极，去稳定带电过渡态。老观点被挑战，催化机理又多了一层。（Nature Catalysis）\n\n你最近在做什么方向？评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "塑料回收",
+  "钙钛矿",
+  "超分子",
+  "物理化学",
+  "催化",
+  "文献分享"
+ ],
+ "id": "2026-12-14",
+ "kind": "daily",
+ "date": "2026-12-14",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月14日 周一",
+   "title": "废PET一锅端：塑料变酸又产氢",
+   "lines": [
+    "废PET一锅变酸又产氢",
+    "钙钛矿套弹性笼抗弯5万次",
+    "超分子材料攒出离子云"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00481-1/MediaObjects/44286_2026_481_Figa_HTML.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/cf58177a-f3cb-45aa-bf16-cc294dc87638/adma76128-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02812-2/MediaObjects/41563_2026_2812_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "化学工程",
+   "title": "废PET一锅端：塑料变酸又产氢",
+   "text": "把PET塑料解聚、电渗析和电催化串成一条流程，直接产出高纯度对苯二甲酸、乙醇酸和氢气，还少产生化学废料。早期技术经济与生命周期分析显示能耗更低，算是给塑料回收找了一条更像样的路。",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "title_en": "An integrated reaction–separation process for converting poly(ethylene terephthalate) waste into chemicals and fuels",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00481-1/MediaObjects/44286_2026_481_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "给钙钛矿晶粒套个弹性笼子",
+   "text": "在钙钛矿上下界面各加一层超薄SEBS-MA弹性体，顶部约束、底部锚定、中间缓冲应力，把断裂能从2.6提到11.1 J m⁻²。柔性器件效率超过25.5%，弯折5万次后仍保持九成以上初始效率。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Locking Grains in Place: A Symmetric Elastomeric Caging Strategy for Mechanically Robust Flexible Perovskite Solar Cells",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/cf58177a-f3cb-45aa-bf16-cc294dc87638/adma76128-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "超分子材料里攒出离子云",
+   "text": "超分子纳米结构周围会形成致密的离子云，相当于稳定的离子缓冲库，能促进小鼠和人神经元的神经突快速分支与功能发育。材料化学和神经生物学这次搭上了线。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02812-2/MediaObjects/41563_2026_2812_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "第一次看清液体里电子的头几步",
+   "text": "国际团队找到了在水和其他液体中追踪电子运动的方法，时间尺度只有几纳秒的十亿分之一。化学和生物过程往往从电子动起来开始，这等于给了我们看开头几帧的慢放镜头。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Scientists capture the first moments of electron motion in liquids",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "催化",
+   "title": "氯在氧化铝上可能不是加酸",
+   "text": "教科书常说氯掺杂氯化γ-氧化铝是靠增强表面酸性来催化的。这篇工作提出另一种解释：氯的作用是借表面电荷重排形成的瞬态偶极，去稳定带电过渡态。老观点被挑战，催化机理又多了一层。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "Transient surface dipole stabilizes transition states in acid-catalysed naphtha-type reforming on chlorinated γ-alumina",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01651-3/MediaObjects/41929_2026_1651_Figa_HTML.png"
+  }
+ ]
+}
