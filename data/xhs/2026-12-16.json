@@ -1,0 +1,100 @@
+{
+ "title": "固态电池正极塞到92%，啥操作？🔋",
+ "cover_title": "固态电池正极活性物92%",
+ "cover_lines": [
+  "三种颗粒搭配干活不累",
+  "钙钛矿一层分子双功能",
+  "三硫酸被关进晶体里"
+ ],
+ "body": "固态电池正极想多塞活性材料，离子却容易堵车，这题怎么破？\n\n1️⃣ 研究者用数字孪生和颗粒堆积模拟，发现瓶颈在颗粒排布，于是设计了三峰颗粒堆积结构，做出活性物质占92 wt%的正极，同时保持连续的离子传输通道。离子不堵车，容量自然就上来了。（Nature Energy）\n\n2️⃣ 钙钛矿电池的自组装单分子层（SAM）常顾此失彼：堆积有序但界面接触弱。研究者把PEAI类片段共价接到吲哚并咔唑骨架上，得到双功能分子PAI-InCz，倒置器件效率达27.21%（认证稳态26.46%），85°C下1000小时后仍保持92.9%初始性能。一层分子，两件事都办了。（Advanced Materials）\n\n3️⃣ 三硫酸H2S3O10是迄今最长的多硫酸，一直很难稳定。研究者把它嵌在两个Te[S2O7]2单元之间，得到共晶H2S3O10·2Te[S2O7]2，靠氢键和硫属键稳住，并用量子化学计算分析了键合参数。这是首次解析比H2S2O7更长的多硫酸结构，相当于把不稳定的分子关进晶体里。（Angewandte Chemie）\n\n4️⃣ 磷化铌纳米线越细反而越导电，和铜线越细越难导电的局限相反。研究者发现这可能为更小、更强、更省电的计算机芯片打开新路子。细线导电变好，芯片还能再缩。（ScienceDaily 化学）\n\n你最近在做什么方向，评论区聊聊？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "固态电池",
+  "钙钛矿",
+  "催化",
+  "回收"
+ ],
+ "id": "2026-12-16",
+ "kind": "daily",
+ "date": "2026-12-16",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月16日 周三",
+   "title": "固态电池正极活性物92%",
+   "lines": [
+    "三种颗粒搭配干活不累",
+    "钙钛矿一层分子双功能",
+    "三硫酸被关进晶体里"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02169-5/MediaObjects/41560_2026_2169_Fig1_HTML.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/7c5a7368-8e10-4531-ad35-35ad1f6be8b5/adma76117-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/5ebb6fd4-ff6b-4c3b-be78-b0618ef32da1/anie75881-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "固态电池正极：三种颗粒搭配干活不累",
+   "text": "固态电池正极想塞更多活性材料，离子却容易堵车。研究者用数字孪生和颗粒堆积模拟发现瓶颈在颗粒排布，于是设计了三峰颗粒堆积结构，做出活性物质占92 wt%的正极，同时保持连续的离子传输通道。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02169-5/MediaObjects/41560_2026_2169_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "钙钛矿电池：一层分子搞定堆积和界面",
+   "text": "钙钛矿太阳能电池的自组装单分子层（SAM）常顾此失彼：堆积有序但界面接触弱。研究者把PEAI类片段共价接到吲哚并咔唑骨架上，得到双功能分子PAI-InCz，倒置器件效率达27.21%（认证稳态26.46%），85°C下1000小时后仍保持92.9%初始性能。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Integrated Molecular Design of Self‐Assembled Monolayer for Simultaneous Molecular Packing and Interfacial Engineering in High‐Efficiency Perovskite Photovoltaic",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/7c5a7368-8e10-4531-ad35-35ad1f6be8b5/adma76117-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "无机与配位",
+   "title": "三硫酸H2S3O10，被“关”进晶体里了",
+   "text": "三硫酸H2S3O10是迄今最长的多硫酸，一直很难稳定。研究者把它嵌在两个Te[S2O7]2单元之间，得到共晶H2S3O10·2Te[S2O7]2，靠氢键和硫属键稳住，并用量子化学计算分析了键合参数。这是首次解析比H2S2O7更长的多硫酸结构。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "The Polysulfuric Super Acid H2S3O10, Co‐Crystallized as a Te[S2O7]2 Adduct",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/5ebb6fd4-ff6b-4c3b-be78-b0618ef32da1/anie75881-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "材料化学",
+   "title": "磷化铌纳米线：越细越导电？",
+   "text": "斯坦福研究者发现磷化铌（niobium phosphide）做成细线后导电性反而变好，和铜线越细越难导电的局限相反。这可能为更小、更强、更省电的计算机芯片打开新路子。",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "title_en": "Tiny wires that outperform copper could revolutionize computer chips",
+   "image": "https://www.sciencedaily.com/images/1920/nanoscale-wires-conduct-electricity.webp"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "旧PET瓶回收，顺带产氢气",
+   "text": "帝国理工和萨里大学合作开发了一个集成工艺，把饮料瓶、食品包装和纺织品里常见的PET塑料转化成可用于制造新塑料的高价值化学品，同时产出清洁氢气。旧瓶子进去，化学品和氢气出来。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Old bottles, new plastic: PET recycling also yields hydrogen",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-plastic-waste-4.jpg"
+  }
+ ]
+}

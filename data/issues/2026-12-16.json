@@ -1,0 +1,195 @@
+{
+ "lead": "今天聊点硬核的：电池、塑料、芯片，还有酸界隐藏大佬。",
+ "items": [
+  {
+   "title_zh": "固态电池正极：三种颗粒搭配干活不累",
+   "blurb": "固态电池正极想塞更多活性材料，离子却容易堵车。研究者用数字孪生和颗粒堆积模拟发现瓶颈在颗粒排布，于是设计了三峰颗粒堆积结构，做出活性物质占92 wt%的正极，同时保持连续的离子传输通道。",
+   "tags": [
+    "固态电池",
+    "正极材料",
+    "颗粒堆积"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02169-5",
+   "doi": "10.1038/s41560-026-02169-5",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02169-5/MediaObjects/41560_2026_2169_Fig1_HTML.png",
+   "authors": "",
+   "id": "10.1038/s41560-026-02169-5"
+  },
+  {
+   "title_zh": "钙钛矿电池：一层分子搞定堆积和界面",
+   "blurb": "钙钛矿太阳能电池的自组装单分子层（SAM）常顾此失彼：堆积有序但界面接触弱。研究者把PEAI类片段共价接到吲哚并咔唑骨架上，得到双功能分子PAI-InCz，倒置器件效率达27.21%（认证稳态26.46%），85°C下1000小时后仍保持92.9%初始性能。",
+   "tags": [
+    "钙钛矿电池",
+    "自组装单分子层",
+    "界面工程"
+   ],
+   "field": "材料化学",
+   "title_en": "Integrated Molecular Design of Self‐Assembled Monolayer for Simultaneous Molecular Packing and Interfacial Engineering in High‐Efficiency Perovskite Photovoltaic",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76117?af=R",
+   "doi": "10.1002/adma.76117",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/7c5a7368-8e10-4531-ad35-35ad1f6be8b5/adma76117-gra-0001-m.png",
+   "authors": "Qingping Zhao, \nChengyun Wang, \nJike Ding, \nShilin Wu, \nXueping Zong, \nYinan Gu, \nXinhui Lu, \nZongyuan Yang, \nZhe Wang, \nMao Liang, \nZhihui Wang, \nCong Chen, \nYe Xu, \nSong Xue",
+   "id": "10.1002/adma.76117"
+  },
+  {
+   "title_zh": "铜表面CO覆盖度，终于能直接测了",
+   "blurb": "铜催化CO2/CO电还原里，表面*CO覆盖度是关键参数，但电化学条件下直接测一直很难。研究者用图案化Cu–Pt电极阵列结合表面增强红外吸收光谱（SEIRAS），测得−1.0 V vs SHE下覆盖度约0.1单层，为“双位点模型”提供了实验支持。",
+   "tags": [
+    "电催化",
+    "CO2还原",
+    "原位光谱"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Experimental Determination of Absolute *CO Coverages on Cu under Electrochemical Conditions",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19436",
+   "doi": "10.1021/jacs.6c19436",
+   "image": null,
+   "authors": "Zebang Yin, Xuanpeng Min, Jin Wang, Xiaoxia Chang, Bingjun Xu",
+   "id": "10.1021/jacs.6c19436"
+  },
+  {
+   "title_zh": "机器学习找到配位设计的“门控开关”",
+   "blurb": "单原子催化剂常被静态描述符限制，忽略动态面外位移。研究者通过可解释机器学习提出d10闭壳层配位门控判据，筛选了9702个候选位点而无需穷举量子计算，并据此合成不对称Zn–N2C2位点，在硝酸盐电还原中实现99.3%氨法拉第效率，零间隙电解槽中1000 mA cm–2稳定运行312小时。",
+   "tags": [
+    "机器学习",
+    "单原子催化",
+    "配位化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Machine Learning Uncovers a Ligand-Field Gate for Coordination Design",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18957",
+   "doi": "10.1021/jacs.6c18957",
+   "image": null,
+   "authors": "Yi Guan, Yuxuan Xue, Xianbin Meng, Runze Zheng, Xuehai Tan, Xuesong Xie",
+   "id": "10.1021/jacs.6c18957"
+  },
+  {
+   "title_zh": "聚乙烯变丙烷：碳氢池催化来指路",
+   "blurb": "聚乙烯C–C键长得太像，剪开容易得到一锅乱炖。研究者把通常用于C1增长的碳氢池催化反过来用，用Cu/HZSM-5双功能催化剂和甲酸原位产氢，在300°C、不外加氢气下实现高密度聚乙烯99%转化、约70%丙烷收率，还能循环使用。",
+   "tags": [
+    "塑料升级回收",
+    "碳氢池催化",
+    "多相催化"
+   ],
+   "field": "催化",
+   "title_en": "Hydrocarbon Pool Catalysis Directs the Selective Catalytic Upcycling of Polyethylene to Propane",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17793",
+   "doi": "10.1021/jacs.6c17793",
+   "image": null,
+   "authors": "Yiyang Li, Roland C. Turnell-Ritson, Haokun Wang, Emma L. Southall, Dermot O’Hare",
+   "id": "10.1021/jacs.6c17793"
+  },
+  {
+   "title_zh": "细菌触发脂肽组装，给免疫留个记忆",
+   "blurb": "病原体触发一种脂肽重新组织胞外DNA，形成耐用的支架结构，既能清除耐药细菌，又能训练先天免疫系统对抗后续感染。简单说，就是让身体记住这次入侵，下次反应更快。",
+   "tags": [
+    "化学生物学",
+    "脂肽",
+    "免疫记忆"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Bacteria trigger lipopeptide assembly for immune memory",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02831-z",
+   "doi": "10.1038/s41563-026-02831-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02831-z/MediaObjects/41563_2026_2831_Fig1_HTML.png",
+   "authors": "Yueming Wu, Runhui Liu",
+   "id": "10.1038/s41563-026-02831-z"
+  },
+  {
+   "title_zh": "三硫酸H2S3O10，被“关”进晶体里了",
+   "blurb": "三硫酸H2S3O10是迄今最长的多硫酸，一直很难稳定。研究者把它嵌在两个Te[S2O7]2单元之间，得到共晶H2S3O10·2Te[S2O7]2，靠氢键和硫属键稳住，并用量子化学计算分析了键合参数。这是首次解析比H2S2O7更长的多硫酸结构。",
+   "tags": [
+    "超强酸",
+    "多硫酸",
+    "晶体结构"
+   ],
+   "field": "无机与配位",
+   "title_en": "The Polysulfuric Super Acid H2S3O10, Co‐Crystallized as a Te[S2O7]2 Adduct",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8801594?af=R",
+   "doi": "10.1002/anie.8801594",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/5ebb6fd4-ff6b-4c3b-be78-b0618ef32da1/anie75881-gra-0001-m.png",
+   "authors": "Jan Langwald, \nJenna Hendrix, \nThorsten Klüner, \nMathias S. Wickleder",
+   "id": "10.1002/anie.8801594"
+  },
+  {
+   "title_zh": "糖的硫代酰化：催化剂手性决定位置",
+   "blurb": "把Lewis碱催化的羰基活化思路搬到硫羰基上不容易，因为C=S电子性质差别大。研究者用手性异硫脲有机催化，实现糖的催化剂对映体控制区域选择性硫代酰化，得到硫代碳酸酯中间体，DFT揭示C2/C3-OH选择性差异来自非共价相互作用，部分衍生物对植物病原菌有抗菌活性。",
+   "tags": [
+    "有机催化",
+    "糖化学",
+    "区域选择性"
+   ],
+   "field": "有机合成",
+   "title_en": "Catalyst Enantiomer-Controlled Regioselective Thiocarbonylation of Saccharides by Isothiourea Organocatalysis",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14282",
+   "doi": "10.1021/jacs.6c14282",
+   "image": null,
+   "authors": "Yaoluo Hu, Junyuan Hu, Da-Ying Shao, Hongyan Long, Dayou Lu, Xingxing Wu",
+   "id": "10.1021/jacs.6c14282"
+  },
+  {
+   "title_zh": "磷化铌纳米线：越细越导电？",
+   "blurb": "斯坦福研究者发现磷化铌（niobium phosphide）做成细线后导电性反而变好，和铜线越细越难导电的局限相反。这可能为更小、更强、更省电的计算机芯片打开新路子。",
+   "tags": [
+    "纳米线",
+    "芯片互连",
+    "材料化学"
+   ],
+   "field": "材料化学",
+   "title_en": "Tiny wires that outperform copper could revolutionize computer chips",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/nanoscale-wires-conduct-electricity.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+  },
+  {
+   "title_zh": "旧PET瓶回收，顺带产氢气",
+   "blurb": "帝国理工和萨里大学合作开发了一个集成工艺，把饮料瓶、食品包装和纺织品里常见的PET塑料转化成可用于制造新塑料的高价值化学品，同时产出清洁氢气。旧瓶子进去，化学品和氢气出来。",
+   "tags": [
+    "塑料回收",
+    "绿色化学",
+    "制氢"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Old bottles, new plastic: PET recycling also yields hydrogen",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-plastic-waste-4.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水能灭火也能助燃？",
+  "text": "水通常用来灭火，但在特定条件下也能助燃：把水蒸气通过炽热的炭，会发生反应生成一氧化碳和氢气，这就是水煤气。所以水不是绝对安全的灭火剂，活泼金属着火时就不能用水。"
+ },
+ "stats": {
+  "fetched": 2212,
+  "candidates": 90
+ },
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:47:45+08:00"
+}
