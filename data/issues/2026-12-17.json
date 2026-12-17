@@ -1,0 +1,195 @@
+{
+ "lead": "今天看点：高压超导又刷记录，教科书概念可能翻车。",
+ "items": [
+  {
+   "title_zh": "高压下的镧钪氢，超导突破270K",
+   "blurb": "研究人员在195–268 GPa的高压下，发现六方结构的LaSc2H24具有超导性，临界温度超过270 K。这是氢-rich化合物中记录到的高临界温度，而且测量结果可重复，给室温超导的探索又添了一把火。",
+   "tags": [
+    "高压超导",
+    "氢化物",
+    "材料化学"
+   ],
+   "field": "材料化学",
+   "title_en": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11438-y",
+   "doi": "10.1038/s41586-026-11438-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png",
+   "authors": "Yinggang Song, Chuanheng Ma, Hongbo Wang, Mi Zhou, Yongshuang Yang, Yanpeng Qi, Weizheng Cao, Shourui Li, Hanyu Liu, Guangtao Liu, Yanming Ma",
+   "id": "10.1038/s41586-026-11438-y"
+  },
+  {
+   "title_zh": "零半径标记酶，给蛋白拍高清自拍",
+   "blurb": "计算设计的混杂连接酶FlexID，能在活细胞里对天然蛋白进行零半径邻近标记。它可搭配多种探针，实现高分辨率的相互作用组和细胞器蛋白质组图谱，用于靶点识别和互作筛选。",
+   "tags": [
+    "邻近标记",
+    "蛋白质组",
+    "化学生物学"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Computational design of a zero-radius proximity labelling enzyme",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11398-3",
+   "doi": "10.1038/s41586-026-11398-3",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig1_HTML.png",
+   "authors": "Shizhong A. Dai, Peter E. Cavanagh, Albert Qiang, Qixiang Geng, Zijuan Zhang, Brendan G. Dwyer, Maribel Anguiano, Chang Lin, Andrew G. Xue, Zhaoyang Li, Tsutomu Matsui, Khanh Nguyen, Namrata D. Udeshi",
+   "id": "10.1038/s41586-026-11398-3"
+  },
+  {
+   "title_zh": "氮氧铵催化，拆对称造手性内酰胺",
+   "blurb": "手性氮杂环是药物里的常客。现在，廉价易得的内消旋或前手性氮杂环，可以通过氮氧铵催化的氧化去对称化，规模化成对映体富集的内酰胺，为制药砌块提供了一条实用路线。",
+   "tags": [
+    "去对称化",
+    "手性合成",
+    "有机合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02305-4",
+   "doi": "10.1038/s41557-026-02305-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02305-4/MediaObjects/41557_2026_2305_Fig1_HTML.png",
+   "authors": "Nicolas G.-Simonian, Géraldine Masson",
+   "id": "10.1038/s41557-026-02305-4"
+  },
+  {
+   "title_zh": "球磨一小时，酰胺室温偶联",
+   "blurb": "第一个催化球磨的酰胺键合成方案来了。有机硼催化下，羧酸和胺在室温、少量溶剂中一小时内就能偶联成酰胺，不用化学计量的缩合剂、高温、碱或金属催化剂，还能放大到克级。",
+   "tags": [
+    "球磨化学",
+    "酰胺偶联",
+    "有机硼催化"
+   ],
+   "field": "有机合成",
+   "title_en": "Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8546960?af=R",
+   "doi": "10.1002/anie.8546960",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/b89423ff-e31a-4b68-bb0d-e19bbe29c5d1/anie76234-gra-0001-m.png",
+   "authors": "Asahi Nagao, \nKoji Kubota, \nHajime Ito",
+   "id": "10.1002/anie.8546960"
+  },
+  {
+   "title_zh": "羧酸变硫盐，烷基化难题有解",
+   "blurb": "烷基噻蒽鎓盐能解决棘手的烷基化反应，但一直不好制备。新方法从丰富的羧酸出发，通过自由基脱羧噻蒽化，得到结构多样的烷基噻蒽鎓盐，并演示了模块化的O-、N-和C-烷基化反应。",
+   "tags": [
+    "脱羧反应",
+    "烷基化",
+    "有机合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Access to alkylthianthrenium salts for challenging O -, N - and C - alkylation",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02323-2",
+   "doi": "10.1038/s41557-026-02323-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02323-2/MediaObjects/41557_2026_2323_Figa_HTML.png",
+   "authors": "Yuanhao Xie, Yazhinimuthu C M, Tobias Ritter",
+   "id": "10.1038/s41557-026-02323-2"
+  },
+  {
+   "title_zh": "电子亲和差，预测超导的新尺子",
+   "blurb": "一个可解释的高斯过程模型发现，相邻原子的电子亲和能差是解释超导转变温度的关键描述符。模型预测并实验验证了超导体PtPb3Bi，还复现了无限层镍酸盐Nd0.8Sr0.2NiO2的超导转变温度范围。",
+   "tags": [
+    "超导材料",
+    "机器学习",
+    "计算化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb 3 Bi",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02819-9",
+   "doi": "10.1038/s41563-026-02819-9",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png",
+   "authors": "Omri Lesser, Yanjun Liu, Natalie Maus, Aaditya Panigrahi, Krishnanand Mallayya, Albert Gong, Anmol Kabra, Scott B. Lee, Sudipta Chatterjee, Amira Merino, Kilian Q. Weinberger, Leslie M. Schoop, Jacob ",
+   "id": "10.1038/s41563-026-02819-9"
+  },
+  {
+   "title_zh": "不解全局方程，机器学习给原子分电荷",
+   "blurb": "新的机器学习势函数无需解全局方程组就能给材料中的原子分配电荷。它高效处理电荷依赖的相互作用，能模拟熔盐和电池界面这类电荷重分布会显著影响结构与反应性的体系。",
+   "tags": [
+    "机器学习势",
+    "电荷分配",
+    "计算化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Learning charges without a global solver",
+   "source": "Nature Computational Science",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s43588-026-01083-w",
+   "doi": "10.1038/s43588-026-01083-w",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01083-w/MediaObjects/43588_2026_1083_Fig1_HTML.png",
+   "authors": "Shenzhen Xu, Kuang Yu, Wen Yan, Sheng Gong",
+   "id": "10.1038/s43588-026-01083-w"
+  },
+  {
+   "title_zh": "铜离子加一个电子，水中也能当催化剂",
+   "blurb": "DGIST团队把一种对水敏感的金属有机框架（MOF）变成了可重复使用的固体催化剂。关键在于给铜离子加一个电子，让它即使在水参与的反应中也保持稳定。",
+   "tags": [
+    "金属有机框架",
+    "固体催化剂",
+    "水稳定"
+   ],
+   "field": "催化",
+   "title_en": "Adding just one electron to copper ions creates a versatile catalyst that remains stable even in water",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-just-one-electr.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html"
+  },
+  {
+   "title_zh": "百年诱导效应，可能得改改讲义",
+   "blurb": "澳大利亚和英国团队用现代计算机模拟发现，教科书里讲了近一个世纪的诱导效应，在重要情况下与现有证据不符。他们提出了一个更简单一致的解释，可能影响学生怎么学化学、科学家怎么理解反应。",
+   "tags": [
+    "诱导效应",
+    "理论化学",
+    "教科书"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/chemistry-textbooks-need-rewriting.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+  },
+  {
+   "title_zh": "城市垃圾变聚合物和生物乙醇",
+   "blurb": "一项集成工艺从城市固体废物中选择性分离聚合物，并把剩余的生物质部分转化为生物乙醇。溶剂回收和聚合物共混支持材料再利用，经济和环境分析指出了可行运行的条件，碳强度低于传统路线。",
+   "tags": [
+    "固废升级",
+    "生物乙醇",
+    "化学工程"
+   ],
+   "field": "化学工程",
+   "title_en": "Upcycling municipal solid waste to polymers and bioethanol",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00468-y",
+   "doi": "10.1038/s44286-026-00468-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00468-y/MediaObjects/44286_2026_468_Figa_HTML.png",
+   "authors": "Euncheol Ra, Yoel Cortés-Peña, David Rivera-Kohr, Lily Callen, Panzheng Zhou, Jiuling Yu, Charles Granger, Nepu Saha, Jordan Klinger, John Estela-García, Fei Long, Trey K. Sato, Morgan Davies, Harriso",
+   "id": "10.1038/s44286-026-00468-y"
+  }
+ ],
+ "fun_fact": {
+  "title": "水在4°C最重",
+  "text": "液态水在4°C时密度最大，低于这个温度反而变轻，所以冰能浮在水面上。这跟水分子的氢键网络有关，也是冬天湖面结冰后鱼还能在底下活的原因。"
+ },
+ "stats": {
+  "fetched": 2016,
+  "candidates": 90
+ },
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T13:00:10+08:00"
+}

@@ -1,0 +1,91 @@
+{
+ "title": "270K超导又来了，诱导效应要改讲义？",
+ "cover_title": "镧钪氢高压超导破270K",
+ "cover_lines": [
+  "镧钪氢在高压下超导破270K",
+  "百年诱导效应可能要改讲义",
+  "球磨一小时，室温做出酰胺键"
+ ],
+ "body": "今天这几条，从超导到教科书，都挺有看头。\n\n1️⃣ 高压下的镧钪氢：在195–268 GPa下，六方结构LaSc2H24呈现超导，临界温度超过270 K，是富氢化合物里记录到的高临界温度，测量结果还能重复，给室温超导又添一把火。（Nature）\n\n2️⃣ 百年诱导效应可能要改讲义：澳大利亚和英国团队用现代计算模拟发现，教科书讲近一个世纪的诱导效应，在重要情况下和现有证据对不上，他们给了个更简单一致的解释，可能影响学生怎么学、研究者怎么理解反应。（ScienceDaily 化学）\n\n3️⃣ 球磨一小时，室温做酰胺：第一个催化球磨的酰胺键合成方案，有机硼催化下羧酸和胺在室温、少量溶剂中一小时偶联，不用化学计量缩合剂、高温、碱或金属催化剂，还能放大到克级。（Angewandte Chemie）\n\n4️⃣ 零半径标记酶给蛋白拍高清自拍：计算设计的混杂连接酶FlexID，能在活细胞里对天然蛋白做零半径邻近标记，搭配多种探针得到高分辨率相互作用组和细胞器蛋白质组图谱，用于靶点识别和互作筛选。（Nature）\n\n5️⃣ 电子亲和差当预测超导的新尺子：一个可解释的高斯过程模型发现，相邻原子的电子亲和能差是解释超导转变温度的关键描述符，预测并实验验证了超导体PtPb3Bi，还复现了无限层镍酸盐Nd0.8Sr0.2NiO2的超导转变温度范围。（Nature Materials）\n\n你最近在做什么方向，有没有被哪条戳到？",
+ "tags": [],
+ "id": "2026-12-17",
+ "kind": "daily",
+ "date": "2026-12-17",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月17日 周四",
+   "title": "镧钪氢高压超导破270K",
+   "lines": [
+    "镧钪氢在高压下超导破270K",
+    "百年诱导效应可能要改讲义",
+    "球磨一小时，室温做出酰胺键"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png",
+    "https://www.sciencedaily.com/images/1920/chemistry-textbooks-need-rewriting.webp",
+    "https://onlinelibrary.wiley.com/cms/asset/b89423ff-e31a-4b68-bb0d-e19bbe29c5d1/anie76234-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "高压下的镧钪氢，超导突破270K",
+   "text": "研究人员在195–268 GPa的高压下，发现六方结构的LaSc2H24具有超导性，临界温度超过270 K。这是氢-rich化合物中记录到的高临界温度，而且测量结果可重复，给室温超导的探索又添了一把火。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "百年诱导效应，可能得改改讲义",
+   "text": "澳大利亚和英国团队用现代计算机模拟发现，教科书里讲了近一个世纪的诱导效应，在重要情况下与现有证据不符。他们提出了一个更简单一致的解释，可能影响学生怎么学化学、科学家怎么理解反应。",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "title_en": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+   "image": "https://www.sciencedaily.com/images/1920/chemistry-textbooks-need-rewriting.webp"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "球磨一小时，酰胺室温偶联",
+   "text": "第一个催化球磨的酰胺键合成方案来了。有机硼催化下，羧酸和胺在室温、少量溶剂中一小时内就能偶联成酰胺，不用化学计量的缩合剂、高温、碱或金属催化剂，还能放大到克级。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/b89423ff-e31a-4b68-bb0d-e19bbe29c5d1/anie76234-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "零半径标记酶，给蛋白拍高清自拍",
+   "text": "计算设计的混杂连接酶FlexID，能在活细胞里对天然蛋白进行零半径邻近标记。它可搭配多种探针，实现高分辨率的相互作用组和细胞器蛋白质组图谱，用于靶点识别和互作筛选。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Computational design of a zero-radius proximity labelling enzyme",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11398-3/MediaObjects/41586_2026_11398_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "电子亲和差，预测超导的新尺子",
+   "text": "一个可解释的高斯过程模型发现，相邻原子的电子亲和能差是解释超导转变温度的关键描述符。模型预测并实验验证了超导体PtPb3Bi，还复现了无限层镍酸盐Nd0.8Sr0.2NiO2的超导转变温度范围。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb 3 Bi",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png"
+  }
+ ]
+}
