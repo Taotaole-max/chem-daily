@@ -1,0 +1,195 @@
+{
+ "lead": "今天份的化学新闻：高压锅、氧化剂、还有能吃的电池，都挺上头。",
+ "items": [
+  {
+   "title_zh": "高压下的镧钪氢，270K还能超导？",
+   "blurb": "研究者用聚焦离子束技术，在240–260 GPa的超高压下合成并转移了镧钪氢化物，观察到接近室温的超导电性。这离“室温超导”的梦想又近了一小步，当然压力还是高得离谱。",
+   "tags": [
+    "高压超导",
+    "氢化物",
+    "聚焦离子束"
+   ],
+   "field": "无机与配位",
+   "title_en": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11367-w",
+   "doi": "10.1038/s41586-026-11367-w",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png",
+   "authors": "Feng Du, Chunyu Mark Guo, Vasily S. Minkov, Panpan Kong, Mohamed Mezouar, Björn Wehinger, Konstantin V. Glazyrin, Alexander P. Drozdov, Philip J. W. Moll",
+   "id": "10.1038/s41586-026-11367-w"
+  },
+  {
+   "title_zh": "胺类C–H键，手性催化剂直接“摘氢”",
+   "blurb": "用新型手性氧铵催化剂，通过氢负离子攫取直接实现环胺的不对称C–H活化，得到手性内酰胺。更猛的是，这个反应已经放大到多公斤级，用于药物中间体合成，实用性拉满。",
+   "tags": [
+    "不对称催化",
+    "C–H活化",
+    "药物合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Scalable enantioselective oxidation of aliphatic N -heterocycles via catalytic hydride abstraction",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02296-2",
+   "doi": "10.1038/s41557-026-02296-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02296-2/MediaObjects/41557_2026_2296_Figa_HTML.png",
+   "authors": "Nguyen Le, Javier Izquierdo-Ferrer, Flora Fan, Bartosz Górski, Russell Smith, Julia Masuda, Jonas Rein, Nicholas G. Cowper, Jonas K. Widness, Benoit Cardinal-David, Abigail G. Doyle, Eric A. Voight, S",
+   "id": "10.1038/s41557-026-02296-2"
+  },
+  {
+   "title_zh": "空气里的CO₂，直接变成硬塑料",
+   "blurb": "日本RIKEN的团队用两种化合物的室温混合物，从空气中捕获稀薄的CO₂并较快地转化为塑料，而且这种塑料在受到冲击时会变硬。几十年的目标终于有了突破。",
+   "tags": [
+    "CO₂利用",
+    "塑料",
+    "室温转化"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sustainable-plastics-m.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html"
+  },
+  {
+   "title_zh": "机器学习势函数，给钯催化反应算命",
+   "blurb": "一个可迁移的机器学习原子间势，能准确预测钯催化交叉偶联反应的络合物、能量和反应路径。这意味着以后筛选催化剂可以高通量地“算”出来，省时省力。",
+   "tags": [
+    "机器学习",
+    "钯催化",
+    "反应模拟"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+   "source": "Nature Computational Science",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s43588-026-01106-6",
+   "doi": "10.1038/s43588-026-01106-6",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43588-026-01106-6/MediaObjects/43588_2026_1106_Fig1_HTML.png",
+   "authors": "Dylan M. Anstine, Roman Zubatiuk, Liliana C. Gallegos, Robert S. Paton, Olaf Wiest, Benjamin Nebgen, Travis Jones, Gabe Gomes, Sergei Tretiak, Olexandr Isayev",
+   "id": "10.1038/s43588-026-01106-6"
+  },
+  {
+   "title_zh": "富勒烯围栏，给燃料电池催化剂续命",
+   "blurb": "用C70在铂钴催化剂表面搭起“富勒烯围栏”，既当电子缓冲又当几何盾牌，让燃料电池峰值功率密度冲到4.27 W cm⁻²，30k次循环后质量活性还剩99.1%，还做了20节电堆。",
+   "tags": [
+    "燃料电池",
+    "富勒烯",
+    "铂催化剂"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Fullerene Fence-Buffered and -Shielded Interfaces Enable Active and Durable Hydrogen Fuel Cells",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20307",
+   "doi": "10.1021/jacs.6c20307",
+   "image": null,
+   "authors": "Zhongliang Huang, Nannan Zhao, Yu Chen, Yunfei Li, Tingting Mao, Mingchuan Luo",
+   "id": "10.1021/jacs.6c20307"
+  },
+  {
+   "title_zh": "石墨烯和联苯撑，拼出非苯环纳米带",
+   "blurb": "通过表面合成，把石墨烯和联苯撑片段交替融合，得到宽度可调的新型杂化纳米带。宽度一变，电子和光学性质也跟着变，未来有望定制纳米器件。",
+   "tags": [
+    "纳米带",
+    "表面合成",
+    "碳材料"
+   ],
+   "field": "材料化学",
+   "title_en": "Hybrid Graphene‐Biphenylene Nanoribbons. A New Class of Non‐Benzenoid Carbon Nanomaterial",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76125?af=R",
+   "doi": "10.1002/adma.76125",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4d4e8c8e-c6b6-4ad6-874d-28bc220d1092/adma76125-gra-0001-m.png",
+   "authors": "Longfeng Huang, \nMartin Irizar, \nJoshua J. P. Thompson, \nWenchao Zhao, \nKnud Seufert, \nBartomeu Monserrat, \nJohannes V. Barth, \nAran Garcia‐Lekue, \nIgnacio Piquero‐Zulaica",
+   "id": "10.1002/adma.76125"
+  },
+  {
+   "title_zh": "细胞膜包脂质体，给发炎的肺送药",
+   "blurb": "把细胞膜包在脂质纳米粒外面，同时实现降解黏液、抗氧化和递送mRNA三种功能。在小鼠急性肺损伤模型里，能减轻炎症并提高存活率，针对的是急性呼吸窘迫综合征。",
+   "tags": [
+    "脂质纳米粒",
+    "mRNA递送",
+    "急性肺损伤"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02832-y",
+   "doi": "10.1038/s41563-026-02832-y",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02832-y/MediaObjects/41563_2026_2832_Fig1_HTML.png",
+   "authors": "Lin Bao, Rui Wang, Emily Lam, Luke J. Kubiatowicz, Jiayuan Alex Zhang, Runhe Zhang, Zhongyuan Guo, Yuchen Jiang, Nima Pourafzal, Ronnie H. Fang, Weiwei Gao, Liangfang Zhang",
+   "id": "10.1038/s41563-026-02832-y"
+  },
+  {
+   "title_zh": "微液滴界面，酚类污染物自己聚合净化",
+   "blurb": "光照下的微液滴气–水界面，酚类污染物会自发富集并发生界面聚合，不需要催化剂或氧化剂，净化速率比体相水高一到两个数量级。这提供了一种无催化、可持续的水自净化思路。",
+   "tags": [
+    "微液滴",
+    "界面聚合",
+    "水净化"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Microdroplets Drive Micropollutant Self-Purification via Catalyst-Free Interfacial Polymerization",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21633",
+   "doi": "10.1021/jacs.6c21633",
+   "image": null,
+   "authors": "Haoran Yu, Longgang Chu, Ruobing Wang, Zhaoyue Sun, Juan Gao, Davide Vione",
+   "id": "10.1021/jacs.6c21633"
+  },
+  {
+   "title_zh": "能吃的电池，给植入设备供电",
+   "blurb": "一种可食用的电池，每天吃一次就能为设备供电，之后在体内消失无痕。虽然目前信息有限，但听起来像是把“电池”和“食物”这两个词硬凑到一起的疯狂尝试。",
+   "tags": [
+    " edible battery",
+    "植入设备",
+    "可降解"
+   ],
+   "field": "分析化学",
+   "title_en": "Ready-to-eat battery noodles serve up power to implants",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/energy/energy-storage/battery-noodle-ingestible-biodegradable-power-implant/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--Battery-noodles---720201:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Prachi Patel",
+   "id": "https://cen.acs.org/energy/energy-storage/battery-noodle-ingestible-biodegradable-power-implant/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "串联CO₂加氢，邻近效应怎么算",
+   "blurb": "这项研究在分子、反应器和过程三个尺度上，量化了串联CO₂加氢中的位点邻近效应，揭示HCHO和CO中间体如何改变反应路径，以及多尺度传递如何影响速率和选择性，为催化剂设计提供定量指南。",
+   "tags": [
+    "CO₂加氢",
+    "串联催化",
+    "多尺度传递"
+   ],
+   "field": "化学工程",
+   "title_en": "Quantifying proximity effects in tandem CO 2 hydrogenation",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00469-x",
+   "doi": "10.1038/s44286-026-00469-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00469-x/MediaObjects/44286_2026_469_Figa_HTML.png",
+   "authors": "Fatima Mahnaz, Jasan Robey Mangalindan, Aojie Li, M. G. Toufik Ahmed, Ashfaq Iftakher, Jenna Vito, Navaporn Suphavilai, Andrew Iovine, Hae-Kwon Jeong, M. M. Faruque Hasan, Srinivas Rangarajan, Manish ",
+   "id": "10.1038/s44286-026-00469-x"
+  }
+ ],
+ "fun_fact": {
+  "title": "氦在绝对零度也不冻",
+  "text": "常压下，氦-4在绝对零度附近仍保持液态，需要加压到约25个大气压才会凝固。这是量子零点能太强、原子间作用力太弱的结果，也是唯一在常压下不会凝固的元素。"
+ },
+ "stats": {
+  "fetched": 2029,
+  "candidates": 90
+ },
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T12:24:18+08:00"
+}

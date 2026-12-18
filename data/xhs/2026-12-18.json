@@ -1,0 +1,102 @@
+{
+ "title": "270K超导又近一步？还有能吃的电池",
+ "cover_title": "270K超导还差一步",
+ "cover_lines": [
+  "镧钪氢高压下近室温超导",
+  "空气里的二氧化碳变硬塑料",
+  "手性催化摘氢放大到公斤级"
+ ],
+ "body": "今天的日报有点东西，从超导到能吃的电池，化学圈又在整活了。\n\n1️⃣ 高压下的镧钪氢，270K还能超导？研究者用聚焦离子束技术在240–260 GPa的超高压下合成并转移了镧钪氢化物，观察到接近室温的超导电性。离“室温超导”的梦想又近了一小步，当然压力还是高得离谱（Nature）。\n\n2️⃣ 胺类碳氢键，手性催化剂直接“摘氢”。用新型手性氧铵催化剂，通过氢负离子攫取直接实现环胺的不对称碳氢活化，得到手性内酰胺。更猛的是，这个反应已经放大到多公斤级，用于药物中间体合成，实用性拉满（Nature Chemistry）。\n\n3️⃣ 能吃的电池，给植入设备供电。一种可食用的电池，每天吃一次就能为设备供电，之后在体内消失无痕。虽然目前信息有限，但听起来像是把“电池”和“食物”这两个词硬凑到一起的疯狂尝试（C&EN）。\n\n4️⃣ 富勒烯围栏，给燃料电池催化剂续命。用C70在铂钴催化剂表面搭起“富勒烯围栏”，既当电子缓冲又当几何盾牌，让燃料电池峰值功率密度冲到4.27 W cm⁻²，30k次循环后质量活性还剩99.1%，还做了20节电堆（JACS）。\n\n你最近在做哪个方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "超导",
+  "二氧化碳转化",
+  "有机合成",
+  "燃料电池",
+  "化学生物学",
+  "科普"
+ ],
+ "id": "2026-12-18",
+ "kind": "daily",
+ "date": "2026-12-18",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月18日 周五",
+   "title": "270K超导还差一步",
+   "lines": [
+    "镧钪氢高压下近室温超导",
+    "空气里的二氧化碳变硬塑料",
+    "手性催化摘氢放大到公斤级"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png",
+    "https://scx1.b-cdn.net/csz/news/tmb/2026/sustainable-plastics-m.jpg",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02296-2/MediaObjects/41557_2026_2296_Figa_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "无机与配位",
+   "title": "高压下的镧钪氢，270K还能超导？",
+   "text": "研究者用聚焦离子束技术，在240–260 GPa的超高压下合成并转移了镧钪氢化物，观察到接近室温的超导电性。这离“室温超导”的梦想又近了一小步，当然压力还是高得离谱。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11367-w/MediaObjects/41586_2026_11367_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "空气里的CO₂，直接变成硬塑料",
+   "text": "日本RIKEN的团队用两种化合物的室温混合物，从空气中捕获稀薄的CO₂并较快地转化为塑料，而且这种塑料在受到冲击时会变硬。几十年的目标终于有了突破。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sustainable-plastics-m.jpg"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "胺类C–H键，手性催化剂直接“摘氢”",
+   "text": "用新型手性氧铵催化剂，通过氢负离子攫取直接实现环胺的不对称C–H活化，得到手性内酰胺。更猛的是，这个反应已经放大到多公斤级，用于药物中间体合成，实用性拉满。",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "title_en": "Scalable enantioselective oxidation of aliphatic N -heterocycles via catalytic hydride abstraction",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02296-2/MediaObjects/41557_2026_2296_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "分析化学",
+   "title": "能吃的电池，给植入设备供电",
+   "text": "一种可食用的电池，每天吃一次就能为设备供电，之后在体内消失无痕。虽然目前信息有限，但听起来像是把“电池”和“食物”这两个词硬凑到一起的疯狂尝试。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Ready-to-eat battery noodles serve up power to implants",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--Battery-noodles---720201:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "富勒烯围栏，给燃料电池催化剂续命",
+   "text": "用C70在铂钴催化剂表面搭起“富勒烯围栏”，既当电子缓冲又当几何盾牌，让燃料电池峰值功率密度冲到4.27 W cm⁻²，30k次循环后质量活性还剩99.1%，还做了20节电堆。",
+   "source": "JACS",
+   "kind": "paper",
+   "title_en": "Fullerene Fence-Buffered and -Shielded Interfaces Enable Active and Durable Hydrogen Fuel Cells",
+   "image": ""
+  }
+ ]
+}
