@@ -1,0 +1,195 @@
+{
+ "lead": "今天的论文有点野：吃面条发电、空气变塑料、体内打印电路。",
+ "items": [
+  {
+   "title_zh": "空气里的二氧化碳，秒变塑料",
+   "blurb": "研究者用多齿胺和胍混合物直接抓空气中的二氧化碳，在室温下几秒内生成超分子塑料。这种塑料性能可调，还能矿化回收二氧化碳并重复使用捕获剂。",
+   "tags": [
+    "二氧化碳利用",
+    "超分子塑料",
+    "可持续材料"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Supramolecular plastics from carbon dioxide",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+   "doi": "10.1126/science.aeg3072",
+   "image": null,
+   "authors": "Yang Hong, Ying Feng, Zhenghong Chen, Kiyoshi Morishita, Yunlei Zhang, Motonobu Kuwayama, Takuzo Aida",
+   "id": "10.1126/science.aeg3072"
+  },
+  {
+   "title_zh": "吃根“电池面条”，给体内设备供电",
+   "blurb": "把电池做成面条吃下去，磁力导航到指定设备供电，每天输出超过11毫瓦时，是临床需求的18倍。用完自动脱落降解，有望把植入设备体积缩小90%。",
+   "tags": [
+    "体内供电",
+    "可食用电池",
+    "生物医学设备"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Eating battery noodles for in-body power",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+   "doi": "10.1126/science.aec8672",
+   "image": null,
+   "authors": "Xinheng Yan, Peng Zhai, Sijia Yu, Chenglong Wang, Zhen Wang, Siyuan Wang, Shuxian Pang, Zhu He, Shuzhuang Wang, Sihui Yu, Yimeng Wang, Qin Tang, Jialin Li, Shurui Cong, Chumeng Jiang, Ziwei Liu, Wenju",
+   "id": "10.1126/science.aec8672"
+  },
+  {
+   "title_zh": "近红外光，在体内打印生物电子",
+   "blurb": "利用近红外光聚合，在体内直接打印柔软可降解的生物电子器件，用于连续生理监测。不用开刀，打印完就能工作。",
+   "tags": [
+    "生物打印",
+    "光聚合",
+    "可降解电子"
+   ],
+   "field": "材料化学",
+   "title_en": "In-body printing",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02845-7",
+   "doi": "10.1038/s41563-026-02845-7",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02845-7/MediaObjects/41563_2026_2845_Fig1_HTML.png",
+   "authors": "Ruimin Wang, Jianhong Zhang, Xinge Yu",
+   "id": "10.1038/s41563-026-02845-7"
+  },
+  {
+   "title_zh": "超分子网络指路，C–H键远程活化",
+   "blurb": "羧酸基团通常引导芳烃邻位或间位C–H键功能化，现在用超分子相互作用网络，能选择性活化远程的对位。给合成化学家多了一个精准修饰的工具。",
+   "tags": [
+    "C–H活化",
+    "超分子催化",
+    "选择性合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Supramolecular network guides C–H activation",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01655-z",
+   "doi": "10.1038/s41929-026-01655-z",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01655-z/MediaObjects/41929_2026_1655_Fig1_HTML.png",
+   "authors": "Marzia Dell’Aera, Ilija Čorić",
+   "id": "10.1038/s41929-026-01655-z"
+  },
+  {
+   "title_zh": "甲醛别跑，电催化留住它",
+   "blurb": "甲醛是合成糖和化学品的原料，但在电催化中容易变成甲醇。通过设计分子催化剂并施加高压一氧化碳，保护甲醛不被过度转化，提高了选择性和产率。",
+   "tags": [
+    "电催化",
+    "甲醛转化",
+    "催化剂设计"
+   ],
+   "field": "催化",
+   "title_en": "Controlling the fate of formaldehyde",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01657-x",
+   "doi": "10.1038/s41929-026-01657-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01657-x/MediaObjects/41929_2026_1657_Fig1_HTML.png",
+   "authors": "Young In Jo, Ki Tae Nam",
+   "id": "10.1038/s41929-026-01657-x"
+  },
+  {
+   "title_zh": "孔道几何调一调，抓二氧化碳更牢",
+   "blurb": "GeFSIX-3-Cu这种超微孔材料在400 ppm二氧化碳下吸附量达1.42 mmol/g，是目前单组分物理吸附剂的最高值。关键在孔道几何，而不是电荷分布。",
+   "tags": [
+    "直接空气捕获",
+    "MOF",
+    "二氧化碳吸附"
+   ],
+   "field": "材料化学",
+   "title_en": "Pore Geometry-Driven Discovery of a Benchmark Anion-Pillar MOF for Ultradilute CO2 Capture",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14429",
+   "doi": "10.1021/jacs.6c14429",
+   "image": null,
+   "authors": "Anastasia Permyakova, Ankit K. Yadav, Mourad Younes, Andrzej Gładysiak, Aleksandr K. Pupeza, Dmitry Bezrukov",
+   "id": "10.1021/jacs.6c14429"
+  },
+  {
+   "title_zh": "无规PLA也能结晶？单硫替换有奇效",
+   "blurb": "在无规聚乳酸类似物中，用单硫替换策略引入酯-硫酯交替结构，竟然出现了熔融转变和结晶衍射峰。材料强度韧性平衡，还能解聚回收单体，闭环回收。",
+   "tags": [
+    "可回收塑料",
+    "聚乳酸",
+    "结晶性"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Monothio Substitution Crystallizes an Atactic PLA Analogue",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17406",
+   "doi": "10.1021/jacs.6c17406",
+   "image": null,
+   "authors": "Yanchao Wang, Teng Hu, Bingzhi Cai, Youhua Tao",
+   "id": "10.1021/jacs.6c17406"
+  },
+  {
+   "title_zh": "给抗氧化剂装个碱性胺，效力暴涨",
+   "blurb": "在亲脂性吩噁嗪上安装碱性胺，抗铁死亡活性显著增强，暗示溶酶体膜是优先靶点。策略在酚、有机硼烷等不同骨架上通用，一种衍生物在急性肾损伤模型中提供了空前保护。",
+   "tags": [
+    "铁死亡",
+    "抗氧化剂",
+    "药物设计"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Basic Amines Confer Exceptional Potency to Ferroptosis Inhibitors",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14133",
+   "doi": "10.1021/jacs.6c14133",
+   "image": null,
+   "authors": "Aditya Upadhyay, Luke A. Farmer, Svenja M. Lorenz, Alireza Dehdari, Denis Kiesewetter, Mariia Novikova",
+   "id": "10.1021/jacs.6c14133"
+  },
+  {
+   "title_zh": "细菌种出“超级材料”，强度媲美金属",
+   "blurb": "科学家改造细菌，让它们生长出可生物降解的材料，强度堪比某些金属，同时保持柔韧、透明、可折叠。有望成为塑料的可持续替代品，从包装到电子都能用。",
+   "tags": [
+    "生物材料",
+    "可持续塑料",
+    "细菌合成"
+   ],
+   "field": "材料化学",
+   "title_en": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+  },
+  {
+   "title_zh": "AI芯片的2纳米，靠精密化学",
+   "blurb": "半导体行业把芯片特征尺寸缩到2纳米，前沿化学工艺成了关键。从光刻胶到刻蚀，每一步的化学精度都决定着芯片能不能做出来。",
+   "tags": [
+    "半导体",
+    "精密化学",
+    "芯片制造"
+   ],
+   "field": "化学工程",
+   "title_en": "The precision chemistry of AI chips",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/business/specialty-chemicals/semiconductor-node-transistor-lithography-photoresist-euv-ald/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": null,
+   "authors": "Alexander Tullo",
+   "id": "https://cen.acs.org/business/specialty-chemicals/semiconductor-node-transistor-lithography-photoresist-euv-ald/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "干冰不是冰",
+  "text": "干冰是固态二氧化碳，不是水冰。它在常压下直接升华成气体，不经过液态，所以叫“干”冰。这个现象叫升华，是二氧化碳在1个大气压下低于三相点压力的结果。"
+ },
+ "stats": {
+  "fetched": 2043,
+  "candidates": 90
+ },
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:18:37+08:00"
+}

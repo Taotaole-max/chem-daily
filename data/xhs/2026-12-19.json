@@ -1,0 +1,101 @@
+{
+ "title": "空气变塑料，体内打印电路",
+ "cover_title": "近红外光在体内打印器件",
+ "cover_lines": [
+  "近红外光体内打印电路",
+  "细菌种出强度媲美金属",
+  "超分子网络远程活化C–H"
+ ],
+ "body": "今天这几条，从空气里抓二氧化碳，到在身体里打印电路，化学人的手确实越伸越远了。\n\n1️⃣ 近红外光直接聚合，在体内打印柔软可降解的生物电子器件，用于连续生理监测，不用开刀，打完就能工作（Nature Materials）。想象一下，以后监测设备像纹身一样贴进去。\n\n2️⃣ 改造细菌，让它们长出可生物降解材料，强度堪比某些金属，还柔韧、透明、可折叠，从包装到电子都有机会替代塑料（ScienceDaily 化学）。\n\n3️⃣ 羧酸基团通常只引导芳烃邻位或间位C–H键功能化，现在用超分子相互作用网络，能选择性活化远程的对位，给合成化学家多了一个精准修饰的工具（Nature Catalysis）。\n\n4️⃣ 甲醛是合成糖和化学品的原料，但电催化中容易变成甲醇；研究者设计分子催化剂并施加高压一氧化碳，保护甲醛不被过度转化，提高了选择性和产率（Nature Catalysis）。\n\n5️⃣ 多齿胺和胍混合物直接抓空气中的二氧化碳，室温下几秒内生成超分子塑料，性能可调，还能矿化回收二氧化碳并重复使用捕获剂（Science）。\n\n你最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "生物电子",
+  "二氧化碳捕集",
+  "有机合成",
+  "电催化",
+  "高分子"
+ ],
+ "id": "2026-12-19",
+ "kind": "daily",
+ "date": "2026-12-19",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月19日 周六",
+   "title": "近红外光在体内打印器件",
+   "lines": [
+    "近红外光体内打印电路",
+    "细菌种出强度媲美金属",
+    "超分子网络远程活化C–H"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02845-7/MediaObjects/41563_2026_2845_Fig1_HTML.png",
+    "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01655-z/MediaObjects/41929_2026_1655_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "近红外光，在体内打印生物电子",
+   "text": "利用近红外光聚合，在体内直接打印柔软可降解的生物电子器件，用于连续生理监测。不用开刀，打印完就能工作。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "In-body printing",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02845-7/MediaObjects/41563_2026_2845_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "细菌种出“超级材料”，强度媲美金属",
+   "text": "科学家改造细菌，让它们生长出可生物降解的材料，强度堪比某些金属，同时保持柔韧、透明、可折叠。有望成为塑料的可持续替代品，从包装到电子都能用。",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "title_en": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "image": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "超分子网络指路，C–H键远程活化",
+   "text": "羧酸基团通常引导芳烃邻位或间位C–H键功能化，现在用超分子相互作用网络，能选择性活化远程的对位。给合成化学家多了一个精准修饰的工具。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "Supramolecular network guides C–H activation",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01655-z/MediaObjects/41929_2026_1655_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "催化",
+   "title": "甲醛别跑，电催化留住它",
+   "text": "甲醛是合成糖和化学品的原料，但在电催化中容易变成甲醇。通过设计分子催化剂并施加高压一氧化碳，保护甲醛不被过度转化，提高了选择性和产率。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "Controlling the fate of formaldehyde",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01657-x/MediaObjects/41929_2026_1657_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "空气里的二氧化碳，秒变塑料",
+   "text": "研究者用多齿胺和胍混合物直接抓空气中的二氧化碳，在室温下几秒内生成超分子塑料。这种塑料性能可调，还能矿化回收二氧化碳并重复使用捕获剂。",
+   "source": "Science",
+   "kind": "paper",
+   "title_en": "Supramolecular plastics from carbon dioxide",
+   "image": ""
+  }
+ ]
+}
