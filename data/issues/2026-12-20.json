@@ -1,0 +1,195 @@
+{
+ "lead": "今天聊点回收、催化、还有氧气在水里能多能少。",
+ "items": [
+  {
+   "title_zh": "废尼龙6变回单体，催化剂接力跑",
+   "blurb": "用便宜好买的叔丁醇钾（t-BuOK）当催化剂，无溶剂下把废聚酰胺-6（PA6）解聚成ε-己内酰胺，产率97.2%，回收率92.1%，纯度99.4%，还能再聚回去。",
+   "tags": [
+    "聚酰胺回收",
+    "化学解聚",
+    "绿色化学"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Deprotonation‐Cyclization Relay‐Catalysis Enables Low‐Carbon, Solvent‐Free, and Continuous Recycling of Waste Polyamide‐6",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9404716?af=R",
+   "doi": "10.1002/anie.9404716",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/ce479374-738b-43d3-b223-5c65b4320387/anie76296-gra-0001-m.png",
+   "authors": "Wen Hao Xu, \nLi Xia Fan, \nXiu Li Wang, \nShimei Xu, \nXiaodong Guo, \nLin Chen, \nYu Zhong Wang",
+   "id": "10.1002/anie.9404716"
+  },
+  {
+   "title_zh": "软胶上镀金，拉200%也不怕",
+   "blurb": "一种抗溶胀、可真空处理的有机水凝胶（organohydrogel），让金属能直接真空沉积到含水软基底上，做成的电极能承受200%的拉伸应变。",
+   "tags": [
+    "有机水凝胶",
+    "柔性电子",
+    "真空沉积"
+   ],
+   "field": "材料化学",
+   "title_en": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02828-8",
+   "doi": "10.1038/s41563-026-02828-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png",
+   "authors": "Byungkook Oh, Soomin Kim, Young-Soo Lim, Seok Hyun Hong, Yeonzu Son, Chaewon Gong, Congqi Yang, Dong Jun Kim, Minseo Kang, Simok Lee, Zihan Tang, Kum Seok Nam, Jae-Woong Jeong, Ying Li, Taek-Soo Kim, ",
+   "id": "10.1038/s41563-026-02828-8"
+  },
+  {
+   "title_zh": "纳米孔里，氧气溶解度翻50倍",
+   "blurb": "把水关进2.1纳米亲水介孔二氧化硅里，20°C、0.21 atm氧气下溶解度达456 mg/L，约是体相水按亨利定律预测的9.1 mg/L的50倍。纳米限域（nanoconfinement）打乱了氢键网络。",
+   "tags": [
+    "纳米限域",
+    "氧气溶解",
+    "介孔材料"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Nanoconfinement Redefines Oxygen Solvation in Water",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18779",
+   "doi": "10.1021/jacs.6c18779",
+   "image": null,
+   "authors": "Ziyao Liu, Wanyi Fu, Gengshan Huang, Hongjun Zhang, Wei Li, Lizhe Liu",
+   "id": "10.1021/jacs.6c18779"
+  },
+  {
+   "title_zh": "非晶IrLaOx自己长成耐用催化剂",
+   "blurb": "非晶IrLaOx在酸性析氧反应中，La选择性浸出引发IrO2成核，残留非晶基质通过界面钉扎抑制晶粒长大。用于质子交换膜电解水（PEMWE），1.76 V下3 A/cm²，稳定运行1000小时。",
+   "tags": [
+    "析氧反应",
+    "铱催化剂",
+    "电解水"
+   ],
+   "field": "催化",
+   "title_en": "Harnessing Self‐Regulated Crystallization in Amorphous IrLaOx for Durable Proton Exchange Membrane Water Electrolysis",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76179?af=R",
+   "doi": "10.1002/adma.76179",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0bcb474d-f66f-4df8-9817-66d78fd15b92/adma76179-gra-0001-m.png",
+   "authors": "Jiaxi Sui, \nYali Li, \nHao Sun, \nXiaoxiao Huang, \nXiaoyan Luo",
+   "id": "10.1002/adma.76179"
+  },
+  {
+   "title_zh": "仿红树林水凝胶，高盐卤水也能产电产水",
+   "blurb": "受红树林启发的离子调控水凝胶发电机，把盐结晶引导到外围，从而在15 wt% NaCl卤水中持续蒸发和发电，连续工作720小时（约一个月）。",
+   "tags": [
+    "水凝胶发电机",
+    "高盐卤水",
+    "太阳能蒸发"
+   ],
+   "field": "化学工程",
+   "title_en": "Achieving month-scale cogeneration of freshwater and electricity from hypersaline brines through multiscale ionic regulation",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee06487f",
+   "doi": "10.1039/d6ee06487f",
+   "image": null,
+   "authors": "Yu Chen, Shuai Zhu, Chengwei Ye, Jiajun He, Shuijian He, Shaochun Tang",
+   "id": "10.1039/d6ee06487f"
+  },
+  {
+   "title_zh": "酶和光轮流开关，基因沉默听指挥",
+   "blurb": "设计了一个核酸平台，先用细胞内APE1酶激活DNAzyme或反义寡核苷酸来沉默基因（OFF→ON），再用紫外光切断光敏连接子关掉活性（ON→OFF），实现在活细胞里按顺序调控。",
+   "tags": [
+    "核酸调控",
+    "光化学",
+    "基因沉默"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Orthogonal Enzyme–Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF–ON–OFF Gene Silencing in Living Cells",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6104899?af=R",
+   "doi": "10.1002/anie.6104899",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/1cbcf03e-ca49-4303-af83-65285e12f5c5/anie76294-gra-0001-m.png",
+   "authors": "Nan Zhang, \nChuangui Sheng, \nLijuan Qi, \nYingfu Li, \nMengyuan Li",
+   "id": "10.1002/anie.6104899"
+  },
+  {
+   "title_zh": "铁催化，三乙基铝帮炔丙胺变烯丙胺",
+   "blurb": "铁催化炔丙胺与三乙基铝的转移氢铝化反应，顺式加成、高γ-区域选择性，底物范围广。结合Mannich反应和后续官能团化，可从醛、炔、胺模块化合成三取代烯丙胺类药物骨架。",
+   "tags": [
+    "铁催化",
+    "烯丙胺",
+    "有机合成"
+   ],
+   "field": "有机合成",
+   "title_en": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21974",
+   "doi": "10.1021/jacs.6c21974",
+   "image": null,
+   "authors": "Mu-Han Guan, Jun Lv, Peng He, Xi-Dan Zhang, Wen-Tao Li, Shou-Fei Zhu",
+   "id": "10.1021/jacs.6c21974"
+  },
+  {
+   "title_zh": "用13C和35Cl核磁看MXene表面氯",
+   "blurb": "结合固体核磁（SSNMR）和密度泛函理论（DFT），表征Ti3C2Cl2、Ti2CCl2、Nb2CCl2和Zr2CCl2等氯端基MXene，揭示Cl以μ3方式配位到三个表面金属原子，并区分有序和无序表面。",
+   "tags": [
+    "MXene",
+    "固体核磁",
+    "表面化学"
+   ],
+   "field": "分析化学",
+   "title_en": "13C and 35Cl Nuclear Magnetic Resonance Crystallography of Chlorine-Terminated MXenes",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17891",
+   "doi": "10.1021/jacs.6c17891",
+   "image": null,
+   "authors": "Akila M.S. Karapitiye Pathiranage, Abu Rashed Md. Shawon, Young-Hwan Kim, Yinan Yang, Lukman Yunusa, Noah L. Mason",
+   "id": "10.1021/jacs.6c17891"
+  },
+  {
+   "title_zh": "汽油精炼催化剂到底怎么干活",
+   "blurb": "俄克拉荷马大学和Phillips 66合作，对一种广泛使用的汽油精炼催化剂有了新发现，可能影响未来燃料生产。新闻里细节不多，但这类基础研究挺关键。",
+   "tags": [
+    "催化",
+    "石油精炼",
+    "工业化学"
+   ],
+   "field": "催化",
+   "title_en": "How a widely used gasoline refining catalyst actually works",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-reshape-un.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html"
+  },
+  {
+   "title_zh": "去掉短链，有机半导体更稳定",
+   "blurb": "短链聚合物会拖累有机半导体性能的一致性，把它们去掉后器件表现更均匀。相比硅基半导体，有机半导体加工能耗更低，这条思路对量产有帮助。",
+   "tags": [
+    "有机半导体",
+    "聚合物纯化",
+    "材料化学"
+   ],
+   "field": "材料化学",
+   "title_en": "Removing short polymer chains helps organic semiconductors perform more consistently",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-purification-metho.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水也有“重”的",
+  "text": "重水（D2O）和普通水化学性质很像，但密度大约大10%，喝起来味道也略有不同。它的沸点是101.4°C，冰点是3.8°C，所以重水做的冰块会沉在普通水里。"
+ },
+ "stats": {
+  "fetched": 1951,
+  "candidates": 90
+ },
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:59:50+08:00"
+}

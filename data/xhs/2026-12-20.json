@@ -1,0 +1,102 @@
+{
+ "title": "废尼龙变单体，软胶拉200% 🤯",
+ "cover_title": "废尼龙6变回单体产率97.2%",
+ "cover_lines": [
+  "废尼龙解聚，产率97.2%",
+  "软胶镀金，拉200%不坏",
+  "酶和光开关，基因听指挥"
+ ],
+ "body": "今天这几条，从废塑料到软胶电极，再到活细胞里的光控开关，都挺有料。\n\n1️⃣ 废尼龙6（PA6）用便宜好买的叔丁醇钾（t-BuOK）当催化剂，无溶剂下解聚成ε-己内酰胺，产率97.2%，回收率92.1%，纯度99.4%，还能再聚回去。塑料回收终于不用那么费劲了。（Angewandte Chemie）\n\n2️⃣ 一种抗溶胀、可真空处理的有机水凝胶，让金属能直接真空沉积到含水软基底上，做成的电极能承受200%的拉伸应变。软体机器人的电路有盼头了。（Nature Materials）\n\n3️⃣ 设计了一个核酸平台，先用细胞内APE1酶激活DNAzyme或反义寡核苷酸来沉默基因，再用紫外光切断光敏连接子关掉活性，实现在活细胞里按顺序调控。基因开关从此听指挥。（Angewandte Chemie）\n\n4️⃣ 非晶IrLaOx在酸性析氧反应中，La选择性浸出引发IrO2成核，残留非晶基质通过界面钉扎抑制晶粒长大。用于质子交换膜电解水（PEMWE），1.76 V下3 A/cm²，稳定运行1000小时。催化剂自己长成耐用的样子。（Advanced Materials）\n\n5️⃣ 把水关进2.1纳米亲水介孔二氧化硅里，20°C、0.21 atm氧气下溶解度达456 mg/L，约是体相水按亨利定律预测的9.1 mg/L的50倍。纳米限域打乱了氢键网络，氧气溶解度直接翻50倍。（JACS）\n\n你最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "高分子",
+  "催化",
+  "水凝胶",
+  "纳米材料",
+  "有机合成",
+  "文献分享"
+ ],
+ "id": "2026-12-20",
+ "kind": "daily",
+ "date": "2026-12-20",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月20日 周日",
+   "title": "废尼龙6变回单体产率97.2%",
+   "lines": [
+    "废尼龙解聚，产率97.2%",
+    "软胶镀金，拉200%不坏",
+    "酶和光开关，基因听指挥"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/ce479374-738b-43d3-b223-5c65b4320387/anie76296-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png",
+    "https://onlinelibrary.wiley.com/cms/asset/1cbcf03e-ca49-4303-af83-65285e12f5c5/anie76294-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "废尼龙6变回单体，催化剂接力跑",
+   "text": "用便宜好买的叔丁醇钾（t-BuOK）当催化剂，无溶剂下把废聚酰胺-6（PA6）解聚成ε-己内酰胺，产率97.2%，回收率92.1%，纯度99.4%，还能再聚回去。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Deprotonation‐Cyclization Relay‐Catalysis Enables Low‐Carbon, Solvent‐Free, and Continuous Recycling of Waste Polyamide‐6",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/ce479374-738b-43d3-b223-5c65b4320387/anie76296-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "软胶上镀金，拉200%也不怕",
+   "text": "一种抗溶胀、可真空处理的有机水凝胶（organohydrogel），让金属能直接真空沉积到含水软基底上，做成的电极能承受200%的拉伸应变。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "酶和光轮流开关，基因沉默听指挥",
+   "text": "设计了一个核酸平台，先用细胞内APE1酶激活DNAzyme或反义寡核苷酸来沉默基因（OFF→ON），再用紫外光切断光敏连接子关掉活性（ON→OFF），实现在活细胞里按顺序调控。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Orthogonal Enzyme–Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF–ON–OFF Gene Silencing in Living Cells",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/1cbcf03e-ca49-4303-af83-65285e12f5c5/anie76294-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "催化",
+   "title": "非晶IrLaOx自己长成耐用催化剂",
+   "text": "非晶IrLaOx在酸性析氧反应中，La选择性浸出引发IrO2成核，残留非晶基质通过界面钉扎抑制晶粒长大。用于质子交换膜电解水（PEMWE），1.76 V下3 A/cm²，稳定运行1000小时。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Harnessing Self‐Regulated Crystallization in Amorphous IrLaOx for Durable Proton Exchange Membrane Water Electrolysis",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0bcb474d-f66f-4df8-9817-66d78fd15b92/adma76179-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "纳米孔里，氧气溶解度翻50倍",
+   "text": "把水关进2.1纳米亲水介孔二氧化硅里，20°C、0.21 atm氧气下溶解度达456 mg/L，约是体相水按亨利定律预测的9.1 mg/L的50倍。纳米限域（nanoconfinement）打乱了氢键网络。",
+   "source": "JACS",
+   "kind": "paper",
+   "title_en": "Nanoconfinement Redefines Oxygen Solvation in Water",
+   "image": ""
+  }
+ ]
+}

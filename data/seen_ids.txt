@@ -588,3 +588,13 @@ https://cen.acs.org/energy/energy-storage/battery-noodle-ingestible-biodegradabl
 10.1021/jacs.6c14133
 https://www.sciencedaily.com/releases/2026/12/261216061907.htm
 https://cen.acs.org/business/specialty-chemicals/semiconductor-node-transistor-lithography-photoresist-euv-ald/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen
+10.1002/anie.9404716
+10.1038/s41563-026-02828-8
+10.1021/jacs.6c18779
+10.1002/adma.76179
+10.1039/d6ee06487f
+10.1002/anie.6104899
+10.1021/jacs.6c21974
+10.1021/jacs.6c17891
+https://phys.org/news/2026-12-widely-gasoline-refining-catalyst.html
+https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html
