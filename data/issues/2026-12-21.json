@@ -1,0 +1,195 @@
+{
+ "lead": "今天最亮眼的是果胶和纤维素搭出的镜面，以及一篇被随机数吓到的调查。",
+ "items": [
+  {
+   "title_zh": "果胶和纤维素，搭出超九成反光镜",
+   "blurb": "用果胶和纤维素纳米纤维（CNF）交替做成密实与多孔层，靠折射率差实现反射。可见光反射率超过97%，近红外超过95%，还能做金属色图案和透明热管理。全生物基，不用无机或合成聚合物。",
+   "tags": [
+    "生物基光子材料",
+    "果胶",
+    "纤维素纳米纤维"
+   ],
+   "field": "材料化学",
+   "title_en": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75473?af=R",
+   "doi": "10.1002/adma.75473",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ede27cec-d4c8-428e-b8ff-c2e536d40a56/adma75473-gra-0001-m.png",
+   "authors": "Takaaki Kasuga, \nAmi Mizui, \nShun Ishioka, \nYintong Huang, \nYuto Kaku, \nTsuguyuki Saito, \nTatsuya Namba, \nYohsuke Goi, \nHirotaka Koga, \nMasaya Nogi",
+   "id": "10.1002/adma.75473"
+  },
+  {
+   "title_zh": "给COF装上氢键，氧气里也能抓CO2",
+   "blurb": "把异靛蓝（isoindigo）做成共价有机框架（COF），用分子内氢键稳住二氧化碳结合。在5%氧气和10%二氧化碳下，15次循环、约60小时，捕集和库仑效率都超过90%。",
+   "tags": [
+    "共价有机框架",
+    "电化学捕碳",
+    "耐氧"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O2‐Tolerant Electrochemical CO2 Capture",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5974856?af=R",
+   "doi": "10.1002/anie.5974856",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/93b84191-1701-47c8-bd71-3bfb6e3d4895/anie76286-gra-0001-m.png",
+   "authors": "Phuong H. Le, \nAndong Liu, \nAlison Wang, \nLong Chen, \nNathaniel J. Schuster, \nPhoebe Chu, \nYayuan Liu, \nDianne J. Xiao",
+   "id": "10.1002/anie.5974856"
+  },
+  {
+   "title_zh": "侧链锁一锁，有机太阳能电池到20.55%",
+   "blurb": "把两条乙烯基侧链并成一条，锁住受体分子的构象松弛，减少能量无序和电子-声子耦合。基于D18:CY1的二元有机太阳能电池效率达到20.55%，对照的CY0是19.30%。",
+   "tags": [
+    "有机太阳能电池",
+    "非富勒烯受体",
+    "侧链工程"
+   ],
+   "field": "材料化学",
+   "title_en": "“Two‐in‐One” Vinyl‐Bridged Side Chain Locking Suppresses Conformational Relaxation for 20.55% Efficient and Stable Binary Organic Solar Cells",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-23628?af=R",
+   "doi": "10.1002/anie-26-23628",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/100b208b-af0e-435a-875b-b2409be029fb/anie76239-gra-0001-m.png",
+   "authors": "Liangliang Chen, \nMingxuan Yang, \nZhichun Shangguan, \nJunhong Liang, \nQingqiu Zhu, \nZixun Chen, \nXiaosong Qiu, \nXunchang Wang, \nRenqiang Yang",
+   "id": "10.1002/anie-26-23628"
+  },
+  {
+   "title_zh": "一价二价铜通吃的螯合剂",
+   "blurb": "Mito-VCC把两个双(2-吡啶甲基)胺配体接到花菁π体系上，对Cu(I)和Cu(II)都有亚飞摩尔级亲和力。它能耗竭线粒体铜、损伤细胞色素c氧化酶和SOD1，在乳腺癌小鼠模型里克服耐药。",
+   "tags": [
+    "铜螯合",
+    "线粒体",
+    "抗癌"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Cation-π-Mediated Self-Adaptive Chelation Enables Valence-Agnostic Copper Depletion of Mitochondrial Cuproenzymes",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19322",
+   "doi": "10.1021/jacs.6c19322",
+   "image": null,
+   "authors": "Ting Wang, Zhen Xiao, Qiaoqiao Shao, Sheng-Yao Dai, Haitao Sun, Jianghong Rao",
+   "id": "10.1021/jacs.6c19322"
+  },
+  {
+   "title_zh": "甲烷裂解制碳，温度决定长成什么样",
+   "blurb": "原位拉曼光谱（operando Raman）盯着甲烷热裂解，发现低温下碳结构很杂，有序区旁边就是缺陷碳；高温下则更均匀、缺陷多。也就是说，温度能用来调碳的形貌。",
+   "tags": [
+    "甲烷裂解",
+    "原位拉曼",
+    "碳材料"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Operando Raman spectroscopy reveals spatially heterogeneous and temperature-dependent carbon growth in methane pyrolysis",
+   "source": "Chem",
+   "kind": "paper",
+   "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00433-X?rss=yes",
+   "doi": "10.1016/j.chempr.2026.103367",
+   "image": null,
+   "authors": "Hanya Spoelstra-Zwaan, Matteo Monai, Bert M. Weckhuysen",
+   "id": "10.1016/j.chempr.2026.103367"
+  },
+  {
+   "title_zh": "牛粪沼气，也能变工业原料",
+   "blurb": "牛粪和农业废弃物产的沼气主要是甲烷和二氧化碳，经沼气重整可变成合成气（氢气和一氧化碳），这是制燃料和工业化学品的原料。报道提到钴催化剂可能帮忙搭桥。",
+   "tags": [
+    "沼气重整",
+    "合成气",
+    "钴催化"
+   ],
+   "field": "催化",
+   "title_en": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-find-a-pro.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html"
+  },
+  {
+   "title_zh": "机器学习帮聚合机理抓出隐藏中间体",
+   "blurb": "用机器学习辅助研究铜催化C3炔丙基亲电试剂的缩聚，结合原位表征、自动反应分析和DFT计算。确认了瞬态1,6-二取代[5]累积烯中间体，还从几条异常动力学曲线里发现了一个二聚副反应。",
+   "tags": [
+    "机器学习",
+    "聚合机理",
+    "累积烯"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Machine-Learning-Assisted Mechanistic Studies on Condensation Polymerization of Propargylic Electrophiles",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19385",
+   "doi": "10.1021/jacs.6c19385",
+   "image": null,
+   "authors": "Zhixian Huang, Wei-Ting Ye, Rongkai Wu, Qianyi Liu, Qian-Jun Ding, Bin Wu",
+   "id": "10.1021/jacs.6c19385"
+  },
+  {
+   "title_zh": "MXene光电传感器，外泌体抓到千级每毫升",
+   "blurb": "把喷涂的MXene纳米片和非厄米平台结合，做成光电生物传感器。能从人胃癌和胃上皮细胞来源的外泌体中检出低至每毫升103个颗粒的浓度。",
+   "tags": [
+    "MXene",
+    "外泌体检测",
+    "生物传感器"
+   ],
+   "field": "分析化学",
+   "title_en": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02833-x",
+   "doi": "10.1038/s41563-026-02833-x",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02833-x/MediaObjects/41563_2026_2833_Fig1_HTML.png",
+   "authors": "Ziqin Meng, Jing Lou, Yuanyuan Yang, Heng Wei, Wenzheng Zhao, Haosu Zhan, Li Min, Yindong Huang, Zhiyuan Yan, Tao Zhao, Cheng-Wei Qiu, Chao Chang",
+   "id": "10.1038/s41563-026-02833-x"
+  },
+  {
+   "title_zh": "Bi–O–Si界面钉住铋，酸性电催化更耐用",
+   "blurb": "把Bi2SiO5/Bi异质结构锚在有序介孔二氧化硅里，用Bi–O–Si共价键稳住Bi–O，抑制还原重构。酸性介质中甲酸选择性峰值96.8%，在−200 mA cm–2下保持超过90%达140小时。",
+   "tags": [
+    "酸性CO2还原",
+    "铋催化剂",
+    "介孔二氧化硅"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Suppressing Catalyst Reconstruction via Atomic Bi–O–Si/Bi Interface for Durable Acidic CO2-to-Formic Acid Electrolysis",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c16229",
+   "doi": "10.1021/jacs.6c16229",
+   "image": null,
+   "authors": "Junjie Wang, Wu Tang, Wenjun Tang, Haiyuan Chen, Jiawei Liu, Li Li",
+   "id": "10.1021/jacs.6c16229"
+  },
+  {
+   "title_zh": "几百篇论文被查出用随机数冒充数据",
+   "blurb": "AI工具筛查发现数百篇科学论文可能把随机生成的数字当成实验数据，其中包括20篇发表在《Nature》上的文章。这个数字有点让人后背发凉。",
+   "tags": [
+    "科研诚信",
+    "AI筛查",
+    "数据造假"
+   ],
+   "field": "分析化学",
+   "title_en": "Randomly generated numbers reported as data in hundreds of studies",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/policy/publishing/Randomly-generated-numbers-reported-data/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Randomly-generated-numbers-reported-as-data-in-hundreds-of-studies---719000:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Dalmeet Singh Chawla, special to C&EN",
+   "id": "https://cen.acs.org/policy/publishing/Randomly-generated-numbers-reported-data/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "水的密度在4°C最大",
+  "text": "水在4°C时密度最大，降到0°C结冰反而变轻，所以冰能浮在水面上。这也是冬天湖面先结冰、鱼还能在下面活着的物理基础。"
+ },
+ "stats": {
+  "fetched": 2078,
+  "candidates": 90
+ },
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T12:31:34+08:00"
+}

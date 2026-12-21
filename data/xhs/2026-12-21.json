@@ -1,0 +1,101 @@
+{
+ "title": "果胶纤维素，做出超97%反光镜",
+ "cover_title": "果胶纤维素搭出超97%反光镜",
+ "cover_lines": [
+  "生物基材料反射率超97%",
+  "COF在氧气里也能抓CO2",
+  "有机太阳能电池效率20.55%"
+ ],
+ "body": "今天这几条都挺有意思，尤其第一条，果胶和纤维素也能当光学材料用。\n\n1️⃣ 用果胶和纤维素纳米纤维（CNF）交替叠出密实层和多孔层，靠折射率差来反光。可见光反射率超过97%，近红外也超过95%，还能做金属色图案和透明热管理，全生物基不用无机或合成聚合物。（Advanced Materials）\n\n2️⃣ 把异靛蓝做成共价有机框架（COF），用分子内氢键稳住二氧化碳的结合。在5%氧气和10%二氧化碳下，跑了15次循环约60小时，捕集和库仑效率都保持在90%以上。（Angewandte Chemie）\n\n3️⃣ 把两条乙烯基侧链并成一条，锁住受体分子的构象松弛，减少能量无序和电子-声子耦合。基于D18:CY1的二元有机太阳能电池效率到了20.55%，对照的CY0是19.30%。（Angewandte Chemie）\n\n4️⃣ 把喷涂的MXene纳米片和非厄米平台结合，做成光电生物传感器。能从人胃癌和胃上皮细胞来源的外泌体里，检出低至每毫升103个颗粒的浓度。（Nature Materials）\n\n5️⃣ AI工具筛查发现，数百篇科学论文可能把随机生成的数字当成实验数据，其中还包括20篇发表在《Nature》上的文章。这个数字确实有点让人后背发凉。（C&EN）\n\n你们最近在做什么方向，有没有碰到过类似“数据太好看反而不敢信”的情况？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "有机太阳能电池",
+  "COF",
+  "生物传感器",
+  "论文查重",
+  "学术诚信"
+ ],
+ "id": "2026-12-21",
+ "kind": "daily",
+ "date": "2026-12-21",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月21日 周一",
+   "title": "果胶纤维素搭出超97%反光镜",
+   "lines": [
+    "生物基材料反射率超97%",
+    "COF在氧气里也能抓CO2",
+    "有机太阳能电池效率20.55%"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/ede27cec-d4c8-428e-b8ff-c2e536d40a56/adma75473-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/93b84191-1701-47c8-bd71-3bfb6e3d4895/anie76286-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/100b208b-af0e-435a-875b-b2409be029fb/anie76239-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "材料化学",
+   "title": "果胶和纤维素，搭出超九成反光镜",
+   "text": "用果胶和纤维素纳米纤维（CNF）交替做成密实与多孔层，靠折射率差实现反射。可见光反射率超过97%，近红外超过95%，还能做金属色图案和透明热管理。全生物基，不用无机或合成聚合物。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ede27cec-d4c8-428e-b8ff-c2e536d40a56/adma75473-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "给COF装上氢键，氧气里也能抓CO2",
+   "text": "把异靛蓝（isoindigo）做成共价有机框架（COF），用分子内氢键稳住二氧化碳结合。在5%氧气和10%二氧化碳下，15次循环、约60小时，捕集和库仑效率都超过90%。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Hydrogen‐Bonding Isoindigo‐Based Covalent Organic Frameworks for O2‐Tolerant Electrochemical CO2 Capture",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/93b84191-1701-47c8-bd71-3bfb6e3d4895/anie76286-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "材料化学",
+   "title": "侧链锁一锁，有机太阳能电池到20.55%",
+   "text": "把两条乙烯基侧链并成一条，锁住受体分子的构象松弛，减少能量无序和电子-声子耦合。基于D18:CY1的二元有机太阳能电池效率达到20.55%，对照的CY0是19.30%。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "“Two‐in‐One” Vinyl‐Bridged Side Chain Locking Suppresses Conformational Relaxation for 20.55% Efficient and Stable Binary Organic Solar Cells",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/100b208b-af0e-435a-875b-b2409be029fb/anie76239-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "分析化学",
+   "title": "MXene光电传感器，外泌体抓到千级每毫升",
+   "text": "把喷涂的MXene纳米片和非厄米平台结合，做成光电生物传感器。能从人胃癌和胃上皮细胞来源的外泌体中检出低至每毫升103个颗粒的浓度。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02833-x/MediaObjects/41563_2026_2833_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "分析化学",
+   "title": "几百篇论文被查出用随机数冒充数据",
+   "text": "AI工具筛查发现数百篇科学论文可能把随机生成的数字当成实验数据，其中包括20篇发表在《Nature》上的文章。这个数字有点让人后背发凉。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Randomly generated numbers reported as data in hundreds of studies",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Randomly-generated-numbers-reported-as-data-in-hundreds-of-studies---719000:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  }
+ ]
+}
