@@ -1,0 +1,195 @@
+{
+ "lead": "今天这期，有把“永久化学品”拆了的，也有让电池自己招供的。",
+ "items": [
+  {
+   "title_zh": "氟化碳电池：终于能充电了",
+   "blurb": "氟化碳（CFx）电池容量高但一次性，因为C–F键太结实。研究者用固态卤化物正极电解质原位生成卤素间化合物，削弱C–F键并帮助LiF氧化，让氟化石墨正极实现可逆氟转换。",
+   "tags": [
+    "电池",
+    "氟化学",
+    "可逆反应"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Unlocking rechargeable fluorinated carbon",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02791-4",
+   "doi": "10.1038/s41563-026-02791-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02791-4/MediaObjects/41563_2026_2791_Fig1_HTML.png",
+   "authors": "Marc Dubois, Katia Guérin",
+   "id": "10.1038/s41563-026-02791-4"
+  },
+  {
+   "title_zh": "二氧化碳变甲胺，铑铟接力催化",
+   "blurb": "用CO2、H2和NH3直接合成甲胺，传统产率低。RhIn@S-1催化剂把反应拆成两步：Rh–In位点加氢CO2成类甲醛中间体，InOx位点低势垒胺化，310°C、5.0 MPa下产率40%、选择性80%，远超此前连续流系统（<6.5%）。",
+   "tags": [
+    "催化",
+    "二氧化碳利用",
+    "甲胺"
+   ],
+   "field": "催化",
+   "title_en": "Relay Catalysis on Zeolite-Confined Rh1In5 Clusters Enables the Direct Synthesis of Methylamines from CO2, H2, and NH3",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20393",
+   "doi": "10.1021/jacs.6c20393",
+   "image": null,
+   "authors": "Hui Chen, Lei Zeng, Hang Yang, Jiarong Li, Dandan Song, Haohan Fan",
+   "id": "10.1021/jacs.6c20393"
+  },
+  {
+   "title_zh": "异二聚受体，有机太阳能电池过20%",
+   "blurb": "把M系列和Y系列受体单元拼成异二聚体DMY-F0，侧链氟化得DMY-F5，分子极化增强、介电屏蔽更好，激子解离势垒降低。二元PM6:DMY-F5电池效率20.06%（认证19.6%），85°C下5000小时后仍保持82.0%初始效率。",
+   "tags": [
+    "有机太阳能电池",
+    "二聚受体",
+    "稳定性"
+   ],
+   "field": "材料化学",
+   "title_en": "Heterodimerized Acceptors Enable Stable Organic Solar Cells Beyond 20% Efficiency",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14026",
+   "doi": "10.1021/jacs.6c14026",
+   "image": null,
+   "authors": "Dongdong Cai, Wenfei Yang, Sibin Huang, Yujun Li, Yunlong Ma, Qingdong Zheng",
+   "id": "10.1021/jacs.6c14026"
+  },
+  {
+   "title_zh": "铱卟啉催化，保住CF3的手性胺",
+   "blurb": "α-CF3芳基卡宾容易脱氟生成二氟烯烃，很难保留CF3。轴手性β-芳基卟啉铱配合物（ACAP–Ir）催化N-甲基叔芳胺的C–H烷基化，高N-甲基选择性，产率最高95%、对映选择性最高98% ee，还能克级合成。",
+   "tags": [
+    "有机合成",
+    "手性",
+    "氟化学"
+   ],
+   "field": "有机合成",
+   "title_en": "Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c24237",
+   "doi": "10.1021/jacs.6c24237",
+   "image": null,
+   "authors": "Yi-Guo Liang, Ya-Jing Hou, Wen-Wen Zhao, Wenyan Dan, Xiao-Ming Zhao, Sheng-Cai Zheng",
+   "id": "10.1021/jacs.6c24237"
+  },
+  {
+   "title_zh": "钛催化剂拆 polyester，瓶子和衣服都能回收",
+   "blurb": "研究者开发了一种用醇类高效催化转化聚酯（包括PET）的方法，能专门对纺织和塑料混合废物进行化学回收和升级再造。成果发表在JACS Au上。",
+   "tags": [
+    "塑料回收",
+    "催化",
+    "绿色化学"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exclusive-chemical-rec-1.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html"
+  },
+  {
+   "title_zh": "锂介导固氮：电解质不挑，条件要对",
+   "blurb": "合成氨消耗全球约1.4%能源、排放约2%温室气体。MIT研究发现，锂介导氮还原（LiNRR）其实很多电解质都能用，只要针对特定电解质优化反应条件就能提效。",
+   "tags": [
+    "合成氨",
+    "电化学",
+    "氮还原"
+   ],
+   "field": "化学工程",
+   "title_en": "Study opens a route toward more sustainable ammonia production",
+   "source": "MIT News 化学",
+   "kind": "news",
+   "link": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "doi": null,
+   "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+   "authors": "Anne Trafton | MIT News",
+   "id": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221"
+  },
+  {
+   "title_zh": "锂析出藏不住：三电极加核磁现形",
+   "blurb": "首次同时用operando 7Li NMR和三电极电化学实时观察快充时的锂析出。NMR能区分析出的锂金属、锂硅合金和锂石墨插层化合物，并分析析出后有多少锂金属自发溶回负极（可逆析锂）。",
+   "tags": [
+    "电池",
+    "核磁共振",
+    "锂析出"
+   ],
+   "field": "分析化学",
+   "title_en": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
+   "source": "ACS Energy Letters",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acsenergylett.6c02977",
+   "doi": "10.1021/acsenergylett.6c02977",
+   "image": null,
+   "authors": "Zoya Sadighi, Ramesh Chandra Sahoo, Emma G. Magee, Aiman Quadiri, Kevin J. Sanders, Jing Gao",
+   "id": "10.1021/acsenergylett.6c02977"
+  },
+  {
+   "title_zh": "“永久化学品”高温下怎么断，看清了",
+   "blurb": "科学家捕捉到PFAS在极端高温下分解的 elusive 化学反应，揭示了“永久化学品”断裂的路径。这可能帮助更有效地销毁PFAS，同时减少有害副产物、能耗和处理成本。",
+   "tags": [
+    "PFAS",
+    "环境化学",
+    "降解"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Scientists discover a hidden weakness in “forever chemicals”",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/flame-based-mass-spectrometry.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+  },
+  {
+   "title_zh": "磁铁筛酶：试管里做定向进化",
+   "blurb": "GENie平台用His6标签肽修饰的氧化铁纳米颗粒和Fe3+沉积的大肠杆菌建立表型-基因型关联，把酶活变成可磁捕获性质，磁分离并行筛选超过10^7个变体每秒。半乳糖氧化酶催化效率最高提升26倍。",
+   "tags": [
+    "定向进化",
+    "酶",
+    "高通量筛选"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Magnetic Ultra‐High‐Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2818500?af=R",
+   "doi": "10.1002/anie.2818500",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/76568424-b446-48fd-9b30-c198eb1da45b/anie76295-gra-0001-m.png",
+   "authors": "Lilin Feng, \nMaochao Mao, \nUlrich Schwaneberg",
+   "id": "10.1002/anie.2818500"
+  },
+  {
+   "title_zh": "不用稀土，也能做夜光材料",
+   "blurb": "研究者揭示了制造更高效、更持久有机夜光材料的分子秘密，而且不依赖稀土元素。这可能带来新一代可定制的发光材料，用于安全、安防和传感技术。",
+   "tags": [
+    "发光材料",
+    "有机材料",
+    "夜光"
+   ],
+   "field": "材料化学",
+   "title_en": "Scientists discover a better way to make materials glow in the dark",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+  }
+ ],
+ "fun_fact": {
+  "title": "甘油三硝酸酯不是糖",
+  "text": "诺贝尔发明的炸药叫甘油三硝酸酯，名字来自甘油，但和糖没关系。甘油是丙三醇，三个羟基被硝酸酯化后就成了烈性炸药。"
+ },
+ "stats": {
+  "fetched": 2099,
+  "candidates": 90
+ },
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T13:55:17+08:00"
+}
