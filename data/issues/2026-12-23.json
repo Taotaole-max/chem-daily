@@ -1,0 +1,195 @@
+{
+ "lead": "今天这期有点“氟”气，从电池到烷烃，化学家们都在啃硬骨头。",
+ "items": [
+  {
+   "title_zh": "氟化石墨电池终于能充电了",
+   "blurb": "氟化石墨锂电池能量密度高，但通常充不了电。这项研究在全固态电池里，用溴和碘卤化物电解液实现了可逆的氟嵌入，让这类高能电池有了反复使用的可能。",
+   "tags": [
+    "全固态电池",
+    "氟化学",
+    "锂金属电池"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02814-0",
+   "doi": "10.1038/s41563-026-02814-0",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02814-0/MediaObjects/41563_2026_2814_Fig1_HTML.png",
+   "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei Li, Weiran Zhang, Fu Chen, Xueli Zheng, Chunsheng Wang",
+   "id": "10.1038/s41563-026-02814-0"
+  },
+  {
+   "title_zh": "铁卟啉模仿P450，把烷烃变醇",
+   "blurb": "用分子氧氧化烷烃末端C–H键一直很难。研究者设计了一种同时带“推”和“拉”效应的铁卟啉，让未官能化烷烃的末端C–H键在室温下变成伯醇，转化数超过10^4。",
+   "tags": [
+    "催化氧化",
+    "铁卟啉",
+    "C–H键活化"
+   ],
+   "field": "催化",
+   "title_en": "Catalytic Oxidation of Linear Alkanes to Alcohols Using O2 by an Iron Porphyrin Bearing Both “Push” and “Pull” Effects",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19427",
+   "doi": "10.1021/jacs.6c19427",
+   "image": null,
+   "authors": "Srijan Sengupta, Triparna Roy, Soumya Samanta, Subhabrata Hazra, Sudip Barman, Biman Jana",
+   "id": "10.1021/jacs.6c19427"
+  },
+  {
+   "title_zh": "借多重共振效应，让近红外染料更亮",
+   "blurb": "近红外荧光染料适合生物成像，但亮度通常不如可见光染料。这项工作利用多重共振效应来提升荧光团亮度，为更亮的近红外成像探针提供了一条设计思路。",
+   "tags": [
+    "近红外荧光",
+    "荧光探针",
+    "生物成像"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02289-1",
+   "doi": "10.1038/s41557-026-02289-1",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02289-1/MediaObjects/41557_2026_2289_Figa_HTML.png",
+   "authors": "Xinqi Zhou, Kayla J. Belavek, Ruwen Yin, Yuan Fang, Julia L. McAfee, Lauren Lesiak, Kunyan Zhang, Mao-Rui Cai, Jiang He, Eran Rabani, Graham R. Fleming, Cliff I. Stains, Evan W. Miller",
+   "id": "10.1038/s41557-026-02289-1"
+  },
+  {
+   "title_zh": "MOF晶面选得好，气体分离更给力",
+   "blurb": "混合基质膜里，多孔吸附剂的晶面会怎样影响分离性能，此前不太清楚。研究发现，ZIF-8的某些晶面与聚合物形成界面后，能同时提升小分子混合物的选择性和渗透性。",
+   "tags": [
+    "MOF",
+    "混合基质膜",
+    "气体分离"
+   ],
+   "field": "材料化学",
+   "title_en": "MOF facets determine gas separation performance of mixed-matrix membranes",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s44286-026-00496-8",
+   "doi": "10.1038/s44286-026-00496-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00496-8/MediaObjects/44286_2026_496_Fig1_HTML.png",
+   "authors": "Kumar Varoon Agrawal, Randall Q. Snurr",
+   "id": "10.1038/s44286-026-00496-8"
+  },
+  {
+   "title_zh": "钯催化，把硫安到苯环间位",
+   "blurb": "用钯/降冰片烯协同接力，配合市售吡啶酮配体，首次实现了钯催化的间位C–H硫代。亲电S–N试剂能把芳基和烷基硫基装到苯胺、苄胺衍生物的间位，还能做后续衍生。",
+   "tags": [
+    "钯催化",
+    "间位C–H活化",
+    "硫代反应"
+   ],
+   "field": "有机合成",
+   "title_en": "Pd-Catalyzed meta -C–H Sulfenylation with an Electrophilic S–N Reagent",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20131",
+   "doi": "10.1021/jacs.6c20131",
+   "image": null,
+   "authors": "Hua-Chen Shen, Jian-Ye Zou, Jian-Jun Li, Yichen Wu, Peng Wang",
+   "id": "10.1021/jacs.6c20131"
+  },
+  {
+   "title_zh": "室温无催化剂，把多余硫变成塑料",
+   "blurb": "石油精炼每年副产约700万吨硫，堆着也是负担。这条新闻介绍一种室温、无催化剂的聚合路线，把过剩硫转化成聚合物，思路是给硫找个环保的去处。",
+   "tags": [
+    "硫聚合物",
+    "高分子",
+    "绿色化学"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html"
+  },
+  {
+   "title_zh": "看前100小时，AI预测电解槽寿命",
+   "blurb": "电解槽长期磨损很难提前判断。这条报道说，只用运行前100小时的数据，AI就能帮助预测长期磨损情况，对用可再生电力制燃料和化学品的装置维护有参考价值。",
+   "tags": [
+    "电解槽",
+    "AI预测",
+    "化学工程"
+   ],
+   "field": "化学工程",
+   "title_en": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-predicts-how-long-e.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html"
+  },
+  {
+   "title_zh": "野火一烧，城市PFAS污染变了样",
+   "blurb": "永久化学品PFAS在城市里本就难缠。C&EN报道，2025年洛杉矶县野火后的灰烬中PFAS随处可见，说明野火会重新塑造城市PFAS污染的分布和形态。",
+   "tags": [
+    "PFAS",
+    "野火",
+    "环境化学"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "How urban PFAS pollution is reshaped by wildfire",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/news---PFAS-in-urban-fire-plumes---719450:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Fionna Samuels",
+   "id": "https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "液体里的电子怎么跑，激光来帮忙看",
+   "blurb": "电子在液体中的运动一直是个难看清的问题。这条报道介绍研究者用激光技术，从新角度切入液体中电子运动的阿秒尺度谜题，给物理化学光谱学添了新工具。",
+   "tags": [
+    "阿秒光谱",
+    "电子动力学",
+    "物理化学"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Clearing the water on electron movement in liquids",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/physical-chemistry/laser-tracking-attosecond-electron-movement-liquids/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/News--Clearing-the-water-on-electron-movement-in-liquids---723702:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Sydney Smith",
+   "id": "https://cen.acs.org/physical-chemistry/laser-tracking-attosecond-electron-movement-liquids/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "机器学习势函数，材料模拟的新常规",
+   "blurb": "这篇综述梳理机器学习原子间势（MLIP）从专用模型走向通用工具的过程，覆盖架构、数据训练、基准测试和材料应用，还讨论了长程静电、色散和磁性等扩展方向。",
+   "tags": [
+    "机器学习势",
+    "材料模拟",
+    "计算化学"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials",
+   "source": "Chemical Reviews",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acs.chemrev.6c00401",
+   "doi": "10.1021/acs.chemrev.6c00401",
+   "image": null,
+   "authors": "Tsz Wai Ko, Runze Liu, Atul C. Thakur, Zihan Yu, Yury Lysogorskiy, Luis Barroso-Luque",
+   "id": "10.1021/acs.chemrev.6c00401"
+  }
+ ],
+ "fun_fact": {
+  "title": "水为什么能溶解这么多东西",
+  "text": "水分子是弯的，正负电荷中心不重合，所以极性很强。它既能和离子打交道，又能靠氢键拉住极性分子，于是成了化学实验室里最常用的溶剂。"
+ },
+ "stats": {
+  "fetched": 1980,
+  "candidates": 90
+ },
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T13:12:02+08:00"
+}
