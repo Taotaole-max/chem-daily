@@ -1,0 +1,102 @@
+{
+ "title": "产甲烷酶结构终于揭晓了🧬",
+ "cover_title": "产甲烷酶活性结构揭晓",
+ "cover_lines": [
+  "产甲烷酶活性结构揭晓",
+  "合金电极稳住高阻态忆阻器",
+  "自组装分子匀化宽带隙钙钛矿"
+ ],
+ "body": "今天这条Nature把产甲烷的最后一块拼图补上了，顺便还有几个材料方向的进展挺有意思。\n\n1️⃣ 产甲烷菌靠甲基辅酶M还原酶（MCR）产甲烷，这篇Nature解析了含Ni(I)的活性态结构，发现水介导的辅因子重排触发蛋白整体构象变化，并促成C-H键的形成与断裂，从分子层面看清了产甲烷机制（Nature）。\n\n2️⃣ 高阻态忆阻器一直不稳，这篇Nature Materials把钌电极和铂合金化，让器件在高阻态稳定开关，做成晶圆级阵列后跑医学光谱分类任务，能耗比传统忆阻器阵列低两个数量级以上（Nature Materials）。\n\n3️⃣ 宽带隙钙钛矿里A位阳离子纵向分布不均，拖累电池稳定性，这篇Nature Energy在墨水中加自组装分子，选择性跟阳离子作用，让结晶动力学更均衡，用于空气环境制备的钙钛矿-有机叠层组件（Nature Energy）。\n\n4️⃣ 海水电解的催化剂-基底界面容易被气泡和氯离子搞坏，这篇Advanced Materials用羧基化聚吡咯做中间层，既当化学胶水又当阴离子盾，模仿海洋湿粘附和红树林排盐，让NiFe层状双氢氧化物电极在安培级电流下稳定运行超过500小时（Advanced Materials）。\n\n你最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "产甲烷",
+  "忆阻器",
+  "钙钛矿",
+  "海水电解",
+  "力致变色",
+  "文献分享"
+ ],
+ "id": "2026-12-24",
+ "kind": "daily",
+ "date": "2026-12-24",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月24日 周四",
+   "title": "产甲烷酶活性结构揭晓",
+   "lines": [
+    "产甲烷酶活性结构揭晓",
+    "合金电极稳住高阻态忆阻器",
+    "自组装分子匀化宽带隙钙钛矿"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11442-2/MediaObjects/41586_2026_11442_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02842-w/MediaObjects/41563_2026_2842_Fig1_HTML.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02140-4/MediaObjects/41560_2026_2140_Fig1_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "产甲烷酶的活性结构揭晓",
+   "text": "地球上的甲烷大多来自产甲烷菌，关键酶是甲基辅酶M还原酶（MCR）。这篇Nature解析了含Ni(I)的活性态结构，发现水介导的辅因子重排触发蛋白整体构象变化，并促成C-H键的形成与断裂，为产甲烷机制提供分子层面的见解。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11442-2/MediaObjects/41586_2026_11442_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "合金电极稳住高阻态忆阻器",
+   "text": "高阻态忆阻器对存内计算很重要，但一直不好做稳。这篇Nature Materials把钌电极和铂合金化，让器件能在高阻态稳定开关，做成晶圆级阵列后跑医学光谱分类任务，阵列能耗比传统忆阻器阵列低两个数量级以上。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02842-w/MediaObjects/41563_2026_2842_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "自组装分子匀化宽带隙钙钛矿",
+   "text": "宽带隙钙钛矿里A位阳离子纵向分布不均，会拖累太阳能电池稳定性。这篇Nature Energy在钙钛矿墨水中加入自组装分子，选择性跟阳离子作用，让结晶动力学更均衡，用于空气环境制备的钙钛矿-有机叠层组件。",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "title_en": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02140-4/MediaObjects/41560_2026_2140_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学工程",
+   "title": "仿红树林界面让海水电解更耐用",
+   "text": "海水电解的催化剂-基底界面容易被气泡和氯离子搞坏。这篇Advanced Materials用羧基化聚吡咯做中间层，既当化学胶水又当阴离子盾，模仿海洋湿粘附和红树林排盐，让NiFe层状双氢氧化物电极在安培级电流下稳定运行超过500小时。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "A Wet‐Adhesion and Ion‐Exclusion Interphase for Durable Seawater Electrolysis",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5d79a9a1-aaf9-4130-aca0-0497dd9cd8c5/adma76133-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "力致变色聚合物有了更简单做法",
+   "text": "聚合物 mechanochemistry（机械化学）研究机械力如何触发化学反应，比如拉伸时变色，记录受力历史。这篇Phys.org新闻介绍了一条更简单的路线来制备这类力致变色聚合物，让塑料能“告诉”你它被拉过、压过或损伤过。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "A simpler route to polymers that change color under mechanical force",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-simpler-route-to-pol.jpg"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "lead": "今天份的化学新闻：从甲烷生成到海水制氢，还有会变色的塑料。",
+ "items": [
+  {
+   "title_zh": "产甲烷酶的活性结构揭晓",
+   "blurb": "地球上的甲烷大多来自产甲烷菌，关键酶是甲基辅酶M还原酶（MCR）。这篇Nature解析了含Ni(I)的活性态结构，发现水介导的辅因子重排触发蛋白整体构象变化，并促成C-H键的形成与断裂，为产甲烷机制提供分子层面的见解。",
+   "tags": [
+    "化学生物学",
+    "酶结构",
+    "产甲烷"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11442-2",
+   "doi": "10.1038/s41586-026-11442-2",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11442-2/MediaObjects/41586_2026_11442_Fig1_HTML.png",
+   "authors": "Christopher J. Ohmer, Macon J. Abernathy, Darya Marchany-Rivera, David G. Villarreal, Philipp S. Simon, Artem Lyubimov, Asmit Bhowmick, Anjali Patwardhan, Kuntal Chatterjee, Hiroki Makita, Vandana Tiw",
+   "id": "10.1038/s41586-026-11442-2"
+  },
+  {
+   "title_zh": "电场驱动氧气与双键成四元环",
+   "blurb": "氧气与普通C=C双键直接环加成很难，因为三重态氧有自旋限制。这篇JACS用高压电喷雾把氧气活化成超氧阴离子（O2•-），在温和条件下与不饱和脂质发生形式[2+2]环加成，生成1,2-二氧杂环丁烷，碎片离子还能精确定位双键位置。",
+   "tags": [
+    "有机合成",
+    "电喷雾",
+    "脂质分析"
+   ],
+   "field": "有机合成",
+   "title_en": "Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21293",
+   "doi": "10.1021/jacs.6c21293",
+   "image": null,
+   "authors": "Shiqi Wei, Liwen Liang, Yao Qian, Qirui Yu, Shuai Li, Xiaoxiao Ma",
+   "id": "10.1021/jacs.6c21293"
+  },
+  {
+   "title_zh": "钯催化“重链行走”做氘代",
+   "blurb": "想给长碳链上多个氘？以前条件挺苛刻。这篇Chem报道钯催化的迭代“重链行走”策略，用便宜的D2O就能在长碳链上实现高氘代率，官能团兼容性广，可克级放大，有些底物室温下就能标。",
+   "tags": [
+    "有机合成",
+    "氘代标记",
+    "钯催化"
+   ],
+   "field": "有机合成",
+   "title_en": "Multiple deuterium labeling of aliphatic C–H bonds via palladium-catalyzed iterative “heavy chain walking”",
+   "source": "Chem",
+   "kind": "paper",
+   "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00441-9?rss=yes",
+   "doi": "10.1016/j.chempr.2026.103375",
+   "image": null,
+   "authors": "Florian Bourriquen, Loris Geminiani, Germán López Robledo, Rafał Kusy, Helfried Neumann, Jean-François Soulé, Kathrin Junge, Matthias Beller",
+   "id": "10.1016/j.chempr.2026.103375"
+  },
+  {
+   "title_zh": "合金电极稳住高阻态忆阻器",
+   "blurb": "高阻态忆阻器对存内计算很重要，但一直不好做稳。这篇Nature Materials把钌电极和铂合金化，让器件能在高阻态稳定开关，做成晶圆级阵列后跑医学光谱分类任务，阵列能耗比传统忆阻器阵列低两个数量级以上。",
+   "tags": [
+    "材料化学",
+    "忆阻器",
+    "存内计算"
+   ],
+   "field": "材料化学",
+   "title_en": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41563-026-02842-w",
+   "doi": "10.1038/s41563-026-02842-w",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02842-w/MediaObjects/41563_2026_2842_Fig1_HTML.png",
+   "authors": "",
+   "id": "10.1038/s41563-026-02842-w"
+  },
+  {
+   "title_zh": "自组装分子匀化宽带隙钙钛矿",
+   "blurb": "宽带隙钙钛矿里A位阳离子纵向分布不均，会拖累太阳能电池稳定性。这篇Nature Energy在钙钛矿墨水中加入自组装分子，选择性跟阳离子作用，让结晶动力学更均衡，用于空气环境制备的钙钛矿-有机叠层组件。",
+   "tags": [
+    "能源材料",
+    "钙钛矿",
+    "叠层太阳能电池"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+   "source": "Nature Energy",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41560-026-02140-4",
+   "doi": "10.1038/s41560-026-02140-4",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02140-4/MediaObjects/41560_2026_2140_Fig1_HTML.png",
+   "authors": "Xiaodong Hu, Xiaoxiao Peng, Feifei Wang, Sanwan Liu, Chaoyue Zhao, Lingyuan Wang, Yu Zhao, Jian-An Li, Yaoyao Zhang, Xinsheng Tang, Yangyang Liu, Xiaoyu Shi, Tianxiao Liu, Siwei Luo, Ze-Fan Yao, Wei W",
+   "id": "10.1038/s41560-026-02140-4"
+  },
+  {
+   "title_zh": "仿红树林界面让海水电解更耐用",
+   "blurb": "海水电解的催化剂-基底界面容易被气泡和氯离子搞坏。这篇Advanced Materials用羧基化聚吡咯做中间层，既当化学胶水又当阴离子盾，模仿海洋湿粘附和红树林排盐，让NiFe层状双氢氧化物电极在安培级电流下稳定运行超过500小时。",
+   "tags": [
+    "化学工程",
+    "海水电解",
+    "界面工程"
+   ],
+   "field": "化学工程",
+   "title_en": "A Wet‐Adhesion and Ion‐Exclusion Interphase for Durable Seawater Electrolysis",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76133?af=R",
+   "doi": "10.1002/adma.76133",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5d79a9a1-aaf9-4130-aca0-0497dd9cd8c5/adma76133-gra-0001-m.png",
+   "authors": "Bowei Zhou, \nYebin Zou, \nHongyuan Wang, \nFei Wei, \nZihao Wu, \nDongliang Zhang, \nJiaming Huang, \nDingzhi Du, \nKangkang Tong, \nXia Long, \nLimin Qi, \nXufang Qian, \nYixin Zhao",
+   "id": "10.1002/adma.76133"
+  },
+  {
+   "title_zh": "给近红外染料换个给体位置",
+   "blurb": "近红外荧光染料容易通过分子振动把激发态能量耗掉，亮度上不去。这篇Nature Chemistry借鉴“多重共振效应”的设计思路，精心安排电子给体的位置来抑制这种能量损失，为设计更亮的近红外染料开了条新路。",
+   "tags": [
+    "物理化学",
+    "近红外荧光",
+    "分子设计"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Boosting near-infrared emission by strategic donor placement",
+   "source": "Nature Chemistry",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41557-026-02309-0",
+   "doi": "10.1038/s41557-026-02309-0",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41557-026-02309-0/MediaObjects/41557_2026_2309_Fig1_HTML.png",
+   "authors": "Zhongtian Yang, Zhixing Chen",
+   "id": "10.1038/s41557-026-02309-0"
+  },
+  {
+   "title_zh": "脉冲稳住单原子锗铜催化产尿素",
+   "blurb": "电催化CO2和硝酸根共还原制尿素，活性和稳定性都不够。这篇JACS在CuO上原子级分散锗，配合脉冲电解，超过5000小时保持稳定，尿素产率508.7 mmol gcat–1 h–1，Ge/Cu双位点促进CO2吸附和C–N偶联。",
+   "tags": [
+    "催化",
+    "电合成",
+    "尿素"
+   ],
+   "field": "催化",
+   "title_en": "Promoted C–N Coupling on Pulse-Stabilized Single-Atom Ge-Decorated CuO for Efficient Urea Electrosynthesis beyond 5000 h",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19489",
+   "doi": "10.1021/jacs.6c19489",
+   "image": null,
+   "authors": "Jixian Hu, Jiarui Liu, Tanyuan Wang, Shuxia Liu, Hao Shi, Zijie Lin",
+   "id": "10.1021/jacs.6c19489"
+  },
+  {
+   "title_zh": "去甲肾上腺素化修饰遍布细胞",
+   "blurb": "去甲肾上腺素（NE）除了经典信号传导，还能修饰蛋白质。这篇JACS开发基于酸催化脱水和1,6-加成的生物偶联化学，选择性标记并富集内源NE化蛋白，发现这是一种广泛存在的翻译后修饰，会影响包括PTPN11在内的酶活性。",
+   "tags": [
+    "化学生物学",
+    "蛋白质修饰",
+    "生物偶联"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Chemoselective Bioconjugation Reveals Norepinephrinylation (NEylation) as a Widespread Post-Translational Modification in Cells",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c22746",
+   "doi": "10.1021/jacs.6c22746",
+   "image": null,
+   "authors": "Zeng Lin, Xingyu Ma, Zhengjun Cai, Yunpeng Bai, Qianyue Wang, Huapeng Li",
+   "id": "10.1021/jacs.6c22746"
+  },
+  {
+   "title_zh": "力致变色聚合物有了更简单做法",
+   "blurb": "聚合物 mechanochemistry（机械化学）研究机械力如何触发化学反应，比如拉伸时变色，记录受力历史。这篇Phys.org新闻介绍了一条更简单的路线来制备这类力致变色聚合物，让塑料能“告诉”你它被拉过、压过或损伤过。",
+   "tags": [
+    "高分子",
+    "力化学",
+    "智能材料"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "A simpler route to polymers that change color under mechanical force",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-simpler-route-to-pol.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水分子键角不是180度",
+  "text": "水分子中两个O-H键的夹角约为104.5度，而不是很多人以为的直线。这是因为氧原子上两对孤对电子的排斥比成键电子对更强，把两个氢原子“挤”得更近。这个角度让水分子有极性，也是水能溶解这么多物质的原因之一。"
+ },
+ "stats": {
+  "fetched": 1958,
+  "candidates": 90
+ },
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T13:17:58+08:00"
+}
