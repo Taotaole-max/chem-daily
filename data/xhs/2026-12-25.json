@@ -1,0 +1,102 @@
+{
+ "title": "光催化克级合成氨基酸？今日化学圈猛料",
+ "cover_title": "光催化串联位点克级合成氨基酸",
+ "cover_lines": [
+  "丙氨酸产率133.81，选择性9",
+  "室温光激发Pd催化酰胺Heck反",
+  "首个Sc(II) NHC配合物，"
+ ],
+ "body": "今天这几条挺硬核，有克级合成也有新配合物，刷到就是赚到。\n\n1️⃣ 光催化串联位点克级合成氨基酸：设计了一种光催化氧化还原串联位点，在Pd1-CdS/SiO2上从α-羟基酸合成α-氨基酸，连续流反应器里丙氨酸产率133.81 mmol gCdS−1 h−1，选择性94.29%。（Angewandte Chemie）\n\n2️⃣ 室温光激发Pd催化酰胺Heck反应：首次实现室温下Pd催化氨基甲酰氯与乙烯基芳烃的分子间酰胺Heck反应，合成α,β-不饱和酰胺，光照绕开了脱羰难题，单取代芳烃的E选择性很好。（Angewandte Chemie）\n\n3️⃣ 首个Sc(II) NHC配合物：合成出首个Sc(II)的N-杂环卡宾配合物，还拿到了它的CO加合物，两者45Sc超精细耦合常数差别很大（263.4 vs 53.1 MHz），DFT算了原因，对量子比特设计有参考。（Angewandte Chemie）\n\n4️⃣ 冷冻OrbiSIMS量化脂质纳米颗粒：用冷冻Orbitrap二次离子质谱无标记量化RNA脂质纳米颗粒表面四种脂质的组成和取向，神经网络模型预测组成，平均绝对误差14 mol%。（Advanced Materials）\n\n你最近在做什么方向？评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "光催化",
+  "有机合成",
+  "配合物",
+  "分析化学",
+  "高分子",
+  "文献分享"
+ ],
+ "id": "2026-12-25",
+ "kind": "daily",
+ "date": "2026-12-25",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月25日 周五",
+   "title": "光催化串联位点克级合成氨基酸",
+   "lines": [
+    "丙氨酸产率133.81，选择性9",
+    "室温光激发Pd催化酰胺Heck反",
+    "首个Sc(II) NHC配合物，"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/24e541ed-f9d6-4781-9311-0e1073698e6b/anie76375-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/66a1c0a3-d71c-4c7b-a51b-27f181da180f/anie76335-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/d44e939b-d049-49cc-ae3f-eda0e23b54ed/anie76359-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "催化",
+   "title": "光催化串联位点克级合成氨基酸",
+   "text": "设计光催化氧化还原串联位点（PRTS），在Pd1-CdS/SiO2上从α-羟基酸合成α-氨基酸。连续流反应器里丙氨酸产率133.81 mmol gCdS−1 h−1，选择性94.29%。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/24e541ed-f9d6-4781-9311-0e1073698e6b/anie76375-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "有机合成",
+   "title": "室温光激发Pd催化酰胺Heck反应",
+   "text": "首次实现室温下Pd催化氨基甲酰氯与乙烯基芳烃的分子间酰胺Heck反应，合成α,β-不饱和酰胺。光照绕开了脱羰难题，单取代芳烃的E选择性很好。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Photoexcited Pd‐Catalyzed Intermolecular Amide‐Heck Coupling of Carbamoyl Chlorides",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/66a1c0a3-d71c-4c7b-a51b-27f181da180f/anie76335-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "无机与配位",
+   "title": "首个Sc(II) NHC配合物",
+   "text": "合成出首个Sc(II)的N-杂环卡宾（NHC）配合物，还拿到了它的CO加合物。两者45Sc超精细耦合常数差别很大（263.4 vs 53.1 MHz），DFT算了原因，对量子比特设计有参考。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Synthesis and Structure of Sc(II) N‐Heterocyclic Carbene and Carbene Carbonyl Complexes",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d44e939b-d049-49cc-ae3f-eda0e23b54ed/anie76359-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "分析化学",
+   "title": "冷冻OrbiSIMS量化脂质纳米颗粒",
+   "text": "用冷冻Orbitrap二次离子质谱（Q-Cryo-OrbiSIMS）无标记量化RNA脂质纳米颗粒（LNP）表面四种脂质的组成和取向。神经网络模型预测组成，平均绝对误差14 mol%。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0706e522-f2e0-46cc-bca3-3eff3a8ff6c1/adma76239-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "铝催化做出超长链含硫塑料",
+   "text": "拜罗伊特大学和KIT用铝催化剂合成含硫塑料，聚合物链特别长，更适合工业加工。这类塑料可回收，具体性能摘要没细说，但长链本身是个突破。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg"
+  }
+ ]
+}

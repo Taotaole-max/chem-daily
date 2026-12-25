@@ -638,3 +638,13 @@ https://cen.acs.org/physical-chemistry/laser-tracking-attosecond-electron-moveme
 10.1021/jacs.6c19489
 10.1021/jacs.6c22746
 https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html
+10.1126/science.aej3009
+10.1038/d41586-026-04096-7
+10.1126/science.aei7982
+10.1039/d6ee06047a
+10.1002/anie-26-24818
+10.1002/anie.1910911
+10.1002/anie.6921386
+10.1002/adma.76239
+10.1021/jacs.6c14801
+https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html

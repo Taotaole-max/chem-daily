@@ -1,0 +1,195 @@
+{
+ "lead": "今天有AI设计的酶、会跳的甲烷酶，还有铝催化的长链塑料，化学界挺热闹。",
+ "items": [
+  {
+   "title_zh": "零样本设计出双锌金属酶",
+   "blurb": "研究者用进化算法（dEVA）从零设计金属酶，优化催化金属的配位环境。得到的双锌酶能水解磷酸单酯和双酯，速率提升高达3×10^13倍，和天然磷酸酶相当。",
+   "tags": [
+    "酶设计",
+    "金属酶",
+    "催化"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Zero-shot de novo design of a metalloenzyme",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+   "doi": "10.1126/science.aej3009",
+   "image": null,
+   "authors": "Gina El Nesr, Simon L. Dürr, Irimpan I. Mathews, Qi Wen, Kewei Zhao, Ritimukta Sarangi, Ursula Rothlisberger, Fanny Sunden, Po-Ssu Huang",
+   "id": "10.1126/science.aej3009"
+  },
+  {
+   "title_zh": "甲烷生成酶里的“分子地震”",
+   "blurb": "高难度实验解析了产甲烷酶活性状态的结构，为研究氧敏感蛋白提供了蓝图。具体细节摘要没多说，但这类酶在厌氧产甲烷里很关键。",
+   "tags": [
+    "甲烷酶",
+    "结构生物学",
+    "氧敏感蛋白"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/d41586-026-04096-7",
+   "doi": "10.1038/d41586-026-04096-7",
+   "image": null,
+   "authors": "Sabine Botha, Christina Schmidt",
+   "id": "10.1038/d41586-026-04096-7"
+  },
+  {
+   "title_zh": "电场让自组装分子更整齐",
+   "blurb": "用电场均一化自组装分子，做出高效耐用的钙钛矿组件。摘要只有卷期信息，具体数据没给，但方向是钙钛矿光伏的稳定性。",
+   "tags": [
+    "钙钛矿",
+    "自组装",
+    "光伏"
+   ],
+   "field": "材料化学",
+   "title_en": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+   "doi": "10.1126/science.aei7982",
+   "image": null,
+   "authors": "Yangyang Liu, Zhen-Yang Suo, Jian-An Li, Yaoyao Zhang, Xiaowei Li, Lingyuan Wang, Tianxiao Liu, Jing Cao, Zijia Li, Wei Wang, Feng Gao, Shangshang Chen",
+   "id": "10.1126/science.aei7982"
+  },
+  {
+   "title_zh": "可见光驱动空气CO2裂解",
+   "blurb": "把气相直接空气捕集（DAC）和光催化CO2裂解（CO2U）集成，用Z型光催化剂在流动反应器里转化大气中的CO2和水分。人工光合作用又进一步。",
+   "tags": [
+    "光催化",
+    "二氧化碳转化",
+    "直接空气捕集"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Atmospheric CO 2 splitting using a visible light-driven Z-scheme photocatalyst in a gas-phase flow reactor",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee06047a",
+   "doi": "10.1039/d6ee06047a",
+   "image": null,
+   "authors": "Ariffin Bin Mohamad Annuar, Ji Woo Park, Yongpeng Liu, Yuichi Yamaguchi, Hamish W. MacLeod, Sayan Kar",
+   "id": "10.1039/d6ee06047a"
+  },
+  {
+   "title_zh": "光催化串联位点克级合成氨基酸",
+   "blurb": "设计光催化氧化还原串联位点（PRTS），在Pd1-CdS/SiO2上从α-羟基酸合成α-氨基酸。连续流反应器里丙氨酸产率133.81 mmol gCdS−1 h−1，选择性94.29%。",
+   "tags": [
+    "光催化",
+    "氨基酸合成",
+    "连续流"
+   ],
+   "field": "催化",
+   "title_en": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24818?af=R",
+   "doi": "10.1002/anie-26-24818",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/24e541ed-f9d6-4781-9311-0e1073698e6b/anie76375-gra-0001-m.png",
+   "authors": "Junchi Xu, \nQuan Shui, \nZilong Li, \nShenghe Si, \nGuangyao Zhai, \nXiaomin Ji, \nAobo Chen, \nChuanjian Wang, \nJixin Wang, \nHaifeng Lv, \nYangguang Hu, \nXiaojun Wu, \nHangxun Xu, \nLi Song, \nChao Gao, \nYujie",
+   "id": "10.1002/anie-26-24818"
+  },
+  {
+   "title_zh": "室温光激发Pd催化酰胺Heck反应",
+   "blurb": "首次实现室温下Pd催化氨基甲酰氯与乙烯基芳烃的分子间酰胺Heck反应，合成α,β-不饱和酰胺。光照绕开了脱羰难题，单取代芳烃的E选择性很好。",
+   "tags": [
+    "Heck反应",
+    "钯催化",
+    "光化学"
+   ],
+   "field": "有机合成",
+   "title_en": "Photoexcited Pd‐Catalyzed Intermolecular Amide‐Heck Coupling of Carbamoyl Chlorides",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1910911?af=R",
+   "doi": "10.1002/anie.1910911",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/66a1c0a3-d71c-4c7b-a51b-27f181da180f/anie76335-gra-0001-m.png",
+   "authors": "Vidhyadhar Patil, \nSudip Maiti, \nPintu Ghosh, \nHeba Kashmery, \nDebabrata Maiti",
+   "id": "10.1002/anie.1910911"
+  },
+  {
+   "title_zh": "首个Sc(II) NHC配合物",
+   "blurb": "合成出首个Sc(II)的N-杂环卡宾（NHC）配合物，还拿到了它的CO加合物。两者45Sc超精细耦合常数差别很大（263.4 vs 53.1 MHz），DFT算了原因，对量子比特设计有参考。",
+   "tags": [
+    "钪配合物",
+    "卡宾",
+    "量子比特"
+   ],
+   "field": "无机与配位",
+   "title_en": "Synthesis and Structure of Sc(II) N‐Heterocyclic Carbene and Carbene Carbonyl Complexes",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6921386?af=R",
+   "doi": "10.1002/anie.6921386",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/d44e939b-d049-49cc-ae3f-eda0e23b54ed/anie76359-gra-0001-m.png",
+   "authors": "Jonah P. Stiel, \nEric Ma, \nVivian J. Yuen, \nThomas N. Pennella, \nEllie K. Byun, \nJoseph W. Ziller, \nFilipp Furche, \nWilliam J. Evans",
+   "id": "10.1002/anie.6921386"
+  },
+  {
+   "title_zh": "冷冻OrbiSIMS量化脂质纳米颗粒",
+   "blurb": "用冷冻Orbitrap二次离子质谱（Q-Cryo-OrbiSIMS）无标记量化RNA脂质纳米颗粒（LNP）表面四种脂质的组成和取向。神经网络模型预测组成，平均绝对误差14 mol%。",
+   "tags": [
+    "脂质纳米颗粒",
+    "质谱",
+    "RNA递送"
+   ],
+   "field": "分析化学",
+   "title_en": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76239?af=R",
+   "doi": "10.1002/adma.76239",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0706e522-f2e0-46cc-bca3-3eff3a8ff6c1/adma76239-gra-0001-m.png",
+   "authors": "Joseph W. Roberts, \nAnna M. Kotowska, \nEduardo Aguilar‐Bejarano, \nEvan Collins, \nJacob Witten, \nAlexandra Howard, \nAndrew L. Hook, \nDavid A. Winkler, \nKaren E. Alvey, \nIan Cardillo‐Zallo, \nMichael Fay",
+   "id": "10.1002/adma.76239"
+  },
+  {
+   "title_zh": "机器学习筛拓扑电催化剂",
+   "blurb": "从8889种拓扑材料里，结合第一性原理和机器学习找析氢反应（HER）催化剂，筛出45种高效材料，其中11种不含贵金属。表面能和d带中心加拓扑能窗是互补描述符。",
+   "tags": [
+    "拓扑材料",
+    "析氢反应",
+    "机器学习"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Machine-Learning-Guided Discovery of Topological Electrocatalysts via Complementary Geometric and Electronic Descriptors",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c14801",
+   "doi": "10.1021/jacs.6c14801",
+   "image": null,
+   "authors": "Jie Zhan, Dandan Ma, Shenyue Li, Haotian Song, Cancan Huang, Juntao Huo",
+   "id": "10.1021/jacs.6c14801"
+  },
+  {
+   "title_zh": "铝催化做出超长链含硫塑料",
+   "blurb": "拜罗伊特大学和KIT用铝催化剂合成含硫塑料，聚合物链特别长，更适合工业加工。这类塑料可回收，具体性能摘要没细说，但长链本身是个突破。",
+   "tags": [
+    "含硫塑料",
+    "铝催化",
+    "可回收高分子"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水为什么能灭火？",
+  "text": "水灭火不只靠降温。水受热汽化体积膨胀约1700倍，大量水蒸气稀释氧气，同时水蒸气比空气重，会覆盖在燃烧物表面隔绝氧气。"
+ },
+ "stats": {
+  "fetched": 1922,
+  "candidates": 90
+ },
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T13:03:01+08:00"
+}
