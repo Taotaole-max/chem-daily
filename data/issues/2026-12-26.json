@@ -1,0 +1,195 @@
+{
+ "lead": "今天从土星内核聊到土星橡胶，化学的浪漫就是不挑对象。",
+ "items": [
+  {
+   "title_zh": "蛋白质当模板，氧化物按图纸长",
+   "blurb": "研究者用从头设计（de novo design）加筛选，找到能引导特定金属氧化物矿化的蛋白质界面，包括生物界没有的材料。两个界面在通常长磁铁矿的条件下催出赤铁矿，三个界面在常规肽失效时促成氧化锌成核，冷冻电镜还看到界面旁的原子密度。",
+   "tags": [
+    "蛋白质设计",
+    "矿化",
+    "材料化学"
+   ],
+   "field": "材料化学",
+   "title_en": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+   "doi": "10.1126/science.aef4193",
+   "image": null,
+   "authors": "Amijai Saragovi, Harley Pyles, Evelyn B. Huddy, Andrew J. Borst, Nikita Hanikel, Paul S. Kwon, Fátima A. Dávila-Hernández, Xinqi Li, Alexis Courbet, Ryan D. Kibler, Wenzhao Dai, Lukasz Goldschmidt, Di",
+   "id": "10.1126/science.aef4193"
+  },
+  {
+   "title_zh": "铜催化拆苯环，骨架重新拼",
+   "blurb": "苯环的C–C键向来难动，这篇用吡啶当导向基、铜催化，选择性打开未活化苯环并重建骨架。把π共轭从单单元扩到多单元后，拿到发光可调至近红外二区的聚集诱导发光（AIE）材料，并展示光热治疗与成像潜力。",
+   "tags": [
+    "有机合成",
+    "苯环开环",
+    "AIE"
+   ],
+   "field": "有机合成",
+   "title_en": "Directed Benzene Ring-Opening for Skeletal Reconstruction",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21640",
+   "doi": "10.1021/jacs.6c21640",
+   "image": null,
+   "authors": "Hongwei Shi, Han Yang, Ziwei Deng, Shuyuan Tang, Junhong Meng, Yilei Huang",
+   "id": "10.1021/jacs.6c21640"
+  },
+  {
+   "title_zh": "羧酸的碳别扔，拿来拼手性酮",
+   "blurb": "常见羧酸转化会把羧基碳变成CO₂放掉，这篇受一氧化碳脱氢酶/乙酰辅酶A合成酶启发，用电化学镍催化做转羰基化。电化学质子耦合电子转移把羧基碳塞进镍结合羰基中间体，再经配体接力与烯烃、卤代烷三组分偶联，高对映选择性得到手性二烷基酮。",
+   "tags": [
+    "电化学",
+    "镍催化",
+    "手性酮"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c25011",
+   "doi": "10.1021/jacs.6c25011",
+   "image": null,
+   "authors": "Yu-Jia Chen, Da Wang, Chen Liang, Neng-Quan Jiang, Chao Fan, Qi-Lin Zhou",
+   "id": "10.1021/jacs.6c25011"
+  },
+  {
+   "title_zh": "给钙钛矿上锁，铅硫配位稳晶格",
+   "blurb": "三维有机金属卤化物钙钛矿（3D OMHP）怕离子迁移，这篇报道首个三维有机硫-碘钙钛矿MTPA₂Pb₃I₈，用Pb─S配位键把晶格锁住。表观活化能0.82 eV，高于MAPbI₃的0.63 eV；室温存放5个月仍能成像，298–353 K下也稳定，单晶探测器响应度4.61 A W⁻¹。",
+   "tags": [
+    "钙钛矿",
+    "光探测",
+    "稳定性"
+   ],
+   "field": "材料化学",
+   "title_en": "Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8874744?af=R",
+   "doi": "10.1002/anie.8874744",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/2ecdaf80-d14d-4773-bf69-c3c41acb2016/anie76215-gra-0001-m.png",
+   "authors": "Peixuan Zhu, \nKuanhai Li, \nZhiwei Sun, \nZeng‐Kui Zhu, \nPanpan Yu, \nJin Hu, \nShuguang Deng, \nHaodong Ge, \nJunhua Luo",
+   "id": "10.1002/anie.8874744"
+  },
+  {
+   "title_zh": "灯笼形有机笼，纯水里造双氧水",
+   "blurb": "乙烯撑连接的有机笼合成难，这篇用季铵化促进的羟醛与Knoevenagel缩合，一锅法做出首批离子型乙烯撑多孔有机笼（VPOC）。卟啉帽提供光敏单元，C=C键耐水解，笼腔高约2 nm、体积约1500 Å³，纯水即可光催化产H₂O₂。",
+   "tags": [
+    "多孔有机笼",
+    "光催化",
+    "H2O2"
+   ],
+   "field": "催化",
+   "title_en": "Ionic Vinylene‐Linked Porous Organic Cages for Photocatalytic H2O2 Generation",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24392?af=R",
+   "doi": "10.1002/anie-26-24392",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/bba51562-ef4e-4a63-a2e2-d8419732a0bb/anie76324-gra-0001-m.png",
+   "authors": "Jiajun Feng, \nMiao Yang, \nWenjing Wang, \nKongzhao Su, \nDaqiang Yuan",
+   "id": "10.1002/anie-26-24392"
+  },
+  {
+   "title_zh": "大模型帮费托合成读了一百年文献",
+   "blurb": "费托合成（FTS）研究了一个多世纪，文献多到读不完。研究者用大语言模型（LLM）在专家监督下筛选并抽取过去百年12000多篇文献的数据，统计出主要趋势，也指出高烯烃选择性与低CO₂选择性难以兼得；按质量归一化时，Ru基催化剂在时空收率上并未压倒Fe基。",
+   "tags": [
+    "大语言模型",
+    "费托合成",
+    "文献挖掘"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17593",
+   "doi": "10.1021/jacs.6c17593",
+   "image": null,
+   "authors": "Yuchen Li, Haoran Yang, Wei Sun, Jian-Wen Zhao, Yuandong Cai, Tingting Diao",
+   "id": "10.1021/jacs.6c17593"
+  },
+  {
+   "title_zh": "超分子光敏剂，把超氧变成羟基自由基",
+   "blurb": "I型光动力疗法在缺氧肿瘤里效率受限，这篇把BODIPY型光敏剂diBDP和二茂铁装进超分子体系。二茂铁既给电子促进I型电子转移，又当Fenton催化中心，把超氧阴离子经H₂O₂级联转成羟基自由基，引发脂质过氧化和铁死亡，同时消耗胞内还原剂削弱抗氧化防御。",
+   "tags": [
+    "光动力疗法",
+    "铁死亡",
+    "超分子"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "A Supramolecular Photosensitizer Enables Generation of Hydroxyl Radicals for Ferroptosis-Mediated Cancer Therapy",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c19821",
+   "doi": "10.1021/jacs.6c19821",
+   "image": null,
+   "authors": "Yi Lin, Bin-Kai Liu, Li-Ya Niu, Kun-Xu Teng, Qing-Zheng Yang",
+   "id": "10.1021/jacs.6c19821"
+  },
+  {
+   "title_zh": "天然橡胶改一改，柔性电子能回收",
+   "blurb": "天然橡胶（NR）便宜又柔，但化学惰性拖了后腿。这篇用光氧化还原催化对顺-1,4-聚异戊二烯做选择性官能化，不交联也不降解，接上发光和阻燃基团；再靠动态离子交联做出拉伸强度21 ± 2 MPa、拉伸比21 ± 2的弹性体，和PEDOT:PSS复合后可回收，能当机器人运动传感器和电子皮肤。",
+   "tags": [
+    "天然橡胶",
+    "柔性电子",
+    "可回收"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Repurposing Natural Rubber for Sustainable Flexible Electronics",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4770554?af=R",
+   "doi": "10.1002/anie.4770554",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a885d449-b718-4c5b-a3b1-89a4c5f758d7/anie76225-gra-0001-m.png",
+   "authors": "Zongnan Zhang, \nLinkun Liu, \nLuke Chang, \nMengmeng Liu, \nLin Cheng, \nHua Zhong, \nEmmanuela Joshlin Singarimbun, \nMadina Turmagambetova, \nRuofan Du, \nJiong Lu, \nWei Yu, \nBenjamin C. K. Tee, \nYunyan Qiu",
+   "id": "10.1002/anie.4770554"
+  },
+  {
+   "title_zh": "土星深处，一块晶体想破两个老难题",
+   "blurb": "土星内部压力超过100 GPa，约是地球海平面的一百万倍、马里亚纳海沟底部的近一千倍，没人下去测过。那里普通氢被压成翻涌的液态海洋。这块晶体具体破的是哪两个二十年老问题，摘要没细说，但高压物理的看点就在这种极端环境。",
+   "tags": [
+    "高压物理",
+    "土星",
+    "氢"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Powering probes in Saturn's deep interior: How one crystal could break two decades-old barriers",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-powering-probes-saturn-deep-interior.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/powering-probes-in-sat-1.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-powering-probes-saturn-deep-interior.html"
+  },
+  {
+   "title_zh": "海绵捞微塑料，晒太阳顺手洗干净",
+   "blurb": "微塑料在水里会吸附染料、药物残留等污染物，捞上来也难回收。这篇报道一种人造海绵，能捕获微塑料，并借阳光把附着的污染物清掉，为后续回收减负。具体材料与效率摘要未展开，但思路很直接：先捞再洗。",
+   "tags": [
+    "微塑料",
+    "环境化学",
+    "回收"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/manufactured-sponge-tr.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水在4°C密度最大",
+  "text": "液态水在4°C附近密度最大。温度再低，水分子开始形成更多氢键、排列更规整，体积反而略微膨胀。所以冰能浮在水面上，冬天湖面结冰后，湖底还能保住4°C左右的水，鱼才有地方过冬。"
+ },
+ "stats": {
+  "fetched": 1886,
+  "candidates": 90
+ },
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T13:19:23+08:00"
+}

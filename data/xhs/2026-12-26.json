@@ -1,0 +1,102 @@
+{
+ "title": "纯水造双氧水的笼子｜化学日报",
+ "cover_title": "一锅法造笼 纯水制双氧水",
+ "cover_lines": [
+  "灯笼形有机笼 纯水光催化",
+  "钙钛矿上锁 铅硫配位稳晶格",
+  "天然橡胶改性 柔性电子可回收"
+ ],
+ "body": "今天这几条从有机笼到钙钛矿，都是实打实的合成与材料进展，挑几条有意思的聊聊。\n\n1️⃣ 灯笼形有机笼，纯水里造双氧水（Angewandte Chemie）。用季铵化促进的缩合反应一锅法做出了首批离子型乙烯撑多孔有机笼，卟啉帽负责光敏，C=C键耐水解，笼腔高约2 nm，纯水就能光催化产H₂O₂，省了有机溶剂。\n\n2️⃣ 给钙钛矿上锁，铅硫配位稳晶格（Angewandte Chemie）。首个三维有机硫-碘钙钛矿，用Pb─S配位键锁住晶格，表观活化能0.82 eV高于MAPbI₃的0.63 eV，室温放5个月仍能成像，单晶探测器响应度4.61 A W⁻¹。\n\n3️⃣ 天然橡胶改一改，柔性电子能回收（Angewandte Chemie）。光氧化还原催化对聚异戊二烯选择性官能化，不交联也不降解，接上发光和阻燃基团，再靠动态离子交联做出拉伸强度21 ± 2 MPa的弹性体，复合后可回收，能当运动传感器和电子皮肤。\n\n4️⃣ 蛋白质当模板，氧化物按图纸长（Science）。从头设计加筛选找到能引导金属氧化物矿化的蛋白质界面，两个界面在常规长磁铁矿的条件下催出赤铁矿，三个界面促成氧化锌成核，冷冻电镜还看到界面旁的原子密度，相当于给无机材料长了张设计图。\n\n5️⃣ 大模型帮费托合成读了一百年文献（JACS）。用大语言模型在专家监督下抽取过去百年12000多篇文献的数据，统计出主要趋势，也指出高烯烃选择性与低CO₂选择性难以兼得，按质量归一化时Ru基催化剂在时空收率上并未压倒Fe基。\n\n大家最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "有机合成",
+  "钙钛矿",
+  "高分子",
+  "AI for Science",
+  "文献阅读"
+ ],
+ "id": "2026-12-26",
+ "kind": "daily",
+ "date": "2026-12-26",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月26日 周六",
+   "title": "一锅法造笼 纯水制双氧水",
+   "lines": [
+    "灯笼形有机笼 纯水光催化",
+    "钙钛矿上锁 铅硫配位稳晶格",
+    "天然橡胶改性 柔性电子可回收"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/bba51562-ef4e-4a63-a2e2-d8419732a0bb/anie76324-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/2ecdaf80-d14d-4773-bf69-c3c41acb2016/anie76215-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/a885d449-b718-4c5b-a3b1-89a4c5f758d7/anie76225-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "催化",
+   "title": "灯笼形有机笼，纯水里造双氧水",
+   "text": "乙烯撑连接的有机笼合成难，这篇用季铵化促进的羟醛与Knoevenagel缩合，一锅法做出首批离子型乙烯撑多孔有机笼（VPOC）。卟啉帽提供光敏单元，C=C键耐水解，笼腔高约2 nm、体积约1500 Å³，纯水即可光催化产H₂O₂。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Ionic Vinylene‐Linked Porous Organic Cages for Photocatalytic H2O2 Generation",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/bba51562-ef4e-4a63-a2e2-d8419732a0bb/anie76324-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "给钙钛矿上锁，铅硫配位稳晶格",
+   "text": "三维有机金属卤化物钙钛矿（3D OMHP）怕离子迁移，这篇报道首个三维有机硫-碘钙钛矿MTPA₂Pb₃I₈，用Pb─S配位键把晶格锁住。表观活化能0.82 eV，高于MAPbI₃的0.63 eV；室温存放5个月仍能成像，298–353 K下也稳定，单晶探测器响应度4.61 A W⁻¹。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/2ecdaf80-d14d-4773-bf69-c3c41acb2016/anie76215-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "天然橡胶改一改，柔性电子能回收",
+   "text": "天然橡胶（NR）便宜又柔，但化学惰性拖了后腿。这篇用光氧化还原催化对顺-1,4-聚异戊二烯做选择性官能化，不交联也不降解，接上发光和阻燃基团；再靠动态离子交联做出拉伸强度21 ± 2 MPa、拉伸比21 ± 2的弹性体，和PEDOT:PSS复合后可回收，能当机器人运动传感器和电子皮肤。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Repurposing Natural Rubber for Sustainable Flexible Electronics",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a885d449-b718-4c5b-a3b1-89a4c5f758d7/anie76225-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "材料化学",
+   "title": "蛋白质当模板，氧化物按图纸长",
+   "text": "研究者用从头设计（de novo design）加筛选，找到能引导特定金属氧化物矿化的蛋白质界面，包括生物界没有的材料。两个界面在通常长磁铁矿的条件下催出赤铁矿，三个界面在常规肽失效时促成氧化锌成核，冷冻电镜还看到界面旁的原子密度。",
+   "source": "Science",
+   "kind": "paper",
+   "title_en": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+   "image": ""
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "大模型帮费托合成读了一百年文献",
+   "text": "费托合成（FTS）研究了一个多世纪，文献多到读不完。研究者用大语言模型（LLM）在专家监督下筛选并抽取过去百年12000多篇文献的数据，统计出主要趋势，也指出高烯烃选择性与低CO₂选择性难以兼得；按质量归一化时，Ru基催化剂在时空收率上并未压倒Fe基。",
+   "source": "JACS",
+   "kind": "paper",
+   "title_en": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+   "image": ""
+  }
+ ]
+}
