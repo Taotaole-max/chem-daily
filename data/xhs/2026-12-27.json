@@ -1,0 +1,102 @@
+{
+ "title": "给COF穿保护衣，AI猜超导",
+ "cover_title": "室温几分钟，亚胺变酰胺",
+ "cover_lines": [
+  "共价网络穿层保护衣",
+  "AI从化学键里猜超导",
+  "加钠钾，选择性升到28"
+ ],
+ "body": "今天这几条，有能直接上手的操作，也有让人想转头查文献的。\n\n1️⃣ 共价网络最怕水，一碰动态亚胺键就散架。有人室温下用亚氯酸钠溶液泡几分钟，把表面亚胺转成稳定酰胺，长出纳米到微米的保护层，耐2 N盐酸，还能接着重加工和回收（Advanced Materials）。\n\n2️⃣ 计算这头更玄一点，用化学数据训练的AI模型找到了一个新超导体，线索居然在化学键里，提示键的性质可能是预测超导性的关键（C&EN）。\n\n3️⃣ 膜分离也没那么想当然。自动化平台跑了304次渗透实验，发现蛭石膜对锂镁的选择性会被背景离子改写，合成卤水里加上钠钾，选择性从约1升到28（Advanced Materials）。\n\n4️⃣ 提纯乙烯这条挺实用。把配体从二齿改成四齿得到BSF-19a，298 K、100 kPa下二氧化碳吸附量117.3 cm3/g，首次在硼簇框架家族实现三元混合气一步纯化聚合物级乙烯（Angewandte Chemie）。\n\n你们最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "高分子",
+  "共价有机框架",
+  "计算化学",
+  "电化学",
+  "AI",
+  "文献速递"
+ ],
+ "id": "2026-12-27",
+ "kind": "daily",
+ "date": "2026-12-27",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月27日 周日",
+   "title": "室温几分钟，亚胺变酰胺",
+   "lines": [
+    "共价网络穿层保护衣",
+    "AI从化学键里猜超导",
+    "加钠钾，选择性升到28"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/89f390a7-4bf9-40d7-8d70-1f5295705ca2/adma76185-gra-0001-m.png",
+    "https://s7d1.scene7.com/is/image/CENODS/New-AI-model-uncovers-chemical-clues-to-superconductivity---722950:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/133ce5dc-d6e4-4ff9-8e1d-c1a84133747b/adma76166-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "给共价网络穿层酰胺保护衣",
+   "text": "室温下用亚氯酸钠溶液处理几分钟，把材料表面动态亚胺键转成稳定酰胺，形成纳米到微米级保护层，耐2 N盐酸，同时保留可重加工和回收性。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/89f390a7-4bf9-40d7-8d70-1f5295705ca2/adma76185-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "AI从化学键里猜超导",
+   "text": "研究人员用化学数据训练的AI模型找到了一个新超导体，提示化学键可能是预测超导性的关键线索。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Chemical bonding may be the key to predicting superconductivity",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/New-AI-model-uncovers-chemical-clues-to-superconductivity---722950:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "膜选离子，不看一对看一锅",
+   "text": "自动化平台做了304次渗透实验，发现蛭石膜对锂镁的选择性会被背景离子改写：合成卤水中加钠钾，选择性从约1升到28。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Autonomous Ion‐Transport Screening Reveals That Membrane Selectivity Is Set by the Whole Feed, Not the Ion Pair",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/133ce5dc-d6e4-4ff9-8e1d-c1a84133747b/adma76166-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学工程",
+   "title": "硼簇框架一步提纯乙烯",
+   "text": "把配体从二齿改成四齿得到BSF-19a，298 K、100 kPa下CO2吸附量117.3 cm3/g，首次在BSF家族实现三元混合气一步纯化聚合物级乙烯。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO2 Capture and One‐Step C2H4 Purification From Ternary Mixtures",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/0a0bebba-27f3-479f-b9d8-86c4897f4842/anie76367-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "仿盲鳗黏液的水凝胶能抗洪",
+   "text": "新加坡南洋理工大学团队用常见工业化学品合成仿盲鳗黏液水凝胶，泡海水几小时溶胀，可拉伸到原长近20倍，有望用于减轻洪水损害。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-toug.jpg"
+  }
+ ]
+}

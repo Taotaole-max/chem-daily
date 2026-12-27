@@ -1,0 +1,195 @@
+{
+ "lead": "今天聊点反着来的：铂越用越猛、膜靠背景离子开挂。",
+ "items": [
+  {
+   "title_zh": "反迈克尔加氢芳基化，钴镍成对电催化",
+   "blurb": "用钴镍成对电催化体系解决电解短路问题，实现烯烃与芳基卤化物的高对映选择性反迈克尔型氢芳基化，条件温和，底物范围广，还能用来合成药物分子。",
+   "tags": [
+    "电催化",
+    "不对称合成",
+    "反迈克尔加成"
+   ],
+   "field": "有机合成",
+   "title_en": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c22224",
+   "doi": "10.1021/jacs.6c22224",
+   "image": null,
+   "authors": "Long Zou, Xinyue Zheng, Xuezheng Yi, Yuchun Zhang, Qingquan Lu",
+   "id": "10.1021/jacs.6c22224"
+  },
+  {
+   "title_zh": "核糖体：细胞命运的电化学流变仪",
+   "blurb": "核糖体不只是翻译机器，翻译受阻导致的碰撞能激活应激通路，在DNA损伤响应之前或并行决定细胞适应、炎症或凋亡。",
+   "tags": [
+    "核糖体",
+    "翻译应激",
+    "细胞命运"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+   "source": "Science",
+   "kind": "paper",
+   "link": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+   "doi": "10.1126/science.aej0882",
+   "image": null,
+   "authors": "Niladri K. Sinha and Rachel Green",
+   "id": "10.1126/science.aej0882"
+  },
+  {
+   "title_zh": "原位氧掺杂让铂越用越猛",
+   "blurb": "燃料电池运行中给铂原位掺入间隙氧，调电子结构提升本征氧还原活性，抵消活性面积损失，把降解变成增益。",
+   "tags": [
+    "燃料电池",
+    "铂催化剂",
+    "氧掺杂"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Interstitial oxygen doping transforms Pt degradation into activity boost in fuel cells",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee06503a",
+   "doi": "10.1039/d6ee06503a",
+   "image": null,
+   "authors": "Qinan Yin, Xiaoke Li, Siao Zhang, Chuanjie Wang, Kai Bi, Keyu Jiang",
+   "id": "10.1039/d6ee06503a"
+  },
+  {
+   "title_zh": "给共价网络穿层酰胺保护衣",
+   "blurb": "室温下用亚氯酸钠溶液处理几分钟，把材料表面动态亚胺键转成稳定酰胺，形成纳米到微米级保护层，耐2 N盐酸，同时保留可重加工和回收性。",
+   "tags": [
+    "共价适应性网络",
+    "表面钝化",
+    "可回收高分子"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76185?af=R",
+   "doi": "10.1002/adma.76185",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/89f390a7-4bf9-40d7-8d70-1f5295705ca2/adma76185-gra-0001-m.png",
+   "authors": "Zepeng Lei, \nYunfeng Zhou, \nZihao Yue, \nShaofeng Huang, \nHongxuan Chen, \nLacey J. Wayment, \nYinghua Jin, \nWei Zhang",
+   "id": "10.1002/adma.76185"
+  },
+  {
+   "title_zh": "膜选离子，不看一对看一锅",
+   "blurb": "自动化平台做了304次渗透实验，发现蛭石膜对锂镁的选择性会被背景离子改写：合成卤水中加钠钾，选择性从约1升到28。",
+   "tags": [
+    "膜分离",
+    "锂镁分离",
+    "自动化筛选"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Autonomous Ion‐Transport Screening Reveals That Membrane Selectivity Is Set by the Whole Feed, Not the Ion Pair",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76166?af=R",
+   "doi": "10.1002/adma.76166",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/133ce5dc-d6e4-4ff9-8e1d-c1a84133747b/adma76166-gra-0001-m.png",
+   "authors": "Min A Kim, \nIlya A. Shkrob, \nTobias Ginsburg, \nRyan D. Lewis, \nAustin J. Booth, \nYining Liu, \nNoah H. Paulson, \nSeth B. Darling",
+   "id": "10.1002/adma.76166"
+  },
+  {
+   "title_zh": "侧链工程种出二维COF单晶",
+   "blurb": "用不同长度寡聚乙二醇侧链调层间相互作用，COF-3OEG长成横向约10微米、粗糙度5.0纳米的六边形单晶片，长厚比32.3。",
+   "tags": [
+    "共价有机框架",
+    "单晶生长",
+    "侧链工程"
+   ],
+   "field": "材料化学",
+   "title_en": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20867",
+   "doi": "10.1021/jacs.6c20867",
+   "image": null,
+   "authors": "Wenqiang Gao, Zixuan Chen, Xiaoer Xie, Bowen Wu, Xilin Jia, Biao Wen",
+   "id": "10.1021/jacs.6c20867"
+  },
+  {
+   "title_zh": "硼簇框架一步提纯乙烯",
+   "blurb": "把配体从二齿改成四齿得到BSF-19a，298 K、100 kPa下CO2吸附量117.3 cm3/g，首次在BSF家族实现三元混合气一步纯化聚合物级乙烯。",
+   "tags": [
+    "多孔材料",
+    "CO2捕集",
+    "乙烯纯化"
+   ],
+   "field": "化学工程",
+   "title_en": "A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO2 Capture and One‐Step C2H4 Purification From Ternary Mixtures",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25183?af=R",
+   "doi": "10.1002/anie-26-25183",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/0a0bebba-27f3-479f-b9d8-86c4897f4842/anie76367-gra-0001-m.png",
+   "authors": "Chengye Lou, \nLingyao Wang, \nGuangzu Xiong, \nYunjia Jiang, \nBasem E. Keshta, \nZiyou Zhang, \nBanglin Chen, \nYuanbin Zhang",
+   "id": "10.1002/anie-26-25183"
+  },
+  {
+   "title_zh": "铁催化缺电子芳烃精准上氨基",
+   "blurb": "用O-(二氯乙酰基)羟铵三氟甲磺酸盐作亲电胺化试剂，提高缺电子芳烃反应活性，并靠两个弱螯合基团协同改善弱螯合底物的位点选择性。",
+   "tags": [
+    "铁催化",
+    "C-H胺化",
+    "位点选择性"
+   ],
+   "field": "有机合成",
+   "title_en": "Iron-Catalyzed Site-Selective C(sp2)–H Primary Amination of Electron-Deficient Arenes",
+   "source": "ACS Catalysis",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acscatal.6c09099",
+   "doi": "10.1021/acscatal.6c09099",
+   "image": null,
+   "authors": "Meng-Meng Ren, Chao-Rui Ma, Fei Wang",
+   "id": "10.1021/acscatal.6c09099"
+  },
+  {
+   "title_zh": "AI从化学键里猜超导",
+   "blurb": "研究人员用化学数据训练的AI模型找到了一个新超导体，提示化学键可能是预测超导性的关键线索。",
+   "tags": [
+    "AI",
+    "超导",
+    "化学键"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Chemical bonding may be the key to predicting superconductivity",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/materials/electronic-materials/ai-superconductor-chemical-bonding-crystal-structure/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/New-AI-model-uncovers-chemical-clues-to-superconductivity---722950:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Ananya Palivela",
+   "id": "https://cen.acs.org/materials/electronic-materials/ai-superconductor-chemical-bonding-crystal-structure/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "仿盲鳗黏液的水凝胶能抗洪",
+   "blurb": "新加坡南洋理工大学团队用常见工业化学品合成仿盲鳗黏液水凝胶，泡海水几小时溶胀，可拉伸到原长近20倍，有望用于减轻洪水损害。",
+   "tags": [
+    "水凝胶",
+    "仿生材料",
+    "防洪"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-toug.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水能同时表现酸和碱",
+  "text": "水分子既能给出质子（酸）又能接受质子（碱）。纯水在25°C下自偶电离，氢离子浓度约10^-7 mol/L，所以pH=7。"
+ },
+ "stats": {
+  "fetched": 1874,
+  "candidates": 90
+ },
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:51:03+08:00"
+}
