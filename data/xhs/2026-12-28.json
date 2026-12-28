@@ -1,0 +1,101 @@
+{
+ "title": "冲击变硬8833倍，这材料有点东西",
+ "cover_title": "冲击下模量涨8833倍的高分子",
+ "cover_lines": [
+  "冲击变硬8833倍还能室温回收",
+  "绒面叠层电池效率破33%",
+  "X射线拍到产甲烷酶活性快照"
+ ],
+ "body": "先抛个数字：一种高分子被冲击时模量能涨8833倍，听着像科幻，但它确实发在 Angewandte Chemie 上了。\n\n1️⃣ 在超支化硼酸酯网络里引入动态 B–N 配位，材料一受冲击就变硬，模量提升8833倍，能量吸收8.31 MJ m⁻³，纤维复合材料防弹性能201.5 J cm⁻³，比多层凯夫拉基准高98.7%，还能室温重新加工（Angewandte Chemie）。\n\n2️⃣ 钙钛矿-硅叠层电池这次把埋底界面做明白了：一种非共面苯基末端的自组装分子（SAM）能均匀铺在绒面硅片上，全绒面器件效率到33.86%（认证33.42%），1.05平方厘米和220.46平方厘米分别做到29.52%（Angewandte Chemie）。\n\n3️⃣ 氢键工程也能帮捕碳：质子给体 DPA 和受体 BCC 复合搭出氢键桥，促进界面质子传输，在约400 ppm CO2 的环境空气里，200小时捕集容量达6.2 mmol CO2/g BCC，法拉第效率94.2% ± 3.4%（Advanced Energy Materials）。\n\n4️⃣ 有机合成这边，铜/钯协同催化首次实现碳亲核试剂的不对称二烯基化，打破了炔丙基亲电试剂固有的 C1/C3 区域选择性，手性铜管对映选择性、钯管区域选择性（Angewandte Chemie）。\n\n你们最近在做什么方向，评论区聊聊，说不定能对上同款实验翻车经历。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "高分子",
+  "钙钛矿",
+  "催化",
+  "有机合成",
+  "化学日报"
+ ],
+ "id": "2026-12-28",
+ "kind": "daily",
+ "date": "2026-12-28",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月28日 周一",
+   "title": "冲击下模量涨8833倍的高分子",
+   "lines": [
+    "冲击变硬8833倍还能室温回收",
+    "绒面叠层电池效率破33%",
+    "X射线拍到产甲烷酶活性快照"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/36dfe692-6f80-438d-9add-d8d74c63eb13/anie76430-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/24deaf4f-c212-41a5-83a3-b4231ba28091/anie76410-gra-0001-m.png",
+    "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "动态B–N配位让高分子材料冲击变硬，还能室温回收",
+   "text": "在超支化硼酸酯网络中引入动态B–N配位，材料受冲击时模量提升8833倍，能量吸收达8.31 MJ m⁻³。纤维复合材料的防弹性能达到201.5 J cm⁻³，比多层凯夫拉基准提升98.7%，且可室温重新加工。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Dynamic B–N Coordination Enables Extreme Impact‐Stiffening With Room‐Temperature Reprocessability",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/36dfe692-6f80-438d-9add-d8d74c63eb13/anie76430-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "分子工程强化埋底界面，全绒面钙钛矿硅叠层电池效率破33%",
+   "text": "设计了一种非共面苯基末端的新型自组装分子（SAM），能均匀覆盖在绒面硅片上。由此制备的全绒面钙钛矿-硅叠层电池实现了33.86%的效率（认证33.42%），1.05平方厘米和220.46平方厘米器件分别达到29.52%。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/24deaf4f-c212-41a5-83a3-b4231ba28091/anie76410-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "X射线首次拍到产甲烷酶活性状态的原子快照",
+   "text": "经过近四十年的寻找，研究人员首次捕捉到微生物产甲烷酶活性形式的原子级快照。这种酶制造了世界上大部分甲烷，而甲烷是天然气的主要成分，也是美国第二大能源来源。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "氢键工程让氧化还原电极从空气中高效捕集CO2",
+   "text": "将质子给体DPA和受体BCC复合，构建氢键桥促进界面质子传输。在环境空气中（约400 ppm CO2），集成系统在200小时内捕集容量达6.2 mmol CO2/g BCC，法拉第效率为94.2% ± 3.4%。",
+   "source": "Advanced Energy Materials",
+   "kind": "paper",
+   "title_en": "Hydrogen‐Bond Engineering of Redox Electrodes for High‐Capacity Direct Air Capture",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/bbc7445a-8ddb-445b-b044-0beb57f232c3/aenm72005-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "有机合成",
+   "title": "铜钯协同催化突破炔丙位取代的固有区域选择性",
+   "text": "利用铜/钯协同催化，首次实现了碳亲核试剂的不对称二烯基化，打破了炔丙基亲电试剂的固有C1/C3区域选择性。手性铜催化剂控制对映选择性，钯控制区域选择性，得到高区域、对映和几何选择性的1,3-二烯。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a327d471-f21c-437e-8710-071ee7ba150c/anie76396-gra-0001-m.png"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "lead": "今天的化学新闻有点东西：太阳能电池、防弹高分子、还有四十年才拍到的酶。",
+ "items": [
+  {
+   "title_zh": "分子工程强化埋底界面，全绒面钙钛矿硅叠层电池效率破33%",
+   "blurb": "设计了一种非共面苯基末端的新型自组装分子（SAM），能均匀覆盖在绒面硅片上。由此制备的全绒面钙钛矿-硅叠层电池实现了33.86%的效率（认证33.42%），1.05平方厘米和220.46平方厘米器件分别达到29.52%。",
+   "tags": [
+    "钙钛矿",
+    "太阳能电池",
+    "自组装单分子层"
+   ],
+   "field": "材料化学",
+   "title_en": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4040281?af=R",
+   "doi": "10.1002/anie.4040281",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/24deaf4f-c212-41a5-83a3-b4231ba28091/anie76410-gra-0001-m.png",
+   "authors": "Rui Zhou, \nYanbei Wei, \nZhimin Fang, \nShantao Zhang, \nWenfeng Zhang, \nHuiyao Zhao, \nLonghao Jisi, \nHongjie Wan, \nWei Long, \nGuoqiang Xing, \nLan Wang, \nJiawei Zhang, \nLin Wu, \nHaijin Li, \nMao Liang, \nY",
+   "id": "10.1002/anie.4040281"
+  },
+  {
+   "title_zh": "动态B–N配位让高分子材料冲击变硬，还能室温回收",
+   "blurb": "在超支化硼酸酯网络中引入动态B–N配位，材料受冲击时模量提升8833倍，能量吸收达8.31 MJ m⁻³。纤维复合材料的防弹性能达到201.5 J cm⁻³，比多层凯夫拉基准提升98.7%，且可室温重新加工。",
+   "tags": [
+    "动态共价化学",
+    "冲击硬化",
+    "高分子回收"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Dynamic B–N Coordination Enables Extreme Impact‐Stiffening With Room‐Temperature Reprocessability",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2738484?af=R",
+   "doi": "10.1002/anie.2738484",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/36dfe692-6f80-438d-9add-d8d74c63eb13/anie76430-gra-0001-m.png",
+   "authors": "Bo Zhou, \nYuesong Lv, \nZhangqin Yang, \nXiaoyan Qiu, \nTao Chen, \nXinxing Zhang",
+   "id": "10.1002/anie.2738484"
+  },
+  {
+   "title_zh": "X射线首次拍到产甲烷酶活性状态的原子快照",
+   "blurb": "经过近四十年的寻找，研究人员首次捕捉到微生物产甲烷酶活性形式的原子级快照。这种酶制造了世界上大部分甲烷，而甲烷是天然气的主要成分，也是美国第二大能源来源。",
+   "tags": [
+    "酶",
+    "X射线晶体学",
+    "甲烷"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
+  },
+  {
+   "title_zh": "近100%效率电催化CO2制CO，用于炎症精准免疫调节",
+   "blurb": "通过噻吩单元电聚合构建了π扩展的钴卟啉界面，在宽电位窗口下CO法拉第效率接近100%，稳定性超过50小时。集成柔性石墨烯电极后，可按需编程CO释放，在体外和体内实现时空可控的免疫调节。",
+   "tags": [
+    "电催化",
+    "CO2还原",
+    "免疫调节"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c23255",
+   "doi": "10.1021/jacs.6c23255",
+   "image": null,
+   "authors": "Mingjun Xiao, Xiaokun Huang, Donghao Hu, Yuqing Song, Jingjing Wei, Juan Feng",
+   "id": "10.1021/jacs.6c23255"
+  },
+  {
+   "title_zh": "铜钯协同催化突破炔丙位取代的固有区域选择性",
+   "blurb": "利用铜/钯协同催化，首次实现了碳亲核试剂的不对称二烯基化，打破了炔丙基亲电试剂的固有C1/C3区域选择性。手性铜催化剂控制对映选择性，钯控制区域选择性，得到高区域、对映和几何选择性的1,3-二烯。",
+   "tags": [
+    "不对称催化",
+    "协同催化",
+    "二烯"
+   ],
+   "field": "有机合成",
+   "title_en": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.3614045?af=R",
+   "doi": "10.1002/anie.3614045",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a327d471-f21c-437e-8710-071ee7ba150c/anie76396-gra-0001-m.png",
+   "authors": "Yuxuan Shi, \nYue Shi, \nYun Zhang, \nYongzhi Chen, \nHaowen Tang, \nMengfu Dai, \nMeiwei Chen, \nGenping Huang, \nLiang‐An Chen",
+   "id": "10.1002/anie.3614045"
+  },
+  {
+   "title_zh": "氢键工程让氧化还原电极从空气中高效捕集CO2",
+   "blurb": "将质子给体DPA和受体BCC复合，构建氢键桥促进界面质子传输。在环境空气中（约400 ppm CO2），集成系统在200小时内捕集容量达6.2 mmol CO2/g BCC，法拉第效率为94.2% ± 3.4%。",
+   "tags": [
+    "直接空气捕集",
+    "电化学",
+    "氢键"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Hydrogen‐Bond Engineering of Redox Electrodes for High‐Capacity Direct Air Capture",
+   "source": "Advanced Energy Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.72005?af=R",
+   "doi": "10.1002/aenm.72005",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/bbc7445a-8ddb-445b-b044-0beb57f232c3/aenm72005-gra-0001-m.png",
+   "authors": "Jing Hou, \nZhongyan Guo, \nYingying Wang, \nZhikun Liu, \nJie Ni, \nJie Zeng, \nPeng Kang",
+   "id": "10.1002/aenm.72005"
+  },
+  {
+   "title_zh": "双原子电极实现高电流密度下稳定产氢",
+   "blurb": "新开发的铂-钴双原子电极以超低铂负载量，在高电流密度下实现了高效稳定的产氢。",
+   "tags": [
+    "电解水",
+    "双原子催化",
+    "制氢"
+   ],
+   "field": "催化",
+   "title_en": "A dual-atom electrode enables stable hydrogen production at high current densities",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schematic-diagram-for.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html"
+  },
+  {
+   "title_zh": "inSIR：从红外光谱反推吸附构型的AI框架",
+   "blurb": "提出数据驱动的inSIR框架，用遗传算法和神经网络势，直接从实验红外光谱反推吸附物-表面原子构型。在CO/Pt(111)和还原氧化铈上的甲酸盐吸附体系中得到验证，能定量复现实验光谱。",
+   "tags": [
+    "计算化学",
+    "红外光谱",
+    "机器学习"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "inSIR: Inverse in Silico IR Reconstruction for Atomistic Resolution of Adsorbate−Surface Configurations",
+   "source": "ACS Catalysis",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acscatal.6c01757",
+   "doi": "10.1021/acscatal.6c01757",
+   "image": null,
+   "authors": "Gerardo Valadez Huerta, Michihisa Koyama",
+   "id": "10.1021/acscatal.6c01757"
+  },
+  {
+   "title_zh": "近红外光引发乳液聚合，波长最长可达740纳米",
+   "blurb": "使用光热近红外染料在740纳米下引发（甲基）丙烯酸酯的乳液聚合，这是目前光乳液聚合兼容的最长波长。染料不被消耗，补加单体和光照即可重新引发聚合。",
+   "tags": [
+    "光聚合",
+    "乳液聚合",
+    "近红外"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7408532?af=R",
+   "doi": "10.1002/anie.7408532",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/1ec9862f-30c8-4240-8958-225665449fd0/anie76310-gra-0001-m.png",
+   "authors": "Hanine Kalout, \nJane Azar, \nMagalie Schoumacker, \nPierre‐Yves Dugas, \nMuriel Lansalot, \nElodie Bourgeat‐Lami, \nMichael Schmitt, \nFabrice Morlet‐Savary, \nEmmanuel Lacôte, \nJacques Lalevée",
+   "id": "10.1002/anie.7408532"
+  },
+  {
+   "title_zh": "三菱计划分拆甲基丙烯酸甲酯业务",
+   "blurb": "日本三菱公司计划剥离其甲基丙烯酸甲酯业务，同时放弃石化业务，作为广泛重组的一部分。",
+   "tags": [
+    "化工企业",
+    "业务重组",
+    "甲基丙烯酸甲酯"
+   ],
+   "field": "化学工程",
+   "title_en": "Mitsubishi plans to spin off its methyl methacrylate business",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/business/petrochemicals/mitsubishi-spin-off-mma-acrylic/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Mitsubishi-to-spin-off-its-world-number-one-MMA-business---722803:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Katsumori Matsuoka, special to C&EN",
+   "id": "https://cen.acs.org/business/petrochemicals/mitsubishi-spin-off-mma-acrylic/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "水为什么能灭火",
+  "text": "水能灭火主要不是靠隔绝氧气，而是靠巨大的汽化热：1克水变成水蒸气要吸收约2260焦耳的热量，能迅速带走燃烧物的热量，把温度降到着火点以下。"
+ },
+ "stats": {
+  "fetched": 1876,
+  "candidates": 90
+ },
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T13:16:15+08:00"
+}
