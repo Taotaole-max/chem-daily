@@ -1,0 +1,195 @@
+{
+ "lead": "今天的化学新闻：镍基蓝、光子剪、自旋调，还有AI帮忙找材料。",
+ "items": [
+  {
+   "title_zh": "不可能的结构？镍基普鲁士蓝类似物问世",
+   "blurb": "九州大学团队合成了首个所有金属位点都是镍的普鲁士蓝类似物（PBA），这种三维框架此前被认为不可能。含钠样品让质子通过得比以往任何PBA都容易，有望用作燃料电池的固体电解质。",
+   "tags": [
+    "普鲁士蓝类似物",
+    "固体电解质",
+    "无机合成"
+   ],
+   "field": "无机与配位",
+   "title_en": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-synth.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+  },
+  {
+   "title_zh": "紫外光当剪刀，常温常压合成氨效率翻十倍",
+   "blurb": "研究者用紫外光子和声子协同催化，打破氨合成的标度关系（scaling relations）。声子促进氢气解离，紫外光产生的极化子激活氮气并像剪刀一样切断Ru-N键，促进氨脱附，温和条件下氨产率提升一个数量级。",
+   "tags": [
+    "光催化",
+    "合成氨",
+    "标度关系"
+   ],
+   "field": "催化",
+   "title_en": "Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7231787?af=R",
+   "doi": "10.1002/anie.7231787",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/27812e18-79ab-484c-afff-b2d4439c9472/anie76297-gra-0001-m.png",
+   "authors": "Lunqiao Xiong, \nZhiqiang Wang, \nShengtao Chen, \nJingyin Tian, \nAnnika S. Tang, \nJiangting Zhao, \nZiying Qin, \nTieou Wang, \nBinhang Yan, \nJunwang Tang",
+   "id": "10.1002/anie.7231787"
+  },
+  {
+   "title_zh": "自旋态调控让MOF在酸性中高效产双氧水",
+   "blurb": "在Hofmann型金属有机框架（MOF）中引入I3-客体，触发Fe(II)从高自旋到低自旋的转变，削弱*OOH中间体的π反馈键，促进脱附并抑制四电子路径。酸性中双氧水法拉第效率达93.1%，电流密度1.0 A cm-2。",
+   "tags": [
+    "金属有机框架",
+    "自旋态",
+    "电合成"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c22597",
+   "doi": "10.1021/jacs.6c22597",
+   "image": null,
+   "authors": "Wen-Xuan Bao, Hao-Lin Zhu, Pei-Qin Liao, Xiao-Ming Chen",
+   "id": "10.1021/jacs.6c22597"
+  },
+  {
+   "title_zh": "可塑室温磷光闪烁体，贴合曲面做X光成像",
+   "blurb": "通过亚甲基桥的分子设计，让有机闪烁体材料同时具备柔性和高效室温磷光（RTP），量子产率提升7倍。这种可塑材料能贴合复杂表面，用于共形X射线成像，空间分辨率表现不错。",
+   "tags": [
+    "室温磷光",
+    "闪烁体",
+    "X射线成像"
+   ],
+   "field": "材料化学",
+   "title_en": "Flexible Room-Temperature Phosphorescent Scintillators with Plasticity for Conformal X-ray Imaging",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c23453",
+   "doi": "10.1021/jacs.6c23453",
+   "image": null,
+   "authors": "Beishen Wu, Zhenyi Lin, Jingjie Li, Meijuan Ding, Yifan Wang, He Wang",
+   "id": "10.1021/jacs.6c23453"
+  },
+  {
+   "title_zh": "化学感知AI筛出钙钛矿钝化剂，性能超现有",
+   "blurb": "结合分子图自监督学习和大语言模型代理，从文献中提取钝化剂并筛选商业可得的卤化物盐。实验评估的四种新盐均有钝化效果，其中2-甲基丙烷-1,3-二胺二盐酸盐表现最佳，优于宽禁带钙钛矿太阳能电池此前报道的钝化剂。",
+   "tags": [
+    "人工智能",
+    "钙钛矿",
+    "钝化剂"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Chemistry-Aware AI Identifies Promising Passivators for High-Performance Perovskite Solar Cells",
+   "source": "ACS Energy Letters",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acsenergylett.6c03381",
+   "doi": "10.1021/acsenergylett.6c03381",
+   "image": null,
+   "authors": "Yeming Xian, Xueping Liu, Jiahao Xie, Xiaoming Wang, Haoran Chen, Abasi Abudulimu",
+   "id": "10.1021/acsenergylett.6c03381"
+  },
+  {
+   "title_zh": "钯催化反马氏氢氨羰基化聚合，拓展聚酰胺空间",
+   "blurb": "用Pd(MeCN)2Cl2/DPEphos催化体系，让二烯、CO和二胺发生反马氏氢氨羰基化聚合，高产率、高分子量地合成结构多样的聚酰胺。甲醇作添加剂，能精确安装链端，为功能材料提供新平台。",
+   "tags": [
+    "聚酰胺",
+    "钯催化",
+    "聚合"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Unlocking Polyamide Chemical Space via Palladium-Catalyzed anti -Markovnikov Hydroaminocarbonylative Polymerization",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c23606",
+   "doi": "10.1021/jacs.6c23606",
+   "image": null,
+   "authors": "Gang Wang, Xiao-Qiang Huang, Jie Yang, Kai Zhang, Zhi-Hui Ren, Zheng-Hui Guan",
+   "id": "10.1021/jacs.6c23606"
+  },
+  {
+   "title_zh": "非经典Baeyer-Villiger酶，往C-N键里插氧",
+   "blurb": "AvmO1是一种非经典Baeyer-Villiger单加氧酶（BVMO），催化氧插入酰胺键构建Alchivemycin的独特杂环。晶体结构、突变和计算表明H79是关键残基，促进Criegee中间体形成，并约束中间体实现选择性氮迁移。",
+   "tags": [
+    "生物合成",
+    "酶催化",
+    "Baeyer-Villiger"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Structural and Mechanistic Basis for a Noncanonical Baeyer–Villiger Monooxygenase in Alchivemycin Biosynthesis",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6467861?af=R",
+   "doi": "10.1002/anie.6467861",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/80ebd16e-b891-4fad-98de-175fcb2f5934/anie76420-gra-0001-m.png",
+   "authors": "Nianxin Guo, \nYunxi Han, \nHan Ke, \nHaoran Dong, \nRuiyun Lan, \nJun Yang, \nZhang Yuan Yan, \nHui Ming Ge, \nXiaoguang Lei",
+   "id": "10.1002/anie.6467861"
+  },
+  {
+   "title_zh": "钍簇的6d电子离域，用RIXS看个清楚",
+   "blurb": "首次将L3边价带到芯共振非弹性X射线散射（V2C-RIXS）用于钍，证明它对6d电子占据敏感，能揭示三钍簇中6d轨道参与锕系-配体共价键。DFT/ROCIS计算准确重现谱图，而HERFD-XANES对此几乎不敏感。",
+   "tags": [
+    "锕系",
+    "X射线光谱",
+    "电子结构"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Sensitivity of Valence-to-Core Resonant Inelastic X-ray Scattering to 6d Electron Occupation Reveals Valence Delocalization in Trithorium Clusters",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18057",
+   "doi": "10.1021/jacs.6c18057",
+   "image": null,
+   "authors": "Charles P. Moir, Josef Tomeček, Nathan M. Alcock, John A. Seed, Xinglan Deng, Zhibo Qi",
+   "id": "10.1021/jacs.6c18057"
+  },
+  {
+   "title_zh": "聚合物无定形区里，溶剂分子住进了“客房”",
+   "blurb": "庆应大学和金泽大学发现，溶剂分子进入聚合物无定形区后，X射线衍射的第一尖锐衍射峰（FSDP）会变弱。这支持了一种新结构模型：主客体共无定形结构，帮助理解无序材料如何容纳小分子。",
+   "tags": [
+    "聚合物",
+    "无定形",
+    "X射线衍射"
+   ],
+   "field": "分析化学",
+   "title_en": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html"
+  },
+  {
+   "title_zh": "亲氧钴催化剂：塑料升级回收联产双氧水",
+   "blurb": "用亲氧的钴负载钯催化剂，把PET氧化成乙醇酸，同时耦合氧还原产双氧水。无偏压下初始电流密度约75 mA cm-2，0.4 V下达300 mA cm-2，无偏压运行60小时，乙醇酸法拉第效率>90%，双氧水>80%。",
+   "tags": [
+    "塑料回收",
+    "电催化",
+    "双氧水"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Oxophilic Cobalt Catalyst Enables Efficient Integrated Plastic Upcycling and H 2 O 2 Production",
+   "source": "ACS Nano",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/acsnano.6c21217",
+   "doi": "10.1021/acsnano.6c21217",
+   "image": null,
+   "authors": "Kangmin Suh, Jaehyuk Shim, Seungwook Baek, Heejong Shin, Seungwoo Yoo, Miso Park",
+   "id": "10.1021/acsnano.6c21217"
+  }
+ ],
+ "fun_fact": {
+  "title": "干冰不是冰",
+  "text": "干冰是固态二氧化碳，不是水冰。它在常压下于-78.5°C直接升华成气体，不经过液态，所以叫“干”冰。舞台上冒的白雾是它让空气中水蒸气冷凝成的小水滴，不是二氧化碳本身。"
+ },
+ "stats": {
+  "fetched": 1825,
+  "candidates": 90
+ },
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T14:23:45+08:00"
+}

@@ -1,0 +1,102 @@
+{
+ "title": "镍基普鲁士蓝问世，氨合成效率翻十倍",
+ "cover_title": "不可能的结构成真了",
+ "cover_lines": [
+  "镍基普鲁士蓝：首个全镍位点",
+  "紫外光当剪刀，常温常压合成氨",
+  "酶往C-N键里插氧，造独特杂环"
+ ],
+ "body": "今天这几条挺有意思，尤其是一个被认为不可能的结构居然做出来了。\n\n1️⃣ 紫外光子和声子协同催化，打破氨合成的标度关系。声子促进氢气解离，紫外光产生的极化子激活氮气并像剪刀一样切断钌氮键，促进氨脱附，温和条件下氨产率提升一个数量级。（Angewandte Chemie）\n\n2️⃣ 一种非经典Baeyer-Villiger单加氧酶，催化氧插入酰胺键，构建出Alchivemycin的独特杂环。晶体结构、突变和计算表明H79是关键残基，促进中间体形成并约束其实现选择性氮迁移。（Angewandte Chemie）\n\n3️⃣ 在Hofmann型金属有机框架中引入I3-客体，触发Fe(II)从高自旋到低自旋的转变，削弱中间体的π反馈键，促进脱附并抑制四电子路径。酸性中双氧水法拉第效率达93.1%，电流密度1.0 A cm-2。（JACS）\n\n你最近在做什么方向，有没有碰到这种“不可能”的结构？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "电化学",
+  "金属有机框架",
+  "X射线",
+  "酶催化",
+  "能源材料"
+ ],
+ "id": "2026-12-29",
+ "kind": "daily",
+ "date": "2026-12-29",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月29日 周二",
+   "title": "不可能的结构成真了",
+   "lines": [
+    "镍基普鲁士蓝：首个全镍位点",
+    "紫外光当剪刀，常温常压合成氨",
+    "酶往C-N键里插氧，造独特杂环"
+   ],
+   "thumbs": [
+    "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-synth.jpg",
+    "https://onlinelibrary.wiley.com/cms/asset/27812e18-79ab-484c-afff-b2d4439c9472/anie76297-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/80ebd16e-b891-4fad-98de-175fcb2f5934/anie76420-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "无机与配位",
+   "title": "不可能的结构？镍基普鲁士蓝类似物问世",
+   "text": "九州大学团队合成了首个所有金属位点都是镍的普鲁士蓝类似物（PBA），这种三维框架此前被认为不可能。含钠样品让质子通过得比以往任何PBA都容易，有望用作燃料电池的固体电解质。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-synth.jpg"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "催化",
+   "title": "紫外光当剪刀，常温常压合成氨效率翻十倍",
+   "text": "研究者用紫外光子和声子协同催化，打破氨合成的标度关系（scaling relations）。声子促进氢气解离，紫外光产生的极化子激活氮气并像剪刀一样切断Ru-N键，促进氨脱附，温和条件下氨产率提升一个数量级。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/27812e18-79ab-484c-afff-b2d4439c9472/anie76297-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "非经典Baeyer-Villiger酶，往C-N键里插氧",
+   "text": "AvmO1是一种非经典Baeyer-Villiger单加氧酶（BVMO），催化氧插入酰胺键构建Alchivemycin的独特杂环。晶体结构、突变和计算表明H79是关键残基，促进Criegee中间体形成，并约束中间体实现选择性氮迁移。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Structural and Mechanistic Basis for a Noncanonical Baeyer–Villiger Monooxygenase in Alchivemycin Biosynthesis",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/80ebd16e-b891-4fad-98de-175fcb2f5934/anie76420-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "分析化学",
+   "title": "聚合物无定形区里，溶剂分子住进了“客房”",
+   "text": "庆应大学和金泽大学发现，溶剂分子进入聚合物无定形区后，X射线衍射的第一尖锐衍射峰（FSDP）会变弱。这支持了一种新结构模型：主客体共无定形结构，帮助理解无序材料如何容纳小分子。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "自旋态调控让MOF在酸性中高效产双氧水",
+   "text": "在Hofmann型金属有机框架（MOF）中引入I3-客体，触发Fe(II)从高自旋到低自旋的转变，削弱*OOH中间体的π反馈键，促进脱附并抑制四电子路径。酸性中双氧水法拉第效率达93.1%，电流密度1.0 A cm-2。",
+   "source": "JACS",
+   "kind": "paper",
+   "title_en": "Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media",
+   "image": ""
+  }
+ ]
+}
