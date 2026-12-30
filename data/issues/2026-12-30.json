@@ -1,0 +1,195 @@
+{
+ "lead": "今天电池想上天，胶水想下地，化学人两头忙。",
+ "items": [
+  {
+   "title_zh": "铝电池玩出18电子，能量密度破纪录",
+   "blurb": "传统一次电池的能量密度几十年没啥长进，主要是电极能转移的电子数太少。这篇工作用了一个能转移18个电子的TNT正极，让铝一次电池的比容量达到了2094 mAh g⁻¹，算是把电子数玩明白了。",
+   "tags": [
+    "铝电池",
+    "能量密度",
+    "正极材料"
+   ],
+   "field": "电化学与能源",
+   "title_en": "An 18-electron TNT cathode enables a record 2094 mAh g⁻ 1 aluminum primary battery",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee07699h",
+   "doi": "10.1039/d6ee07699h",
+   "image": null,
+   "authors": "Hu Hong, Feng Shuo, Zehui Xie, Xintao Ma, Yeyang Jia, Zhiqiang Zhao",
+   "id": "10.1039/d6ee07699h"
+  },
+  {
+   "title_zh": "不用UV激活，有机光伏也能高效工作",
+   "blurb": "氧化锌等电子传输层表面容易吸氧，功函数升高，通常得靠紫外光激活。作者用氰基取代的阿魏酸乙酯（cEF）在碱性下生成酚氧负离子，锚定在氧化物表面，稳住了低功函数，还让电导率涨了三个数量级。柔性OPV电池效率19.25%，模组16.03%。",
+   "tags": [
+    "有机光伏",
+    "电子传输层",
+    "表面修饰"
+   ],
+   "field": "材料化学",
+   "title_en": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11569-2",
+   "doi": "10.1038/s41586-026-11569-2",
+   "image": null,
+   "authors": "Xin Lu, Zhen Liu, Rui Deng, Yuanyuan Wang, Xingjie Liu, Xinlu Liu, Jiadong Long, Ruiyu Tian, Zedong Xiong, Zhaoshi Yu, Yan Shen, Hongwei Han, Yinhua Zhou",
+   "id": "10.1038/s41586-026-11569-2"
+  },
+  {
+   "title_zh": "精氨酸给铜穿件衣，酸性CO₂还原稳产C2+",
+   "blurb": "酸性电解液里CO₂还原做多碳产物，通常窗口窄、析氢竞争凶。作者在铜上修饰精氨酸（Arg）形成金属-有机界面，让H⁺先被胍基质子化，再生成活泼氢自由基，绕开PCET限制。C2+法拉第效率在100–1100 mA cm⁻²宽电流区间保持70%以上，强酸中500–900 mA cm⁻²时超过80%。",
+   "tags": [
+    "CO₂还原",
+    "酸性电解",
+    "铜催化剂"
+   ],
+   "field": "催化",
+   "title_en": "Active Hydrogen Tuning via Arginine Functionalization Enables Wide-Potential CO2-to-C2+ Reduction in Acidic Electrolyte",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c20173",
+   "doi": "10.1021/jacs.6c20173",
+   "image": null,
+   "authors": "Yuqing Hou, Pengsong Li, Yong Wang, Wenjuan Wang, Xiang-Da Zhang, Ganwen Zhang",
+   "id": "10.1021/jacs.6c20173"
+  },
+  {
+   "title_zh": "聚合物接触层抹平钙钛矿埋底界面",
+   "blurb": "倒置钙钛矿电池的埋底接触常因分子层涂不匀留下薄弱点。作者设计了一种聚合物空穴选择层，一端锚定电极，另一端让链躺平，形成均匀基底。器件效率27.36%，运行2000小时后仍保持初始性能的99%以上。",
+   "tags": [
+    "钙钛矿电池",
+    "空穴传输层",
+    "界面工程"
+   ],
+   "field": "材料化学",
+   "title_en": "Polymeric hole-selective layers homogenize buried interfaces for efficient and stable inverted perovskite solar cells",
+   "source": "Joule",
+   "kind": "paper",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00479-4?rss=yes",
+   "doi": "10.1016/j.joule.2026.102795",
+   "image": null,
+   "authors": "Ning Wang, Chunlei Zhang, Xianglang Sun, Bohong Chang, Liangchen Qian, Francesco Vanin, Zexin Yu, Xintong Li, Dong Zhang, Shuai Li, Edoardo Angela, Matilde Brunetta, Nicola Gasparini, Danpeng Gao, Sha",
+   "id": "10.1016/j.joule.2026.102795"
+  },
+  {
+   "title_zh": "机器学习帮氢键有机框架挑药物",
+   "blurb": "氢键有机框架（HOF）载药能力不错，但以前挑客体基本靠试。作者用可解释的机器学习模型，基于45条实验载药记录训练，从约250个临床相关候选里筛选，载药量最高约30 wt%。还做出了超声可编程释放的纳米治疗系统，用于疼痛管理。",
+   "tags": [
+    "氢键有机框架",
+    "机器学习",
+    "药物递送"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Machine-Learning-Guided Design of Host–Guest Nanotherapeutics for Ultrasound-Programmable Drug Delivery in Pain Management",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c21877",
+   "doi": "10.1021/jacs.6c21877",
+   "image": null,
+   "authors": "Weilong He, Cathy Yang, Xi Shi, Yanxing Wang, Wenliang Wang, Alexander Schafer",
+   "id": "10.1021/jacs.6c21877"
+  },
+  {
+   "title_zh": "新冠病毒成熟靠核衣壳-RNA凝聚体",
+   "blurb": "SARS-CoV-2的核衣壳蛋白和RNA会形成凝聚体，塑造病毒内部蛋白核心，帮助它有效变形膜结构并被包装成新病毒颗粒。简单说，病毒组装时这个凝聚体像个力学活跃的模具，把内部结构捏成型。",
+   "tags": [
+    "新冠病毒",
+    "凝聚体",
+    "病毒组装"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+   "source": "Nature",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41586-026-11420-8",
+   "doi": "10.1038/s41586-026-11420-8",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11420-8/MediaObjects/41586_2026_11420_Fig1_HTML.png",
+   "authors": "Rini Ravindran, Benjamin Guérin, Ahmad Mahmood, Sherry See Wai Leung, Haytham M. Wahba, Pierre Dagenais, Kaushal Baid, Sauhard Shrivastava, Arkadeb Bhuinya, Sydney Williams, Alisa Sandolache, Pascale ",
+   "id": "10.1038/s41586-026-11420-8"
+  },
+  {
+   "title_zh": "调拓扑连法，给RuO₆八面体加点角应变",
+   "blurb": "酸性析氧的RuO₂催化剂常受限于过氧化和晶格氧流失。作者用钠调控RuO₆八面体共边与共角的拓扑连接，引入角应变，改变Ru 4d-O 2p杂化方向，把决速步从O-O成键挪到OOH*去质子化。优化催化剂10 mA cm⁻²只需180 mV过电位，PEM电解槽1.67 V下1 A cm⁻²稳定跑500小时。",
+   "tags": [
+    "酸性析氧",
+    "钌催化剂",
+    "拓扑调控"
+   ],
+   "field": "催化",
+   "title_en": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8119849?af=R",
+   "doi": "10.1002/anie.8119849",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/77cb37eb-6191-4345-9371-dd53abfdf0b7/anie76496-gra-0001-m.png",
+   "authors": "Fanpeng Kong, \nZhenjiang Yu, \nXian Wang, \nShijie Chen, \nShaojie Gao, \nCong Kang, \nBingbao Mei, \nChade Lv, \nJunjie Ge, \nChengwei Deng, \nGeping Yin",
+   "id": "10.1002/anie.8119849"
+  },
+  {
+   "title_zh": "类玻璃高分子里的初级环，动态交换不一定消",
+   "blurb": "共价 adaptable 网络（CAN）的动态交换能重排拓扑，但初级环到底变多还是变少一直没直接测过。作者用网络解聚质谱（NDS）直接量化了硫鎓盐基CAN在交换中的拓扑演化，发现浓度高于重叠浓度时初级环减少，低于时反而增加，说明拓扑是可测可调的设计参数。",
+   "tags": [
+    "类玻璃高分子",
+    "网络拓扑",
+    "动态共价键"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Evolution of Primary Loops in Vitrimers",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76237?af=R",
+   "doi": "10.1002/adma.76237",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a1475b74-8882-4331-be0a-bb9626a2ee85/adma76237-gra-0001-m.png",
+   "authors": "Emmanuel A. Garcia Villatoro, \nSullivan W. Fitz, \nJolly Patro, \nAlexis Martell Monterroza, \nJeremiah A. Johnson, \nMónica Olvera de la Cruz, \nJulia A. Kalow",
+   "id": "10.1002/adma.76237"
+  },
+  {
+   "title_zh": "分子天线让绝缘纳米颗粒发纯光",
+   "blurb": "绝缘纳米颗粒通常不导电也不发光，但科学家用微小的分子天线让它们电致发光，而且光很纯。这项突破可能用于癌症检测、深层组织成像和高速数据传输，算是把“不可能”的LED往前推了一步。",
+   "tags": [
+    "LED",
+    "纳米颗粒",
+    "分子天线"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "The “impossible” LED breakthrough that could change everything",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+   "doi": null,
+   "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
+   "authors": "",
+   "id": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
+  },
+  {
+   "title_zh": "槲寄生浆果熬出强力胶水",
+   "blurb": "槲寄生是寄生植物，它的浆果自带黏性，可能成为石油基胶水的可持续替代品。研究人员从中提取出黏性物质，做出的胶水强度“相当可观”，具体数据还没细说，但方向挺绿色。",
+   "tags": [
+    "生物基胶水",
+    "槲寄生",
+    "可持续材料"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Mistletoe berries yield new glue with ‘remarkable’ strength",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/biological-chemistry/natural-products/mistletoe-glues-adhesives-strong/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Mistletoe-produces-a-natural--more-sustainable-glue---637750:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Annie Roth, special to C&EN",
+   "id": "https://cen.acs.org/biological-chemistry/natural-products/mistletoe-glues-adhesives-strong/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  }
+ ],
+ "fun_fact": {
+  "title": "金刚石和石墨是亲戚",
+  "text": "金刚石和石墨都由碳原子组成，只是原子排列方式不同。金刚石里每个碳与四个碳以四面体键合，石墨里是层状六元环，层间靠范德华力。所以同样一盒碳，既能划玻璃也能当铅笔芯。"
+ },
+ "stats": {
+  "fetched": 1923,
+  "candidates": 90
+ },
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T13:26:36+08:00"
+}

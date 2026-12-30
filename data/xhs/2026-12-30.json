@@ -1,0 +1,102 @@
+{
+ "title": "酸性电解水新路子，病毒组装有模具 🔬",
+ "cover_title": "RuO₆八面体加点角应变",
+ "cover_lines": [
+  "调拓扑连法稳酸性析氧",
+  "病毒组装靠核衣壳凝聚体",
+  "初级环是会变的拓扑参数"
+ ],
+ "body": "今天最抓人的是催化那条，原来八面体怎么连，也能决定催化剂活多久。\n\n1️⃣ 酸性析氧的RuO₂总被过氧化和晶格氧流失拖后腿。作者用钠调控RuO₆八面体共边与共角的拓扑连接，引入角应变，把决速步从O-O成键挪到OOH*去质子化；优化后10 mA cm⁻²只需180 mV过电位，PEM电解槽1.67 V下1 A cm⁻²稳定跑500小时（Angewandte Chemie）\n\n2️⃣ 新冠病毒组装时，核衣壳蛋白和RNA会形成凝聚体，塑造病毒内部蛋白核心，帮它有效变形膜结构并被包装成新颗粒。简单说，这个凝聚体像个力学活跃的模具，把内部结构捏成型（Nature）\n\n3️⃣ 类玻璃高分子里的初级环到底变多还是变少，以前没直接测过。作者用网络解聚质谱直接量化硫鎓盐基网络的拓扑演化，发现浓度高于重叠浓度时初级环减少，低于时反而增加，拓扑是可测可调的设计参数（Advanced Materials）\n\n4️⃣ 槲寄生浆果自带黏性，研究人员从中提取出黏性物质，做出的胶水强度相当可观，具体数据还没细说，但作为石油基胶水的可持续替代，方向挺绿色（C&EN）\n\n5️⃣ 绝缘纳米颗粒通常不导电也不发光，科学家用微小的分子天线让它们电致发光，而且光很纯，可能用于癌症检测、深层组织成像和高速数据传输（ScienceDaily 化学）\n\n你们现在在做什么方向，有没有被初级环或者凝聚体这种拓扑问题卡过？",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "电解水",
+  "钙钛矿",
+  "高分子",
+  "化学生物学",
+  "环境化学"
+ ],
+ "id": "2026-12-30",
+ "kind": "daily",
+ "date": "2026-12-30",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月30日 周三",
+   "title": "RuO₆八面体加点角应变",
+   "lines": [
+    "调拓扑连法稳酸性析氧",
+    "病毒组装靠核衣壳凝聚体",
+    "初级环是会变的拓扑参数"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/77cb37eb-6191-4345-9371-dd53abfdf0b7/anie76496-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11420-8/MediaObjects/41586_2026_11420_Fig1_HTML.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/a1475b74-8882-4331-be0a-bb9626a2ee85/adma76237-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "催化",
+   "title": "调拓扑连法，给RuO₆八面体加点角应变",
+   "text": "酸性析氧的RuO₂催化剂常受限于过氧化和晶格氧流失。作者用钠调控RuO₆八面体共边与共角的拓扑连接，引入角应变，改变Ru 4d-O 2p杂化方向，把决速步从O-O成键挪到OOH*去质子化。优化催化剂10 mA cm⁻²只需180 mV过电位，PEM电解槽1.67 V下1 A cm⁻²稳定跑500小时。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/77cb37eb-6191-4345-9371-dd53abfdf0b7/anie76496-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "新冠病毒成熟靠核衣壳-RNA凝聚体",
+   "text": "SARS-CoV-2的核衣壳蛋白和RNA会形成凝聚体，塑造病毒内部蛋白核心，帮助它有效变形膜结构并被包装成新病毒颗粒。简单说，病毒组装时这个凝聚体像个力学活跃的模具，把内部结构捏成型。",
+   "source": "Nature",
+   "kind": "paper",
+   "title_en": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11420-8/MediaObjects/41586_2026_11420_Fig1_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "高分子与软物质",
+   "title": "类玻璃高分子里的初级环，动态交换不一定消",
+   "text": "共价 adaptable 网络（CAN）的动态交换能重排拓扑，但初级环到底变多还是变少一直没直接测过。作者用网络解聚质谱（NDS）直接量化了硫鎓盐基CAN在交换中的拓扑演化，发现浓度高于重叠浓度时初级环减少，低于时反而增加，说明拓扑是可测可调的设计参数。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Evolution of Primary Loops in Vitrimers",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a1475b74-8882-4331-be0a-bb9626a2ee85/adma76237-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "槲寄生浆果熬出强力胶水",
+   "text": "槲寄生是寄生植物，它的浆果自带黏性，可能成为石油基胶水的可持续替代品。研究人员从中提取出黏性物质，做出的胶水强度“相当可观”，具体数据还没细说，但方向挺绿色。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Mistletoe berries yield new glue with ‘remarkable’ strength",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Mistletoe-produces-a-natural--more-sustainable-glue---637750:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "分子天线让绝缘纳米颗粒发纯光",
+   "text": "绝缘纳米颗粒通常不导电也不发光，但科学家用微小的分子天线让它们电致发光，而且光很纯。这项突破可能用于癌症检测、深层组织成像和高速数据传输，算是把“不可能”的LED往前推了一步。",
+   "source": "ScienceDaily 化学",
+   "kind": "news",
+   "title_en": "The “impossible” LED breakthrough that could change everything",
+   "image": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp"
+  }
+ ]
+}
