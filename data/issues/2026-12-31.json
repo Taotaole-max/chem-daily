@@ -1,0 +1,195 @@
+{
+ "lead": "今天有铜铁硫化物硬刚钯催化剂，还有NMR来给强耦合反应'验尸'。",
+ "items": [
+  {
+   "title_zh": "铜铁硫化物纳米晶，炔烃加氢媲美钯",
+   "blurb": "用地球储量丰富的CuFeS2纳米晶做等离激元催化，通过化学界面阻尼和散射双通道热电子弛豫，实现了炔烃加氢，转化频率42 h⁻¹，跟钯基催化剂有一拼。",
+   "tags": [
+    "等离激元催化",
+    "炔烃加氢",
+    "非贵金属"
+   ],
+   "field": "催化",
+   "title_en": "Dual-Pathway Hot-Electron Relaxation in Earth-Abundant Plasmonic CuFeS2 Nanocrystals Approaching Pd-Level Alkyne Hydrogenation",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c16803",
+   "doi": "10.1021/jacs.6c16803",
+   "image": null,
+   "authors": "Teng Wang, Chunyi Liu, Maodi Zhang, Xi Wang, Xiaomeng Du, Wei Xie",
+   "id": "10.1021/jacs.6c16803"
+  },
+  {
+   "title_zh": "界面氧化还原循环，产出浓丙二醇",
+   "blurb": "把电化学生成过氧化氢和催化烯烃氧化串在水-有机界面上，丙烯氧化成丙二醇并富集在水相，运行50小时得到23 wt%的丙二醇水溶液。",
+   "tags": [
+    "电化学合成",
+    "烯烃氧化",
+    "界面催化"
+   ],
+   "field": "化学工程",
+   "title_en": "Interfacial redox cycling enables the production of concentrated propylene glycol via selective alkene oxidation",
+   "source": "Joule",
+   "kind": "paper",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00474-5?rss=yes",
+   "doi": "10.1016/j.joule.2026.102790",
+   "image": null,
+   "authors": "Yongxiang Liang, Rong Xia, Guangcan Su, Jeongwon Kim, Xiaoming Xu, Taehee Kim, Jennifer B. Dunn, Ke Xie, Edward H. Sargent",
+   "id": "10.1016/j.joule.2026.102790"
+  },
+  {
+   "title_zh": "NMR上场，给强耦合反应验明正身",
+   "blurb": "用原位核磁共振（NMR）直接监测光学腔内的反应动力学，克服了金镜带来的磁场不均匀。重新检查异氰酸苯酯的醇解，没看到之前报道的速率改变，还揪出一个先前没注意的催化活性副产物。",
+   "tags": [
+    "振动强耦合",
+    "原位NMR",
+    "反应动力学"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "Kinetic Monitoring of Reactions under Vibrational Strong Coupling by NMR Spectroscopy",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c22374",
+   "doi": "10.1021/jacs.6c22374",
+   "image": null,
+   "authors": "Sinan Bascil, Maciej Piejko, Radi Khodr, Joseph Moran",
+   "id": "10.1021/jacs.6c22374"
+  },
+  {
+   "title_zh": "饱和聚离子膜，电子跑出90纳米",
+   "blurb": "层层组装的聚丙烯酸/聚烯丙胺盐酸盐多层膜，在真空中表现出长达90纳米的电子传输，厚度和温度依赖性都很弱，挑战了传统的隧穿机制。",
+   "tags": [
+    "电子传输",
+    "聚离子膜",
+    "软物质"
+   ],
+   "field": "材料化学",
+   "title_en": "Unexpected Long‐Range Electronic Transport Through Saturated Polyionomer Multilayers",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76291?af=R",
+   "doi": "10.1002/adma.76291",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/fb0cdc42-c6ac-4e73-9287-1de719b7a2ad/adma76291-gra-0001-m.png",
+   "authors": "Sudipta Bera, \nAyelet Vilan, \nSourav Das, \nTatyana Bendikov, \nMadhusudan Maity, \nDavid Ehre, \nMordechai Sheves, \nDavid Cahen",
+   "id": "10.1002/adma.76291"
+  },
+  {
+   "title_zh": "单原子钯锁进MOF，甲烷羰基化不再两难",
+   "blurb": "把单原子钯锚在磷钼酸上再封装进UiO-67，利用限域和主客体作用产生缺电子钯中心。175 °C下乙酸产率8.11 mmol gcat⁻¹ h⁻¹，选择性92.4%，C–C偶联能垒降到0.59 eV。",
+   "tags": [
+    "单原子催化",
+    "甲烷转化",
+    "MOF限域"
+   ],
+   "field": "催化",
+   "title_en": "Confinement of Single-Atom Pd in a Metal–Organic Framework Breaks Trade-Offs between Reactant Activation and C–C Coupling for Methane Carbonylation",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17335",
+   "doi": "10.1021/jacs.6c17335",
+   "image": null,
+   "authors": "Ning Cao, Qianyu Wu, Ke Wang, Mi Yan, Nan Zhang, Pengfei Xie",
+   "id": "10.1021/jacs.6c17335"
+  },
+  {
+   "title_zh": "光热加酸，废塑料变短链异烯烃",
+   "blurb": "用富含氧空位的NiTiAlOx-δ纳米复合材料，通过串联解构-光热催化把聚丙烯废料变成短链异烯烃。全光谱照射下液体产物收率69.78 wt%，异烯烃选择性67.11 mol%，C4–C12占97.50 mol%。",
+   "tags": [
+    "塑料升级回收",
+    "光热催化",
+    "异烯烃"
+   ],
+   "field": "环境与绿色化学",
+   "title_en": "Photothermal‐Acidic Interfacial Synergy Enables Selective Upcycling of Plastic into Short‐Chain Iso‐olefins",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25945?af=R",
+   "doi": "10.1002/anie-26-25945",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a8e0fa78-fae9-4d74-9df9-1671bb2e8b0e/anie76468-gra-0001-m.png",
+   "authors": "Qing Cheng, \nHongkang Liu, \nZengjian Guo, \nGe Kong, \nGuanyu Zhang, \nYuan Jiang, \nFangqi Liu, \nChun Shan, \nJin Wang, \nZhaohui Chen, \nXuesong Zhang, \nLujia Han",
+   "id": "10.1002/anie-26-25945"
+  },
+  {
+   "title_zh": "超高分子量聚酮，固态加工还能降解",
+   "blurb": "对初生超高分子量聚乙烯做有氧氧化，得到酮基选择性99%的酮基UHMWPE，酮基含量0.16–1.62 mol%。保留单晶形貌和低缠结态，不用熔融或溶剂就能固态加工，拉伸带强度最高3.62 N/tex，模量175 N/tex，还能紫外降解。",
+   "tags": [
+    "聚酮",
+    "超高分子量聚乙烯",
+    "固态加工"
+   ],
+   "field": "高分子与软物质",
+   "title_en": "Nonalternating Solid-State Processable Ultrahigh-Molecular-Weight Polyketones",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17696",
+   "doi": "10.1021/jacs.6c17696",
+   "image": null,
+   "authors": "Sumesh K. Raman, Shahaji Gaikwad, Mrudul Thaliyil Puthiyaveettil, Jiayi Zhao, Joris van der Eem, Xiaoyu Yang",
+   "id": "10.1021/jacs.6c17696"
+  },
+  {
+   "title_zh": "手性铋纳米螺旋，自旋滤镜合成甘氨酸",
+   "blurb": "用半胱氨酸诱导的手性氧化铋纳米螺旋，经阴极还原得到手性铋纳米螺旋，利用手性诱导自旋选择性效应促进硝酸盐还原中的加氢步骤。L型催化剂合成甘氨酸的法拉第效率81%，产率1120 µmol h⁻¹ cm⁻²。",
+   "tags": [
+    "电合成氨基酸",
+    "手性催化",
+    "自旋化学"
+   ],
+   "field": "电化学与能源",
+   "title_en": "Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8259710?af=R",
+   "doi": "10.1002/anie.8259710",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/07dd20f9-92e3-4443-9be3-2ba2b1c729b8/anie76485-gra-0001-m.png",
+   "authors": "Yantao Yang, \nQifan Liu, \nYufeng Li, \nBojun Shi, \nLixin Xu, \nXinxin Duan, \nXi Wang, \nYuchen Wu, \nDing Yi, \nChuang Zhang, \nBaipeng Yin",
+   "id": "10.1002/anie.8259710"
+  },
+  {
+   "title_zh": "微塑料让细菌更耐药",
+   "blurb": "C&EN报道，微塑料颗粒的特性会让细菌变得更强壮，抗生素效果打折扣。",
+   "tags": [
+    "微塑料",
+    "抗生素耐药",
+    "环境健康"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Microplastics are boosting bacteria’s resistance to antibiotics",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/materials/polymers/microbes-share-genes-microplastics-surfaces-superbugs/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/(Posting-12-28)-Feature--Bacteria-hitchhike-on-microplastics---656801-1:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Marta Zaraska, special to C&EN",
+   "id": "https://cen.acs.org/materials/polymers/microbes-share-genes-microplastics-surfaces-superbugs/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "催化到底占化工多大比例，重新算账",
+   "blurb": "梳理了86种大宗化学品和130个工业过程，发现依赖催化的产品比例在67–87%之间，工艺比例在74–78%之间，具体取决于初始假设。",
+   "tags": [
+    "催化统计",
+    "化学工业",
+    "大宗化学品"
+   ],
+   "field": "催化",
+   "title_en": "What fraction of the chemical industry is catalytic",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "link": "https://www.nature.com/articles/s41929-026-01653-1",
+   "doi": "10.1038/s41929-026-01653-1",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01653-1/MediaObjects/41929_2026_1653_Fig1_HTML.png",
+   "authors": "Arthur J. Shih, G. T. Kasun Kalhara Gunasooriya",
+   "id": "10.1038/s41929-026-01653-1"
+  }
+ ],
+ "fun_fact": {
+  "title": "水不是H2O那么简单",
+  "text": "液态水中有少量水分子自偶电离成H3O⁺和OH⁻，25 °C时离子积Kw约为1.0×10⁻¹⁴，这就是pH标度的基础。纯水pH为7，但温度升高时Kw变大，中性pH会略低于7。"
+ },
+ "stats": {
+  "fetched": 1682,
+  "candidates": 90
+ },
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T13:28:07+08:00"
+}

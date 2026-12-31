@@ -1,0 +1,102 @@
+{
+ "title": "废塑料变燃料？手性螺旋造甘氨酸",
+ "cover_title": "废塑料变异烯烃 手性螺旋造甘氨酸",
+ "cover_lines": [
+  "光热加酸 废塑料变燃料",
+  "手性铋螺旋 自旋滤镜产甘氨酸",
+  "90纳米电子传输 颠覆隧穿"
+ ],
+ "body": "今天几条挺有意思，从废塑料升级到自旋化学，还有微塑料的新锅。\n\n1️⃣ 废塑料变短链异烯烃：用富含氧空位的NiTiAlOx-δ纳米复合材料，通过串联解构-光热催化，把聚丙烯废料变成短链异烯烃。全光谱照射下液体产物收率69.78 wt%，异烯烃选择性67.11 mol%，C4–C12占97.50 mol%。（Angewandte Chemie）\n\n2️⃣ 手性铋纳米螺旋合成甘氨酸：用半胱氨酸诱导的手性氧化铋纳米螺旋，经阴极还原得到手性铋纳米螺旋，利用手性诱导自旋选择性效应促进硝酸盐还原中的加氢步骤。L型催化剂合成甘氨酸的法拉第效率81%，产率1120 µmol h⁻¹ cm⁻²。（Angewandte Chemie）\n\n3️⃣ 饱和聚离子膜电子跑出90纳米：层层组装的聚丙烯酸/聚烯丙胺盐酸盐多层膜，在真空中表现出长达90纳米的电子传输，厚度和温度依赖性都很弱，挑战了传统的隧穿机制。（Advanced Materials）\n\n4️⃣ 微塑料让细菌更耐药：C&EN报道，微塑料颗粒的特性会让细菌变得更强壮，抗生素效果打折扣。（C&EN）\n\n5️⃣ 催化到底占化工多大比例：梳理了86种大宗化学品和130个工业过程，发现依赖催化的产品比例在67–87%之间，工艺比例在74–78%之间，具体取决于初始假设。（Nature Catalysis）\n\n你最近在做什么方向？评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "废塑料",
+  "手性化学",
+  "电化学",
+  "微塑料",
+  "文献分享"
+ ],
+ "id": "2026-12-31",
+ "kind": "daily",
+ "date": "2026-12-31",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "12月31日 周四",
+   "title": "废塑料变异烯烃 手性螺旋造甘氨酸",
+   "lines": [
+    "光热加酸 废塑料变燃料",
+    "手性铋螺旋 自旋滤镜产甘氨酸",
+    "90纳米电子传输 颠覆隧穿"
+   ],
+   "thumbs": [
+    "https://onlinelibrary.wiley.com/cms/asset/a8e0fa78-fae9-4d74-9df9-1671bb2e8b0e/anie76468-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/07dd20f9-92e3-4443-9be3-2ba2b1c729b8/anie76485-gra-0001-m.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/fb0cdc42-c6ac-4e73-9287-1de719b7a2ad/adma76291-gra-0001-m.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "光热加酸，废塑料变短链异烯烃",
+   "text": "用富含氧空位的NiTiAlOx-δ纳米复合材料，通过串联解构-光热催化把聚丙烯废料变成短链异烯烃。全光谱照射下液体产物收率69.78 wt%，异烯烃选择性67.11 mol%，C4–C12占97.50 mol%。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Photothermal‐Acidic Interfacial Synergy Enables Selective Upcycling of Plastic into Short‐Chain Iso‐olefins",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/a8e0fa78-fae9-4d74-9df9-1671bb2e8b0e/anie76468-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "手性铋纳米螺旋，自旋滤镜合成甘氨酸",
+   "text": "用半胱氨酸诱导的手性氧化铋纳米螺旋，经阴极还原得到手性铋纳米螺旋，利用手性诱导自旋选择性效应促进硝酸盐还原中的加氢步骤。L型催化剂合成甘氨酸的法拉第效率81%，产率1120 µmol h⁻¹ cm⁻²。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/07dd20f9-92e3-4443-9be3-2ba2b1c729b8/anie76485-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "材料化学",
+   "title": "饱和聚离子膜，电子跑出90纳米",
+   "text": "层层组装的聚丙烯酸/聚烯丙胺盐酸盐多层膜，在真空中表现出长达90纳米的电子传输，厚度和温度依赖性都很弱，挑战了传统的隧穿机制。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Unexpected Long‐Range Electronic Transport Through Saturated Polyionomer Multilayers",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/fb0cdc42-c6ac-4e73-9287-1de719b7a2ad/adma76291-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "微塑料让细菌更耐药",
+   "text": "C&EN报道，微塑料颗粒的特性会让细菌变得更强壮，抗生素效果打折扣。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Microplastics are boosting bacteria’s resistance to antibiotics",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/(Posting-12-28)-Feature--Bacteria-hitchhike-on-microplastics---656801-1:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "催化",
+   "title": "催化到底占化工多大比例，重新算账",
+   "text": "梳理了86种大宗化学品和130个工业过程，发现依赖催化的产品比例在67–87%之间，工艺比例在74–78%之间，具体取决于初始假设。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "What fraction of the chemical industry is catalytic",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01653-1/MediaObjects/41929_2026_1653_Fig1_HTML.png"
+  }
+ ]
+}
