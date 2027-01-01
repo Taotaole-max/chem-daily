@@ -1,0 +1,195 @@
+{
+ "lead": "今天太阳能电池卷到26.5%，催化剂学会挑座位，还有韦布望远镜在太空闻到了碳分子。",
+ "items": [
+  {
+   "title_zh": "多功能电子传输层让有机太阳能电池突破20%",
+   "blurb": "有机太阳能电池（OSC）想商业化，效率和稳定性得一起上。这篇在反式结构里塞了个多功能电子传输层，效率冲过20%，稳定性也更好，离印刷生产又近了一步。",
+   "tags": [
+    "有机太阳能电池",
+    "电子传输层",
+    "稳定性"
+   ],
+   "field": "材料化学",
+   "title_en": "A Multifunctional Electron Transport Layer Enables Inverted Organic Solar Cells over 20% Efficiency with Enhanced Stability",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee06360h",
+   "doi": "10.1039/d6ee06360h",
+   "image": null,
+   "authors": "Xintong Feng, Dingding Qiu, Ailing Tang, Huijuan Bi, Hao Zhang, Jing Li",
+   "id": "10.1039/d6ee06360h"
+  },
+  {
+   "title_zh": "反应活性调一调，钙钛矿电池效率26.5%",
+   "blurb": "刮涂法做大面积钙钛矿总怕反应太快不好控制。研究者用氟化环己胺类钝化剂，把反应活性调到和刮涂窗口匹配，小面积电池效率26.5%，20.8平方厘米组件效率22.2%。",
+   "tags": [
+    "钙钛矿太阳能电池",
+    "刮涂",
+    "钝化"
+   ],
+   "field": "材料化学",
+   "title_en": "Reactivity-tamed blade-coating-adapted passivation strategy for 26.5%-efficient perovskite solar cells",
+   "source": "Joule",
+   "kind": "paper",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00476-9?rss=yes",
+   "doi": "10.1016/j.joule.2026.102792",
+   "image": null,
+   "authors": "Yuxuan Zhou, Qinggui Li, Xinyi Shao, Jiawei Peng, Li Wang, Caner Değer, Yixin Luo, Zengyi Sun, Bo Pang, Donger Jin, Xinrui Xie, Xiaonan Wang, Yang Gui, Borui Lei, Qingqing Liu, Ilhan Yavuz, Rui Wang, ",
+   "id": "10.1016/j.joule.2026.102792"
+  },
+  {
+   "title_zh": "氰基氢键框架一步提纯丙烯",
+   "blurb": "氢键有机框架（HOF）通常靠羧酸或DAT单元搭，氰基因为氢键太弱没人爱用。这个工作用四氰基噻蒽配体，靠C─H···N、C─H···S和C─H···π协同，搭出稳定的框架，首次实现从三元混合物一步提纯丙烯。",
+   "tags": [
+    "氢键有机框架",
+    "丙烯纯化",
+    "多孔材料"
+   ],
+   "field": "材料化学",
+   "title_en": "A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1862375?af=R",
+   "doi": "10.1002/anie.1862375",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/70d37267-5e72-4f62-a756-8a838ec43218/anie76475-gra-0001-m.png",
+   "authors": "Shengjie Lin, \nYibo Wang, \nYuxuan Du, \nYaning Qiao, \nBingxin Guo, \nMengfei Xu, \nLin Li, \nYabing He",
+   "id": "10.1002/anie.1862375"
+  },
+  {
+   "title_zh": "AI看电子结构，找到CO2变乙醇的双位点催化剂",
+   "blurb": "用投影态密度（PDOS）当唯一输入，双分支卷积网络DMCnet预测吸附能，R²达0.939。它指导合成了Cu1Mn1双单原子催化剂，乙醇法拉第效率72.2%，电流密度141 mA cm−2，稳定跑200小时。",
+   "tags": [
+    "机器学习",
+    "二氧化碳还原",
+    "单原子催化"
+   ],
+   "field": "计算化学与AI",
+   "title_en": "Electronic‐Structure Learning Enables Complementary Dual‐Site Catalysis for CO2‐to‐Ethanol Electroreduction",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76333?af=R",
+   "doi": "10.1002/adma.76333",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/048f2e2e-c4cf-4235-b72c-f441188762f0/adma76333-gra-0001-m.png",
+   "authors": "Chen Li, \nXinyu Guo, \nZilu Ji, \nRui Zhang, \nPeijie Ma, \nZhiyi Sun, \nBing Tang, \nKun Zheng",
+   "id": "10.1002/adma.76333"
+  },
+  {
+   "title_zh": "工程酶直接C–H活化，合成γ-内酯",
+   "blurb": "γ-内酯和α-亚甲基-γ-内酯是药物里常见骨架，传统合成步骤多。研究者改造非血红素铁酶，直接对羧酸γ位C–H氧官能化再关环，对映选择性最高>99% ee，还合成了氟西汀和GR24。",
+   "tags": [
+    "生物催化",
+    "C–H活化",
+    "γ-内酯"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Enantioselective Synthesis of γ-Lactones and α-Methylene-γ-lactones by Biocatalytic C–H Functionalization with Nonheme Iron Enzymes",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c17846",
+   "doi": "10.1021/jacs.6c17846",
+   "image": null,
+   "authors": "Yingle Mao, Rufeng Liu, Xin Lian, Zunyun Fu, Hongkai Qiu, Beini Wen",
+   "id": "10.1021/jacs.6c17846"
+  },
+  {
+   "title_zh": "自由基生成和镍催化分开，内酰胺不对称偶联",
+   "blurb": "手性内酰胺是药物里常见骨架，但合成方法不多。这个金属光氧化还原平台把自由基生成和不对称镍循环解耦，用现成的α-卤代内酰胺做交叉亲电偶联，模块化拿到对映富集的内酰胺。",
+   "tags": [
+    "交叉亲电偶联",
+    "不对称合成",
+    "内酰胺"
+   ],
+   "field": "有机合成",
+   "title_en": "Decoupling radical generation for a general enantioselective cross-electrophile coupling of α-halolactams",
+   "source": "Chem",
+   "kind": "paper",
+   "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00448-1?rss=yes",
+   "doi": "10.1016/j.chempr.2026.103382",
+   "image": null,
+   "authors": "Yumin Xu, Junwei Liu, Yuelin Qi, Yongliang Huang, Zhen Xu, Leitao Huan, Yonglong Zheng, Haoran Wu, Haohua Huo",
+   "id": "10.1016/j.chempr.2026.103382"
+  },
+  {
+   "title_zh": "多探针X射线瞬态吸收抓水氧化中间体",
+   "blurb": "铱蓝二聚体是高效水氧化催化剂，但早期氧化还原行为一直没直接看到。用多探针X射线瞬态吸收（MXTA）在催化条件下捕捉到IrIV,IV氧化到IrV,V，还发现一个七配位Ir物种，以及快速生成又衰减的还原态。",
+   "tags": [
+    "水氧化",
+    "X射线光谱",
+    "反应中间体"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "In Situ Multi-Probe X-ray Transient Absorption Spectroscopy Captures Catalytic-Site Intermediates in Iridium Blue Dimer Water Oxidation Catalysts",
+   "source": "JACS",
+   "kind": "paper",
+   "link": "https://doi.org/10.1021/jacs.6c18149",
+   "doi": "10.1021/jacs.6c18149",
+   "image": null,
+   "authors": "Andrew B. Maurer, James R. Wilkes, Damith D. Lekamge, Cunming Liu, Jiaqi Zhu, Liangji Chen",
+   "id": "10.1021/jacs.6c18149"
+  },
+  {
+   "title_zh": "闪速液相烧结，水泥低碳还顺手固定CO2",
+   "blurb": "水泥行业占全球CO2排放7-8%，减碳很难。这篇提出闪速液相烧结，在做水泥的同时原位把CO2 valorization，算是一条低碳路线。摘要没给具体数据，先看个思路。",
+   "tags": [
+    "水泥",
+    "低碳",
+    "CO2利用"
+   ],
+   "field": "化学工程",
+   "title_en": "Flash Liquid-phase Sintering for Low-carbon Cement with In-situ CO2 Valorization",
+   "source": "Energy Environ. Sci.",
+   "kind": "paper",
+   "link": "https://doi.org/10.1039/d6ee07553c",
+   "doi": "10.1039/d6ee07553c",
+   "image": null,
+   "authors": "Haoyu Lu, Wenqiang Zuo, Huiwen Lin, Jiahui Zhang, Xian Xie, Lizhi Zhang",
+   "id": "10.1039/d6ee07553c"
+  },
+  {
+   "title_zh": "双降解剂盯上会迁移的膜蛋白",
+   "blurb": "Siglecs是糖结合糖蛋白，T细胞会从巨噬细胞那儿“顺走”它们。用双降解剂靶向这类会迁移的膜蛋白，可能给癌症免疫治疗添个 complementary 招数。",
+   "tags": [
+    "双降解剂",
+    "膜蛋白",
+    "免疫治疗"
+   ],
+   "field": "化学生物学与药物",
+   "title_en": "Dual degrader hits migratory membrane proteins",
+   "source": "C&EN",
+   "kind": "news",
+   "link": "https://cen.acs.org/biological-chemistry/cancer/degraders-cancer-therapy-glycoprotein/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+   "doi": null,
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Siglec-7-9-degraders-as-cancer-therapeutics---726352:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1",
+   "authors": "Brianna Barbu, Laurel Oldach",
+   "id": "https://cen.acs.org/biological-chemistry/cancer/degraders-cancer-therapy-glycoprotein/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+  },
+  {
+   "title_zh": "韦布望远镜首次红外探测到一类碳分子",
+   "blurb": "用詹姆斯·韦布空间望远镜（JWST）的红外数据，研究者首次在太空红外波段识别出一类以前没探测到的碳基分子。这有助于理解恒星生命周期里的化学。",
+   "tags": [
+    "韦布望远镜",
+    "星际化学",
+    "红外探测"
+   ],
+   "field": "物理化学与光谱",
+   "title_en": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "link": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+   "doi": null,
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg",
+   "authors": "",
+   "id": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html"
+  }
+ ],
+ "fun_fact": {
+  "title": "水的自电离",
+  "text": "纯水其实会自发解离成氢离子和氢氧根，25°C时每升水里约有1×10⁻⁷摩尔氢离子，pH 7就是这么来的。不过解离出的离子寿命极短，质子在水分子间跳来跳去，比想象中热闹。"
+ },
+ "stats": {
+  "fetched": 1729,
+  "candidates": 90
+ },
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:48:14+08:00"
+}

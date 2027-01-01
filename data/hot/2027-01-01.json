@@ -1,0 +1,353 @@
+{
+ "updated": "2027-01-01",
+ "windows": [
+  {
+   "key": "1m",
+   "label": "近 1 个月",
+   "items": [
+    {
+     "title_en": "A Slowly Relaxing 1H Photo-CIDNP Polarizing Agent for Dye-Sensitized Solid-State NMR Spectroscopy",
+     "source": "Journal of the American Chemical Society",
+     "cited": 37,
+     "date": "2026-12-07",
+     "link": "https://doi.org/10.1021/jacs.6c19718",
+     "tier": 8,
+     "title_zh": "慢弛豫光极化剂助力固态核磁",
+     "one_line": "设计弛豫较慢的极化剂，提升染料敏化光致固态核磁灵敏度。",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "About time: Observation of time reflection at optical frequencies",
+     "source": "Science",
+     "cited": 15,
+     "date": "2026-12-03",
+     "link": "https://doi.org/10.1126/science.aek6411",
+     "tier": 10,
+     "title_zh": "首次观测到光频时间反射",
+     "one_line": "在光频介质突变中观测到时间反射波，验证了时间反演现象。",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
+     "source": "Nature Communications",
+     "cited": 14,
+     "date": "2026-12-30",
+     "link": "https://doi.org/10.1038/s41467-026-79806-w",
+     "tier": 7,
+     "title_zh": "跨模态学习自动解析分子结构",
+     "one_line": "用跨模态学习整合核磁谱图，自动推断有机分子结构。",
+     "field": "分析化学"
+    },
+    {
+     "title_en": "Discovery of electrophilic degraders that exploit SNAr chemistry",
+     "source": "Nature Chemistry",
+     "cited": 13,
+     "date": "2026-12-07",
+     "link": "https://doi.org/10.1038/s41557-026-02278-4",
+     "tier": 9,
+     "title_zh": "利用SNAr化学发现亲电降解剂",
+     "one_line": "基于芳香亲核取代化学，发现了一类新的亲电降解剂。",
+     "field": "化学生物学与药物"
+    },
+    {
+     "title_en": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+     "source": "Nature Computational Science",
+     "cited": 13,
+     "date": "2026-12-17",
+     "link": "https://doi.org/10.1038/s43588-026-01106-6",
+     "tier": 8,
+     "title_zh": "钯催化偶联反应的通用势函数",
+     "one_line": "训练可迁移的机器学习势，模拟钯催化交叉偶联反应。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+     "source": "Nature Communications",
+     "cited": 13,
+     "date": "2026-12-30",
+     "link": "https://doi.org/10.1038/s41467-026-80460-5",
+     "tier": 7,
+     "title_zh": "MACE-MDP预测偶极与极化率",
+     "one_line": "提出通用模型，快速预测有机分子和材料的偶极矩与极化率。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Rongzai agent: a large language model-based autonomous assistant for Rietveld refinement of neutron diffraction data",
+     "source": "Digital Discovery",
+     "cited": 13,
+     "date": "2027-01-01",
+     "link": "https://doi.org/10.1039/d6dd00489j",
+     "tier": 5,
+     "title_zh": "中子衍射精修智能助手",
+     "one_line": "大语言模型助手自动完成中子衍射数据的Rietveld精修。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi",
+     "source": "Nature Materials",
+     "cited": 12,
+     "date": "2026-12-16",
+     "link": "https://doi.org/10.1038/s41563-026-02819-9",
+     "tier": 9,
+     "title_zh": "电子亲和差预测超导并发现新材料",
+     "one_line": "用电子亲和差分布预测超导温度，并发现PtPb3Bi。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis",
+     "source": "ACS Nano",
+     "cited": 12,
+     "date": "2026-12-04",
+     "link": "https://doi.org/10.1021/acsnano.6c00485",
+     "tier": 7,
+     "title_zh": "阴离子脂质调节mRNA-LNP免疫",
+     "one_line": "调节mRNA脂质纳米粒的阴离子脂质，改变免疫原性并保护小鼠。",
+     "field": "化学生物学与药物"
+    },
+    {
+     "title_en": "Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics",
+     "source": "Journal of Chemical Theory and Computation",
+     "cited": 12,
+     "date": "2026-12-05",
+     "link": "https://doi.org/10.1021/acs.jctc.6c02206",
+     "tier": 6,
+     "title_zh": "多智能体自动做张量网络模拟",
+     "one_line": "用多智能体大语言模型自动完成张量网络量子动力学模拟流程。",
+     "field": "计算化学与AI"
+    }
+   ]
+  },
+  {
+   "key": "3m",
+   "label": "近 3 个月",
+   "items": [
+    {
+     "title_en": "A Slowly Relaxing 1H Photo-CIDNP Polarizing Agent for Dye-Sensitized Solid-State NMR Spectroscopy",
+     "source": "Journal of the American Chemical Society",
+     "cited": 37,
+     "date": "2026-12-07",
+     "link": "https://doi.org/10.1021/jacs.6c19718",
+     "tier": 8,
+     "title_zh": "光化学增强固态核磁的新极化剂",
+     "one_line": "设计一种弛豫慢的极化剂，让染料敏化固态核磁信号增强更明显。",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "AIMNet2-rxn: A machine-learned potential for generalized reaction modeling on a millions-of-pathways scale",
+     "source": "Science Advances",
+     "cited": 35,
+     "date": "2026-10-07",
+     "link": "https://doi.org/10.1126/sciadv.aea1557",
+     "tier": 7,
+     "title_zh": "可模拟百万反应路径的机器学习势",
+     "one_line": "开发通用机器学习势，能在百万级路径上较准地模拟化学反应。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Robust Spin Splitting and Fermiology in the Layered Altermagnet CoNb4Se8",
+     "source": "Advanced Materials",
+     "cited": 33,
+     "date": "2026-10-18",
+     "link": "https://doi.org/10.1002/adma.75367",
+     "tier": 8,
+     "title_zh": "层状交替磁体CoNb4Se8的自旋分裂",
+     "one_line": "用谱学手段确认层状材料CoNb4Se8存在稳健的自旋分裂与费米面结构。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Low Energy Excitations in a [4]Triangulene Honeycomb Antiferromagnet",
+     "source": "ACS Nano",
+     "cited": 33,
+     "date": "2026-10-20",
+     "link": "https://doi.org/10.1021/acsnano.6c11666",
+     "tier": 7,
+     "title_zh": "三角烯蜂窝反铁磁体的低能激发",
+     "one_line": "在表面合成三角烯蜂窝晶格，并观测到其低能激发和反铁磁行为。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+     "source": "Nature Machine Intelligence",
+     "cited": 33,
+     "date": "2026-11-26",
+     "link": "https://doi.org/10.1038/s42256-026-01334-5",
+     "tier": 7,
+     "title_zh": "强化学习加速扩散模型材料设计",
+     "one_line": "用强化学习优化生成扩散模型，少标注数据也能定向设计新材料。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "A linear-scaling charge-aware foundation potential for atomistic simulations",
+     "source": "Nature Computational Science",
+     "cited": 21,
+     "date": "2026-12-11",
+     "link": "https://doi.org/10.1038/s43588-026-01074-x",
+     "tier": 8,
+     "title_zh": "线性标度的电荷感知基础势",
+     "one_line": "提出可线性扩展的电荷感知基础势，用于更高效的原子尺度模拟。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Efficient equivariant framework for universal charge density prediction",
+     "source": "Nature Machine Intelligence",
+     "cited": 19,
+     "date": "2026-10-23",
+     "link": "https://doi.org/10.1038/s42256-026-01326-5",
+     "tier": 7,
+     "title_zh": "通用电荷密度预测的等变框架",
+     "one_line": "构建高效等变框架，可通用地预测材料的电荷密度分布。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "A single-molecule spin–photon interface",
+     "source": "Nature",
+     "cited": 18,
+     "date": "2026-10-28",
+     "link": "https://doi.org/10.1038/s41586-026-11147-6",
+     "tier": 10,
+     "title_zh": "单分子自旋—光子接口",
+     "one_line": "在合成分子体系中实现自旋与光子的耦合接口，面向量子网络。",
+     "field": "物理化学与光谱"
+    },
+    {
+     "title_en": "Polarizable atomic multipoles for learning long-range electrostatics",
+     "source": "Nature Communications",
+     "cited": 18,
+     "date": "2026-12-30",
+     "link": "https://doi.org/10.1038/s41467-026-79891-x",
+     "tier": 7,
+     "title_zh": "可极化原子多极学远程静电",
+     "one_line": "用可极化原子多极描述长程静电，提升机器学习势对极性体系的适用性。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Modular assembly of metal–peptide torus links into dimeric tubes and a hexameric capsule",
+     "source": "Chem",
+     "cited": 14,
+     "date": "2026-12-01",
+     "link": "https://doi.org/10.1016/j.chempr.2026.103380",
+     "tier": 8,
+     "title_zh": "金属肽环链组装成管和胶囊",
+     "one_line": "把金属肽环链模块化拼装，得到二聚管和六聚胶囊等纠缠结构。",
+     "field": "无机与配位"
+    }
+   ]
+  },
+  {
+   "key": "12m",
+   "label": "近 1 年",
+   "items": [
+    {
+     "title_en": "The Open Materials 2024 (OMat24) inorganic materials dataset and models",
+     "source": "Nature Computational Science",
+     "cited": 694,
+     "date": "2026-06-02",
+     "link": "https://doi.org/10.1038/s43588-026-00996-w",
+     "tier": 8,
+     "title_zh": "开放无机材料数据集与模型",
+     "one_line": "发布大规模无机材料数据集和模型，方便计算材料研究直接使用。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "NEP89: universal neuroevolution potential for inorganic and organic materials across 89 elements",
+     "source": "Nature Computational Science",
+     "cited": 169,
+     "date": "2026-07-08",
+     "link": "https://doi.org/10.1038/s43588-026-01009-6",
+     "tier": 8,
+     "title_zh": "覆盖89元素的通用势函数",
+     "one_line": "一个覆盖89种元素的通用原子间势模型，兼顾速度和精度。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Vacuum ultraviolet second-harmonic generation in NH4B4O6F crystal",
+     "source": "Nature",
+     "cited": 165,
+     "date": "2026-01-28",
+     "link": "https://doi.org/10.1038/s41586-025-10007-z",
+     "tier": 10,
+     "title_zh": "氟硼酸盐晶体实现真空紫外倍频",
+     "one_line": "报道NH4B4O6F晶体可用于真空紫外倍频，为紧凑紫外光源提供材料。",
+     "field": "无机与配位"
+    },
+    {
+     "title_en": "Co3O4 as full-solar-spectrum photocatalyst for selective methane conversion through reactive oxygen species control",
+     "source": "Nature Catalysis",
+     "cited": 157,
+     "date": "2026-01-23",
+     "link": "https://doi.org/10.1038/s41929-025-01471-x",
+     "tier": 9,
+     "title_zh": "四氧化三钴光催化甲烷选择性转化",
+     "one_line": "用四氧化三钴做全光谱光催化剂，通过调控活性氧实现甲烷选择性转化。",
+     "field": "催化"
+    },
+    {
+     "title_en": "Defect-interface coupling for stable lattice-oxygen-driven oxygen evolution at industrial current densities",
+     "source": "Nature Communications",
+     "cited": 125,
+     "date": "2026-01-29",
+     "link": "https://doi.org/10.1038/s41467-026-68730-8",
+     "tier": 7,
+     "title_zh": "缺陷界面耦合稳定晶格氧析氧",
+     "one_line": "构建异质结构催化剂，在工业电流密度下稳定驱动晶格氧析氧反应。",
+     "field": "催化"
+    },
+    {
+     "title_en": "Bayesian Optimization of Catalysis with In-Context Learning",
+     "source": "ACS Central Science",
+     "cited": 122,
+     "date": "2026-04-14",
+     "link": "https://doi.org/10.1021/acscentsci.5c02418",
+     "tier": 7,
+     "title_zh": "大模型上下文学习做催化优化",
+     "one_line": "用冻结的大语言模型结合上下文学习，对催化反应做贝叶斯优化。",
+     "field": "催化"
+    },
+    {
+     "title_en": "High-performance training and inference for deep equivariant interatomic potentials",
+     "source": "Digital Discovery",
+     "cited": 116,
+     "date": "2026-01-01",
+     "link": "https://doi.org/10.1039/d5dd00423c",
+     "tier": 5,
+     "title_zh": "等变势函数训练推理加速",
+     "one_line": "重构NequIP框架，让等变原子间势的训练和分子动力学推理更快。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "A multimodal large language model for materials science",
+     "source": "Nature Machine Intelligence",
+     "cited": 113,
+     "date": "2026-04-24",
+     "link": "https://doi.org/10.1038/s42256-026-01214-y",
+     "tier": 7,
+     "title_zh": "材料科学多模态大语言模型",
+     "one_line": "把材料结构数据与语言信息结合，用多模态大模型预测无机材料性质。",
+     "field": "计算化学与AI"
+    },
+    {
+     "title_en": "Structural modifications in strain-engineered bilayer nickelate thin films",
+     "source": "Nature",
+     "cited": 109,
+     "date": "2026-04-01",
+     "link": "https://doi.org/10.1038/s41586-026-10446-2",
+     "tier": 10,
+     "title_zh": "应变工程调控双层镍酸盐结构",
+     "one_line": "研究应变调控双层镍酸盐薄膜的结构变化，理解超导相关的键合环境。",
+     "field": "材料化学"
+    },
+    {
+     "title_en": "Tailored water–surface interactions on cobalt oxide for stable proton-exchange-membrane water electrolysis",
+     "source": "Nature Catalysis",
+     "cited": 109,
+     "date": "2026-01-14",
+     "link": "https://doi.org/10.1038/s41929-025-01476-6",
+     "tier": 9,
+     "title_zh": "氧化钴表面水作用调控电解水",
+     "one_line": "调控氧化钴表面的水相互作用，让质子交换膜电解水更稳定。",
+     "field": "催化"
+    }
+   ]
+  }
+ ]
+}

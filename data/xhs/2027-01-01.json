@@ -1,0 +1,102 @@
+{
+ "title": "AI找催化剂，丙烯一步纯化",
+ "cover_title": "AI看电子结构找催化剂",
+ "cover_lines": [
+  "AI看电子结构，找到双位点催化剂",
+  "氰基氢键框架，一步提纯丙烯",
+  "双降解剂盯上会迁移的膜蛋白"
+ ],
+ "body": "今天这几条有点东西，从AI找催化剂到太空碳分子，刷完感觉化学圈越来越会玩了。\n\n1️⃣ 用投影态密度（PDOS）当唯一输入，双分支卷积网络DMCnet预测吸附能，R²达0.939，还指导合成了Cu1Mn1双单原子催化剂，把CO2变成乙醇，法拉第效率72.2%，电流密度141 mA cm−2，稳定跑了200小时，这数据看着就舒服。（Advanced Materials）\n\n2️⃣ 氢键有机框架（HOF）通常靠羧酸或DAT单元搭，氰基因为氢键太弱没人爱用。这个工作用四氰基噻蒽配体，靠C─H···N、C─H···S和C─H···π协同搭出稳定框架，首次实现从三元混合物一步提纯丙烯，分离纯化又有新招了。（Angewandte Chemie）\n\n3️⃣ Siglecs是糖结合糖蛋白，T细胞会从巨噬细胞那儿“顺走”它们，这种会迁移的膜蛋白挺难搞。用双降解剂靶向它，可能给癌症免疫治疗添个新思路，生物医药方向的同学可以留意一下。（C&EN）\n\n4️⃣ 刮涂法做大面积钙钛矿总怕反应太快不好控制，研究者用氟化环己胺类钝化剂把反应活性调到和刮涂窗口匹配，小面积电池效率26.5%，20.8平方厘米组件效率22.2%，离大面积制备又近了点。（Joule）\n\n你最近在做什么方向，催化、电池还是生物医药，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "AI化学",
+  "有机太阳能电池",
+  "钙钛矿",
+  "生物医药",
+  "催化剂",
+  "文献分享"
+ ],
+ "id": "2027-01-01",
+ "kind": "daily",
+ "date": "2027-01-01",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "1月1日 周五",
+   "title": "AI看电子结构找催化剂",
+   "lines": [
+    "AI看电子结构，找到双位点催化剂",
+    "氰基氢键框架，一步提纯丙烯",
+    "双降解剂盯上会迁移的膜蛋白"
+   ],
+   "thumbs": [
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/048f2e2e-c4cf-4235-b72c-f441188762f0/adma76333-gra-0001-m.png",
+    "https://onlinelibrary.wiley.com/cms/asset/70d37267-5e72-4f62-a756-8a838ec43218/anie76475-gra-0001-m.png",
+    "https://s7d1.scene7.com/is/image/CENODS/Siglec-7-9-degraders-as-cancer-therapeutics---726352:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "计算化学与AI",
+   "title": "AI看电子结构，找到CO2变乙醇的双位点催化剂",
+   "text": "用投影态密度（PDOS）当唯一输入，双分支卷积网络DMCnet预测吸附能，R²达0.939。它指导合成了Cu1Mn1双单原子催化剂，乙醇法拉第效率72.2%，电流密度141 mA cm−2，稳定跑200小时。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Electronic‐Structure Learning Enables Complementary Dual‐Site Catalysis for CO2‐to‐Ethanol Electroreduction",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/048f2e2e-c4cf-4235-b72c-f441188762f0/adma76333-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "材料化学",
+   "title": "氰基氢键框架一步提纯丙烯",
+   "text": "氢键有机框架（HOF）通常靠羧酸或DAT单元搭，氰基因为氢键太弱没人爱用。这个工作用四氰基噻蒽配体，靠C─H···N、C─H···S和C─H···π协同，搭出稳定的框架，首次实现从三元混合物一步提纯丙烯。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/70d37267-5e72-4f62-a756-8a838ec43218/anie76475-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "双降解剂盯上会迁移的膜蛋白",
+   "text": "Siglecs是糖结合糖蛋白，T细胞会从巨噬细胞那儿“顺走”它们。用双降解剂靶向这类会迁移的膜蛋白，可能给癌症免疫治疗添个 complementary 招数。",
+   "source": "C&EN",
+   "kind": "news",
+   "title_en": "Dual degrader hits migratory membrane proteins",
+   "image": "https://s7d1.scene7.com/is/image/CENODS/Siglec-7-9-degraders-as-cancer-therapeutics---726352:Widescreen?$responsive$&qlt=90,0&resMode=sharp2&fmt=webp&op_sharpen=1"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "物理化学与光谱",
+   "title": "韦布望远镜首次红外探测到一类碳分子",
+   "text": "用詹姆斯·韦布空间望远镜（JWST）的红外数据，研究者首次在太空红外波段识别出一类以前没探测到的碳基分子。这有助于理解恒星生命周期里的化学。",
+   "source": "Phys.org 化学",
+   "kind": "news",
+   "title_en": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "材料化学",
+   "title": "反应活性调一调，钙钛矿电池效率26.5%",
+   "text": "刮涂法做大面积钙钛矿总怕反应太快不好控制。研究者用氟化环己胺类钝化剂，把反应活性调到和刮涂窗口匹配，小面积电池效率26.5%，20.8平方厘米组件效率22.2%。",
+   "source": "Joule",
+   "kind": "paper",
+   "title_en": "Reactivity-tamed blade-coating-adapted passivation strategy for 26.5%-efficient perovskite solar cells",
+   "image": ""
+  }
+ ]
+}

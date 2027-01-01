@@ -1,0 +1,418 @@
+{
+ "month": "2027-01",
+ "updated": "2027-01-01",
+ "window": {
+  "recent": "2026年10月–12月",
+  "base": "2025年10月–12月"
+ },
+ "months": [
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11",
+  "2026-12"
+ ],
+ "headline": "AI 挤进药筛，电池仍是顶流",
+ "intro": "这几个月的化学圈，一边是能量存储与转换的老牌顶流稳坐发文量前排，电催化、固态电池、钙钛矿依旧是流量担当；另一边，升温最快的却是更\"聪明\"的方向：计算药物发现靠 AI 和超大规模分子库加速，酶催化玩起光酶与固定化，燃料电池材料盯着膜与界面，大气气溶胶开始分层看化学。整体感觉是：算力、界面和绿色催化，正在把传统化学往更精细、更可预测的方向推。",
+ "rising": [
+  {
+   "id": "T10211",
+   "name_en": "Computational Drug Discovery Methods",
+   "series": [
+    42,
+    15,
+    11,
+    18,
+    8,
+    16,
+    9,
+    9,
+    13,
+    12,
+    10,
+    6,
+    71,
+    15,
+    17,
+    12,
+    11,
+    15,
+    15,
+    15,
+    11,
+    20,
+    15,
+    8
+   ],
+   "recent": 43,
+   "base": 28,
+   "ratio": 1.42,
+   "papers": [
+    {
+     "title_en": "Commit: BitBIRCH: efficient clustering of large molecular libraries",
+     "link": "https://doi.org/10.1039/d5dd00493d",
+     "source": "Digital Discovery",
+     "cited": 8
+    },
+    {
+     "title_en": "Scalable low-energy molecular conformer generation with quantum mechanical accuracy",
+     "link": "https://doi.org/10.1038/s43588-026-01072-z",
+     "source": "Nature Computational Science",
+     "cited": 7
+    },
+    {
+     "title_en": "Sampling a trillion-sized GDB-20 database of drug-like molecules by generative artificial intelligence",
+     "link": "https://doi.org/10.1039/d6dd00213g",
+     "source": "Digital Discovery",
+     "cited": 7
+    }
+   ],
+   "name_zh": "计算药物发现",
+   "one_line": "AI 生成与超大规模分子库聚类，让虚拟筛选从\"翻目录\"变成\"按需造\"。"
+  },
+  {
+   "id": "T10409",
+   "name_en": "Fuel Cells and Related Materials",
+   "series": [
+    54,
+    15,
+    16,
+    8,
+    12,
+    21,
+    20,
+    13,
+    18,
+    17,
+    18,
+    10,
+    62,
+    16,
+    7,
+    13,
+    5,
+    19,
+    20,
+    18,
+    24,
+    19,
+    23,
+    24
+   ],
+   "recent": 66,
+   "base": 45,
+   "ratio": 1.41,
+   "papers": [
+    {
+     "title_en": "Tuning Pore Confinement and Chemistry of Fluorine-Free Membranes",
+     "link": "https://doi.org/10.1021/jacs.6c15621",
+     "source": "Journal of the American Chemical Society",
+     "cited": 3
+    },
+    {
+     "title_en": "Confined Water Wires as Anisotropic Proton Highways in a Neutral Polymer Single Crystal",
+     "link": "https://doi.org/10.1021/jacs.6c17442",
+     "source": "Journal of the American Chemical Society",
+     "cited": 2
+    },
+    {
+     "title_en": "Balancing Hydration of Anion-Exchange Membranes for Ion Transport and Interfacial Stability in CO2 Electrolysis",
+     "link": "https://doi.org/10.1021/acs.chemmater.6c02315",
+     "source": "Chemistry of Materials",
+     "cited": 1
+    }
+   ],
+   "name_zh": "燃料电池与材料",
+   "one_line": "无氟膜、限域水通道和阴离子膜水合平衡，都是冲着离子传输与界面稳定去的。"
+  },
+  {
+   "id": "T10404",
+   "name_en": "Enzyme Catalysis and Immobilization",
+   "series": [
+    28,
+    12,
+    18,
+    25,
+    22,
+    26,
+    36,
+    23,
+    28,
+    20,
+    22,
+    23,
+    17,
+    24,
+    32,
+    27,
+    29,
+    33,
+    22,
+    24,
+    33,
+    40,
+    25,
+    27
+   ],
+   "recent": 92,
+   "base": 65,
+   "ratio": 1.39,
+   "papers": [
+    {
+     "title_en": "Photoenzymatic stereodivergent hydrophosphinylation enabled by nicotinamide-dependent imine reductases",
+     "link": "https://doi.org/10.1038/s41929-026-01624-6",
+     "source": "Nature Catalysis",
+     "cited": 4
+    },
+    {
+     "title_en": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+     "link": "https://doi.org/10.1038/s41929-026-01639-z",
+     "source": "Nature Catalysis",
+     "cited": 3
+    },
+    {
+     "title_en": "Ancestors of Arylmalonate Decarboxylase Show Increased Activity, Stability, and Stereoselectivity",
+     "link": "https://doi.org/10.1021/acscatal.6c06719",
+     "source": "ACS Catalysis",
+     "cited": 3
+    }
+   ],
+   "name_zh": "酶催化与固定化",
+   "one_line": "光酶催化、不对称水合和祖先酶改造齐上阵，生物催化正往更广的反应类型扩张。"
+  },
+  {
+   "id": "T10075",
+   "name_en": "Atmospheric chemistry and aerosols",
+   "series": [
+    15,
+    19,
+    19,
+    13,
+    14,
+    21,
+    13,
+    14,
+    16,
+    21,
+    13,
+    17,
+    25,
+    31,
+    21,
+    20,
+    24,
+    22,
+    22,
+    21,
+    27,
+    25,
+    24,
+    20
+   ],
+   "recent": 69,
+   "base": 51,
+   "ratio": 1.31,
+   "papers": [
+    {
+     "title_en": "Bulk PM2.5 Masks Oxidative Potential and Reactive Oxygen Species Responses by Metal–Organic Complexation in PM1 and PM1–2.5 Fractions",
+     "link": "https://doi.org/10.1021/acs.est.6c09837",
+     "source": "Environmental Science & Technology",
+     "cited": 2
+    },
+    {
+     "title_en": "Chemically Stratified Urban Boundary Layer: Seasonally Reversing Vertical Changes in the Underlying Chemistry of Atmospheric Oxidation Capacity",
+     "link": "https://doi.org/10.1021/acs.est.6c10710",
+     "source": "Environmental Science & Technology",
+     "cited": 1
+    },
+    {
+     "title_en": "Condensation Sink Efficiency of Atmospheric Particles Regulated by Their Chemical Compositions and Hygroscopicity",
+     "link": "https://doi.org/10.1021/acs.est.6c07189",
+     "source": "Environmental Science & Technology",
+     "cited": 1
+    }
+   ],
+   "name_zh": "大气化学与气溶胶",
+   "one_line": "PM2.5 的氧化潜势、边界层化学分层和颗粒凝结汇，把大气化学拆得更细了。"
+  },
+  {
+   "id": "T11747",
+   "name_en": "Metal-Catalyzed Oxygenation Mechanisms",
+   "series": [
+    25,
+    21,
+    17,
+    15,
+    18,
+    17,
+    24,
+    19,
+    12,
+    20,
+    12,
+    27,
+    21,
+    20,
+    19,
+    16,
+    18,
+    22,
+    16,
+    20,
+    24,
+    22,
+    26,
+    30
+   ],
+   "recent": 78,
+   "base": 59,
+   "ratio": 1.29,
+   "papers": [
+    {
+     "title_en": "Bioinspired Persulfidation of a Mononuclear Ni(II)-ONO Compound: Evidence for Sulfur/Nitrogen “Crosstalk”",
+     "link": "https://doi.org/10.1021/acs.inorgchem.6c04125",
+     "source": "Inorganic Chemistry",
+     "cited": 2
+    },
+    {
+     "title_en": "Systematic Disruption of Tyrosine/Tryptophan Pathways Amplifies Formation of Reactive Oxygen Species 18-Fold in a Multicopper Oxidase",
+     "link": "https://doi.org/10.1021/jacs.6c20881",
+     "source": "Journal of the American Chemical Society",
+     "cited": 1
+    },
+    {
+     "title_en": "Dynamic charge distribution as a key driver of catalytic reactivity in an artificial metalloenzyme",
+     "link": "https://doi.org/10.1039/d6sc05720a",
+     "source": "Chemical Science",
+     "cited": 1
+    }
+   ],
+   "name_zh": "金属催化氧化机理",
+   "one_line": "仿生硫化和多铜氧化酶里的活性氧放大，说明金属中心周围的\"串扰\"很关键。"
+  },
+  {
+   "id": "T10405",
+   "name_en": "Advanced Polymer Synthesis and Characterization",
+   "series": [
+    30,
+    32,
+    35,
+    25,
+    30,
+    38,
+    37,
+    27,
+    32,
+    27,
+    23,
+    29,
+    25,
+    40,
+    27,
+    28,
+    29,
+    23,
+    34,
+    30,
+    30,
+    35,
+    36,
+    29
+   ],
+   "recent": 100,
+   "base": 79,
+   "ratio": 1.25,
+   "papers": [
+    {
+     "title_en": "Acid-assisted depolymerization of RAFT-derived PMMA",
+     "link": "https://doi.org/10.1039/d6sc06540f",
+     "source": "Chemical Science",
+     "cited": 2
+    },
+    {
+     "title_en": "Imidazophenothiazine-based photocatalysts enable the organocatalyzed atom-transfer radical polymerization of styrene",
+     "link": "https://doi.org/10.1039/d6sc03956a",
+     "source": "Chemical Science",
+     "cited": 2
+    },
+    {
+     "title_en": "Enzymatic living polymerization for polysaccharide synthesis",
+     "link": "https://doi.org/10.1038/s41586-026-11304-x",
+     "source": "Nature",
+     "cited": 2
+    }
+   ],
+   "name_zh": "先进聚合物合成",
+   "one_line": "RAFT 解聚、有机光催化 ATRP 和酶法活性聚合，聚合物合成在往可控与可回收走。"
+  }
+ ],
+ "biggest": [
+  {
+   "id": "T10030",
+   "name_en": "Electrocatalysts for Energy Conversion",
+   "recent": 637,
+   "name_zh": "能量转换电催化剂"
+  },
+  {
+   "id": "T10281",
+   "name_en": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+   "recent": 525,
+   "name_zh": "固态电解质与锂金属/锂硫电池"
+  },
+  {
+   "id": "T10247",
+   "name_en": "Perovskite Materials and Applications",
+   "recent": 500,
+   "name_zh": "钙钛矿材料与应用"
+  },
+  {
+   "id": "T10701",
+   "name_en": "Radical Photochemical Reactions",
+   "recent": 370,
+   "name_zh": "自由基光化学反应"
+  },
+  {
+   "id": "T10018",
+   "name_en": "Lithium- and Sodium-Ion Battery Electrodes",
+   "recent": 363,
+   "name_zh": "锂/钠离子电池电极"
+  },
+  {
+   "id": "T10078",
+   "name_en": "Advanced Photocatalysis Techniques",
+   "recent": 319,
+   "name_zh": "先进光催化技术"
+  },
+  {
+   "id": "T11690",
+   "name_en": "Aqueous and Flow Batteries",
+   "recent": 310,
+   "name_zh": "水系与液流电池"
+  },
+  {
+   "id": "T10096",
+   "name_en": "Metal-Organic Frameworks: Synthesis and Applications",
+   "recent": 253,
+   "name_zh": "金属有机框架合成与应用"
+  }
+ ]
+}
