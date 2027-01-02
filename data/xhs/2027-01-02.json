@@ -1,0 +1,102 @@
+{
+ "title": "塑料喂细菌，电池交流电回血🔋",
+ "cover_title": "塑料垃圾变蛋白和维生素",
+ "cover_lines": [
+  "细菌把塑料碳吃成营养",
+  "交流电让叠层电池回血",
+  "铜催化二烯双碳官能化"
+ ],
+ "body": "塑料喂细菌、交流电给电池做理疗，今天的日报有点赛博。\n\n1️⃣ 聚乙烯（PE）先化学解聚成二羧酸，再喂给工程化细菌，塑料碳变成富含蛋白的生物质，还能产核黄素或β-胡萝卜素。给垃圾找条变营养配料的出路。（Nature Chemical Engineering）\n\n2️⃣ 钙钛矿/硅叠层太阳能电池在光和热下掉性能，其中一部分可逆。施加100 kHz、2 V交流方波偏压，室温就能恢复，机理是调控埋底界面离子重新分布，认证效率33.35%。（Advanced Materials）\n\n3️⃣ 1,3-二烯的双碳官能化一直难兼顾区域和立体选择性。铜催化自由基策略同时搞定区域发散和对映选择性，相当于给二烯两头各装一个碳基团，还分得清左右手。（Nature Catalysis）\n\n4️⃣ 全氟三苯甲基阳离子从二氯甲基硅烷里拽走氢负离子，产生高活性硅正离子，催化挥发性氟碳化合物的加氢脱氟。近常温常压，对空气和水分挺耐受，氟还能矿化成氟化钾或氟化钙。（Angewandte Chemie）\n\n5️⃣ 磁粒子成像探针平时信号被钆螯合物压住，遇到一氧化氮、谷胱甘肽或颗粒酶B就点亮。通过调控奈尔弛豫，让氧化铁纳米簇在细胞和小鼠模型里实现响应式检测。（Nature Materials）\n\n大家最近在做什么方向，评论区聊聊。",
+ "tags": [
+  "化学",
+  "科研日常",
+  "读研",
+  "材料",
+  "催化",
+  "塑料回收",
+  "太阳能电池",
+  "有机合成",
+  "化学日报",
+  "文献分享"
+ ],
+ "id": "2027-01-02",
+ "kind": "daily",
+ "date": "2027-01-02",
+ "slides": [
+  {
+   "type": "cover",
+   "date_cn": "1月2日 周六",
+   "title": "塑料垃圾变蛋白和维生素",
+   "lines": [
+    "细菌把塑料碳吃成营养",
+    "交流电让叠层电池回血",
+    "铜催化二烯双碳官能化"
+   ],
+   "thumbs": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00475-z/MediaObjects/44286_2026_475_Figa_HTML.png",
+    "https://advanced.onlinelibrary.wiley.com/cms/asset/89a7b798-af31-4ba6-a391-f57e587489a2/adma76343-gra-0001-m.png",
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01661-1/MediaObjects/41929_2026_1661_Figa_HTML.png"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "total": 5,
+   "field": "化学工程",
+   "title": "塑料垃圾变蛋白和维生素",
+   "text": "把消费后的聚乙烯（PE）先化学解聚成二羧酸，再喂给工程化细菌（Acinetobacter baylyi），让它们把塑料碳转成富含蛋白的生物质，还能产出核黄素或β-胡萝卜素。思路是给塑料垃圾找条变成营养配料的出路。",
+   "source": "Nature Chemical Engineering",
+   "kind": "paper",
+   "title_en": "Polyethylene waste conversion to protein and vitamins using a chemical–biological process",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44286-026-00475-z/MediaObjects/44286_2026_475_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "total": 5,
+   "field": "电化学与能源",
+   "title": "交流电给太阳能板做理疗",
+   "text": "钙钛矿/硅叠层太阳能电池（TSC）在光和热下会掉性能，其中一部分是可逆的。作者发现施加100 kHz、2 V的交流方波偏压能在室温下恢复器件性能，机理是调控埋底界面的离子重新分布，给运行后的电池一条“回血”路线。认证效率33.35%。",
+   "source": "Advanced Materials",
+   "kind": "paper",
+   "title_en": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
+   "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/89a7b798-af31-4ba6-a391-f57e587489a2/adma76343-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "total": 5,
+   "field": "有机合成",
+   "title": "铜催化让二烯一箭双雕",
+   "text": "1,3-二烯（1,3-diene）的双碳官能化一直难兼顾区域和立体选择性。作者用铜催化自由基策略，同时实现区域发散和对映选择性，相当于给二烯两头各装一个碳基团，还分得清左右手。",
+   "source": "Nature Catalysis",
+   "kind": "paper",
+   "title_en": "A copper-catalysed radical approach for regiodivergent and enantioselective dicarbofunctionalization of 1,3-dienes",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01661-1/MediaObjects/41929_2026_1661_Figa_HTML.png"
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "total": 5,
+   "field": "环境与绿色化学",
+   "title": "常温常压拆掉氟碳键",
+   "text": "全氟三苯甲基阳离子（perfluorotrityl cation）能从二氯甲基硅烷里拽走氢负离子，产生高活性硅正离子（silylium ion），催化挥发性氟碳化合物的加氢脱氟（HDF）。反应在近常温常压下进行，对空气和水分还挺耐受，氟还能矿化成氟化钾或氟化钙。",
+   "source": "Angewandte Chemie",
+   "kind": "paper",
+   "title_en": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+   "image": "https://onlinelibrary.wiley.com/cms/asset/b3658049-5edd-4c96-aedd-824742278b07/anie76275-gra-0001-m.png"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "total": 5,
+   "field": "化学生物学与药物",
+   "title": "磁粒子成像探针会“开灯”",
+   "text": "磁粒子成像（MPI）用的探针平时信号被钆螯合物压住，遇到一氧化氮、谷胱甘肽或颗粒酶B等生化信号就“点亮”。作者通过调控奈尔弛豫（Néel relaxation）让氧化铁纳米簇在细胞和小鼠模型中实现响应式检测。",
+   "source": "Nature Materials",
+   "kind": "paper",
+   "title_en": "Modulating Néel relaxation for in vivo molecular sensing with magnetic particle imaging",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02847-5/MediaObjects/41563_2026_2847_Fig1_HTML.png"
+  }
+ ]
+}
